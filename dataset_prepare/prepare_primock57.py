@@ -107,6 +107,9 @@ def mix_primock_audio(primock_dir, esl_dict):
         pt_tg = os.path.join(tg_dir, f"{tag}_patient.TextGrid")
         transcript = os.path.join(transcript_dir, f"{tag}.txt")  # get corresponding transcript file
         if os.path.exists(dr_tg) and os.path.exists(pt_tg) and os.path.exists(transcript):
+            print(f"DEBUG: esl_dict type: {type(esl_dict)}")
+            print(f"DEBUG: Available keys (first 3): {list(esl_dict.keys())[:3]}")
+            print(f"DEBUG: Looking for tag: '{tag}'")
             esl_num = esl_dict[tag][-1]    # esl annotations are added to metadata. Modify the primock_esl.yaml in the repo root as required.
             if esl_num == 1:
                 esl = 'esl'
@@ -153,7 +156,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="")
     parser.add_argument("dataset_dir", type=str, help="path where datasets are saved. If the dataset dirs don't exist, they will be saved here") 
     parser.add_argument("--config_path", type=str, default="./configs.yaml", help="where the config.yaml is saved") 
-    parser.add_argument("--dict_path", type=str, default="./primock_esl.json", help="where the esl .json is saved") 
+    parser.add_argument("--dict_path", type=str, default="./primock_esl.yaml", help="where the esl .json is saved") 
     parser.add_argument("--output_dir", type=str, help="output directory") 
 
 
