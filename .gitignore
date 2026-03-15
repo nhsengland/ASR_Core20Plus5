@@ -1,0 +1,6 @@
+pretrained_models/
+
+.ipynb_checkpoints/
+**/__pycache__/
+*.py[cod]
+*.class
