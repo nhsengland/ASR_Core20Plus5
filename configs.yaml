@@ -1,4 +1,4 @@
-# dataset options so far are: TORGO, primock57, MSEABI, ESLTTS, and SPMIR. The DIAC dataset has also been processed for this project, but as the dataset is request only please contact daicwoz@ict.usc.edu r.e. requesting the dataset and License Agreement(s). Once this has been completed, you can update the prepare_DIAC.py file with the download url and process the dataset.
+# dataset options so far are: TORGO, primock57, MSEABI, ESLTTS, and SPMIR. The DIAC dataset has also been processed for this project, but as the dataset is request only please see https://dcapswoz.ict.usc.edu/ r.e. requesting the dataset and License Agreement(s). Once this has been completed, you can update the prepare_DIAC.py file with the download url and process the dataset.
 
 # Note: if using the primock dataset, you will need to have git-lfs set up to access the audio files (see https://git-lfs.github.com/), and SoX.
 datasets: ['TORGO', 'MSEABI', 'ESLTTS', 'SPMIR', 'primock57']

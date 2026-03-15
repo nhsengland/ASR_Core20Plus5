@@ -1,6 +1,6 @@
 # NHSE ASR Core20PLUS5 
 
-Details of the project.
+This repository contains the 
 
 # Installation
 
@@ -45,19 +45,20 @@ DATASET_DIR is where the datasets are saved, and if it doesn't exist the dataset
 
 # dataset_prepare
 
-Download and pre-process the MSEABI, ESLTTS, SPMIR, primock57, TORGO datasets, including:
+Download and pre-process the [MSEABI](https://www.openslr.org/83/), [ESLTTS](https://github.com/mushanshanshan/ESLTTS?tab=readme-ov-file), [SPMIR](https://www.nature.com/articles/s41597-022-01423-1), [primock57](https://github.com/babylonhealth/primock57), and [TORGO](https://www.cs.toronto.edu/~complingweb/data/TORGO/torgo.html) datasets, including:
 
 - filtering corrupt or empty audio files
 - audio length filtering, e.g. identifying samples that are too short to contain speech (< 0.4 seconds)
-- normalise transcripts (remove punctuation, )
+- normalise transcripts (remove punctuation, normalise case, normalise numbers, remove dysfluencies)
 
-The datasets and pre-processing steps can be modified in the config.yaml file. 
+The datasets included and transcription normalisation steps can be modified in the config.yaml file. 
 
 NOTE: 
-- The TORGO pre-processing is from https://github.com/WingZLeung/M-TTDS. Please refer to the repo for full details, and please cite the paper if you use the code in your work.
-- The DIAC dataset was also processed as part of this project, but as the dataset is request only. Please contact daicwoz@ict.usc.edu r.e. requesting the dataset and License Agreement(s). Once this has been completed, you can update the prepare_DIAC.py file with the download url and process the dataset.
+- The TORGO dataset pre-processing is from https://github.com/WingZLeung/M-TTDS. Please refer to the repo for full details, and please cite the paper if you use the code in your work.
+- The [DIAC](https://dcapswoz.ict.usc.edu/) dataset was also processed as part of this project, but as the dataset is request links in the prepare_DIAC python script have been redacted. Please see https://dcapswoz.ict.usc.edu/ r.e. requesting the dataset and License Agreement(s). Once this has been completed, you can update the prepare_DIAC.py file with the download url and process the dataset.
 
 
+Use:
 
 ```bash
 cd ASR_Core20Plus5 
@@ -65,3 +66,5 @@ cd ASR_Core20Plus5
 python ./prepare_datasets.py <DATASET_DIR> --output_dir <OUTPUT_DIR>
 
 ```
+
+DATASET_DIR is where the datasets are saved, and if it doesn't exist the datasets will downloaded and extracted here. OUTPUT_DIR is where the csv manifests will be saved.
