@@ -107,9 +107,6 @@ def mix_primock_audio(primock_dir, esl_dict):
         pt_tg = os.path.join(tg_dir, f"{tag}_patient.TextGrid")
         transcript = os.path.join(transcript_dir, f"{tag}.txt")  # get corresponding transcript file
         if os.path.exists(dr_tg) and os.path.exists(pt_tg) and os.path.exists(transcript):
-            print(f"DEBUG: esl_dict type: {type(esl_dict)}")
-            print(f"DEBUG: Available keys (first 3): {list(esl_dict.keys())[:3]}")
-            print(f"DEBUG: Looking for tag: '{tag}'")
             esl_num = esl_dict[tag][-1]    # esl annotations are added to metadata. Modify the primock_esl.yaml in the repo root as required.
             if esl_num == 1:
                 esl = 'esl'

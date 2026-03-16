@@ -61,7 +61,7 @@ def check_DIAC(DIAC_dir):
     print("Cleanup and extraction complete.")
 
 
-    
+
 def create_csv(target_dir, configs):
     '''
     create a .csv manifest
