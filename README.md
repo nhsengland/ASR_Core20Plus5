@@ -75,7 +75,17 @@ DATASET_DIR is where the datasets are saved, and if it doesn't exist the dataset
 
 # process_audio
 
-Apply audio processing steps to audio files. 
+Apply audio processing steps to audio files. Currently available:
+
+Denoising:
+- [MetricGAN+](https://arxiv.org/abs/2104.03538)
+- [Noisereduce](https://github.com/timsainb/noisereduce for details)
+Voice Activity Detection (VAD)
+- [Silero](https://github.com/snakers4/silero-vad). Note: 'filter' will use VAD to filter non-speech frames, and 'segment' will also use VAD to segment audio to the 'chunk_length_sec' specified in the configs.
+Normalisation:
+- RMS, loudness and peak normalisation.
+
+Audio processing steps can be toggled on and off with the 'enabled' flag in the .yaml file, and the above methods can be specified with the 'method' keys.
 
 Use:
 ```bash
@@ -85,4 +95,6 @@ python ./process_audio.py <DATASET_DIR> --csv_dir <CSV_DIR> --output_dir <OUTPUT
 
 ```
 
-DATASET_DIR is the root dir of where your datasets are saved. CSV_DIR is where the .csv dataset manifests are saved. You can also process audio for your own dataset(s) by saving a .csv to this dir (as long as the .csv has an 'audio' column with audio paths). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file 'f{dataset name}.csv'. OUTPUT_DIR is where the new .csv manifests will be saved, with updated processed audio paths.
+DATASET_DIR is the root dir of where your datasets are saved. 
+CSV_DIR is where the .csv dataset manifests are saved. You can also process audio for your own dataset(s) by saving a .csv to this dir (as long as the .csv has an 'audio' column with audio paths). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file 'f{dataset name}.csv' saved in CSV_DIR.
+OUTPUT_DIR is where the new .csv manifests will be saved, with updated processed audio paths.
