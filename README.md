@@ -77,13 +77,13 @@ DATASET_DIR is where the datasets are saved, and if it doesn't exist the dataset
 
 Apply audio processing steps to audio files. Currently available:
 
-Denoising:
-- [MetricGAN+](https://arxiv.org/abs/2104.03538)
-- [Noisereduce](https://github.com/timsainb/noisereduce for details)
-Voice Activity Detection (VAD)
-- [Silero](https://github.com/snakers4/silero-vad). Note: 'filter' will use VAD to filter non-speech frames, and 'segment' will also use VAD to segment audio to the 'chunk_length_sec' specified in the configs.
-Normalisation:
-- RMS, loudness and peak normalisation.
+- Denoising:
+    - [MetricGAN+](https://arxiv.org/abs/2104.03538)
+    - [Noisereduce](https://github.com/timsainb/noisereduce for details)
+- Voice Activity Detection (VAD)
+    - [Silero](https://github.com/snakers4/silero-vad). Note: 'filter' will use VAD to filter non-speech frames, and 'segment' will also use VAD to segment audio to the 'chunk_length_sec' specified in the configs.
+- Normalisation:
+    - RMS, loudness and peak normalisation.
 
 Audio processing steps can be toggled on and off with the 'enabled' flag in the .yaml file, and the above methods can be specified with the 'method' keys.
 
