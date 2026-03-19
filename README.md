@@ -85,7 +85,7 @@ Apply audio processing steps to audio files. Currently available:
 - Normalisation:
     - RMS, loudness and peak normalisation.
 
-Audio processing steps can be toggled on and off with the 'enabled' flag in the .yaml file, and the above methods can be specified with the 'method' keys.
+Audio processing steps can be toggled on and off with the 'enabled' flag in the .yaml file, and the above methods can be specified with the nested 'method' keys.
 
 Use:
 ```bash
@@ -97,4 +97,4 @@ python ./process_audio.py <DATASET_DIR> --csv_dir <CSV_DIR> --output_dir <OUTPUT
 
 DATASET_DIR is the root dir of where your datasets are saved. CSV_DIR is where the .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with updated processed audio paths.  
 
-To process audio for your own dataset(s): Save a .csv to the CSV_DIR (the .csv will need to have an 'audio' column with audio paths). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file saved in CSV_DIR as'f{dataset name}.csv'.
+To process audio for your own dataset(s): Save a .csv to the CSV_DIR (the .csv will need to have an 'audio' column with audio paths). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file saved in CSV_DIR as 'f{dataset name}.csv'.
