@@ -12,6 +12,9 @@ The following dependencies are required:
 # dependencies for prepare_dataset
 pip install soundfile librosa tqdm pandas "numpy<2" PyYAML TextGrid scispacy nemo_text_processing gdown whisper_normalizer
 
+# additional dependencies for audio processing
+pip install speechbrain pyloudnorm transformers 
+conda install pytorch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 pytorch-cuda=12.4 -c pytorch -c nvidia -y
 ```
 
 Specific datasets used in this project require additional tools:
@@ -68,3 +71,16 @@ python ./prepare_datasets.py <DATASET_DIR> --output_dir <OUTPUT_DIR>
 ```
 
 DATASET_DIR is where the datasets are saved, and if it doesn't exist the datasets will downloaded and extracted here. OUTPUT_DIR is where the csv manifests will be saved.
+
+
+# process_audio
+
+Apply audio processing steps to audio files. 
+
+Use:
+```bash
+cd ASR_Core20Plus5 
+
+python ./process_audio.py <DATASET_DIR> --output_dir <OUTPUT_DIR>
+
+```
