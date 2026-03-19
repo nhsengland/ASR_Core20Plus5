@@ -10,7 +10,7 @@ The following dependencies are required:
 
 ```bash
 # dependencies for prepare_dataset
-pip install soundfile librosa tqdm pandas "numpy<2" PyYAML TextGrid scispacy nemo_text_processing gdown
+pip install soundfile librosa tqdm pandas "numpy<2" PyYAML TextGrid scispacy nemo_text_processing gdown whisper_normalizer
 
 ```
 
@@ -54,7 +54,7 @@ Download and pre-process the [MSEABI](https://www.openslr.org/83/), [ESLTTS](htt
 The datasets included and transcription normalisation steps can be modified in the config.yaml file. 
 
 NOTE: 
-- The TORGO dataset pre-processing is from https://github.com/WingZLeung/M-TTDS. Please refer to the repo for full details, and please cite the paper if you use the code in your work.
+- The TORGO dataset pre-processing is from https://github.com/WingZLeung/M-TTDS. Please refer to the repo for full details, and please cite the paper if you use the code to process the TORGO in your work.
 - The [DIAC](https://dcapswoz.ict.usc.edu/) dataset was also processed as part of this project, but as the dataset is request only, url links in the prepare_DIAC python script have been redacted. Please see https://dcapswoz.ict.usc.edu/ r.e. requesting the dataset and License Agreement(s). Once this has been completed, you can update the prepare_DIAC.py file with the download url and process the dataset.
 
 

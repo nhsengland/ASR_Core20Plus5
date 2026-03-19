@@ -93,7 +93,8 @@ def main(dataset_dir, config_path, output_dir):
     MSEABI_dir = os.path.join(dataset_dir,'MSEABI')
     check_MSEABI(MSEABI_dir)
     df, text_file = create_csv(MSEABI_dir, d_configs)
-    Processor = ds.Audio_Processor(df, OUT, 'MSEABI',  text_file=text_file, batch_size=configs['dataset']['batch_size'])
+    Processor = ds.Audio_Processor(df, OUT, 'MSEABI',  text_file=text_file, target_SR=configs['sampling_rate'], 
+                                   batch_size=configs['dataset']['batch_size'])
     
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="")

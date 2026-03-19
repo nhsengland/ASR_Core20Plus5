@@ -103,7 +103,7 @@ def main(dataset_dir, config_path, output_dir):
                                                         remove_hyphen=d_configs['remove_hyphen'],
                                                         remove_dysfluencies=d_configs['remove_dysfluencies']
                                                     )
-    Processor = ds.Audio_Processor(df, OUT, 'SPMIR', batch_size=d_configs['batch_size'])
+    Processor = ds.Audio_Processor(df, OUT, 'SPMIR', target_SR=configs['sampling_rate'], batch_size=d_configs['batch_size'])
 
 
 if __name__ == "__main__":

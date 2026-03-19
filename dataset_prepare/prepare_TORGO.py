@@ -183,7 +183,8 @@ def main(dataset_dir, config_path, output_dir):
     df = Process_TORGO.df 
     OUT = Process_TORGO.OUT
     text_file = Process_TORGO.text_file
-    Processor = ds.Audio_Processor(df, OUT, 'TORGO', DURATION_MAX=60, text_file=text_file, batch_size=configs['dataset']['batch_size'])
+    Processor = ds.Audio_Processor(df, OUT, 'TORGO', DURATION_MAX=60, text_file=text_file, target_SR=configs['sampling_rate'],
+                                   batch_size=configs['dataset']['batch_size'])
     checked_csv = Processor.checked_csv
 
 

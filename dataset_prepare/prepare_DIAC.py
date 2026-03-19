@@ -129,7 +129,7 @@ def main(dataset_dir, config_path, output_dir):
     DIAC_dir = os.path.join(dataset_dir, 'DIAC')
     check_DIAC(DIAC_dir)
     df = create_csv(DIAC_dir, configs)
-    Processor = ds.Audio_Processor(df, OUT, 'DIAC', batch_size=d_configs['batch_size'])
+    Processor = ds.Audio_Processor(df, OUT, 'DIAC', target_SR=configs['sampling_rate'], batch_size=d_configs['batch_size'])
     
 
 if __name__ == "__main__":

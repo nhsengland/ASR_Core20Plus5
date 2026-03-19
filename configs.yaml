@@ -3,6 +3,7 @@
 # Note: if using the primock dataset, you will need to have git-lfs set up to access the audio files (see https://git-lfs.github.com/), and SoX.
 datasets: ['TORGO', 'MSEABI', 'ESLTTS', 'SPMIR', 'primock57']
 seed: 42
+sampling_rate: 16000
 
 # dataset processing params
 dataset:    
@@ -12,3 +13,22 @@ dataset:
   normalise_numbers: True
   remove_hyphen: True
   remove_dysfluencies: True
+
+# audio processing params
+audio_processing:
+  denoise:
+    enabled: False
+    method: MetricGAN+    # Options: 'MetricGAN+', 'SNP'
+  vad:
+    enabled: True
+    method: Silero        # Options: 'Silero'
+    mode: filter      # Options: filter, segment
+    threshold: 0.3        # for silero
+    chunk_length_sec: 20
+    min_chunk_sec: 0.3
+  normalisation:
+    enabled: False
+    method: RMS           # Options: 'peak', 'RMS', 'loudness'
+    params:
+      target_rms: 0.1     # for RMS
+      target_lufs: -16.0  # for loudness

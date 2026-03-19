@@ -91,7 +91,7 @@ def main(dataset_dir, config_path, output_dir):
     ESLTTS_dir = os.path.join(dataset_dir,'ESLTTS')
     check_ESLTTS(ESLTTS_dir)
     df = make_csv(ESLTTS_dir, configs)
-    Processor = ds.Audio_Processor(df, OUT, 'ESLTTS', batch_size=d_configs['batch_size'])
+    Processor = ds.Audio_Processor(df, OUT, 'ESLTTS', target_SR=configs['sampling_rate'], batch_size=d_configs['batch_size'])
 
 
 

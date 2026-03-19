@@ -1,5 +1,6 @@
 import os
 import re
+import sys
 import string
 import tarfile
 import glob
@@ -16,6 +17,7 @@ import scispacy
 import spacy
 from scispacy.linking import EntityLinker
 from collections import Counter
+from whisper_normalizer.basic import BasicTextNormalizer
 import logging
 import warnings
 from nemo_text_processing.inverse_text_normalization.inverse_normalize import InverseNormalizer
@@ -27,6 +29,7 @@ def get_file_list(extension, file_dir, recursive=True):
     '''
     Returns a list of all files with the specified extension.
     '''
+    file_dir = os.path.expanduser(file_dir)
     if isinstance(extension, str):
         extensions = [extension]
     else:
@@ -39,6 +42,32 @@ def get_file_list(extension, file_dir, recursive=True):
     print(f"Total {extension} files found: {len(file_list)}")
     return file_list
 
+def get_results_dir(configs):
+    '''
+    Function to create processed_audio/results dir name depending on audio processing configs
+    '''
+    audio_cfg = configs.get('audio_processing', {})
+    d_cfg = audio_cfg.get('denoise', {})
+    if d_cfg.get('enabled'):
+        denoise_name = str(d_cfg.get('method', 'unknown')).lower()
+    else:
+        denoise_name = "no_denoise"
+
+    v_cfg = audio_cfg.get('vad', {})
+    if v_cfg.get('enabled'):
+        method = str(v_cfg.get('method', 'silero')).lower()
+        mode = str(v_cfg.get('mode', 'filter')).lower()
+        vad_name = f"{method}_{mode}"
+    else:
+        vad_name = "no_vad"
+    n_cfg = audio_cfg.get('normalisation', {})
+    if n_cfg.get('enabled'):
+        norm_name = str(n_cfg.get('method', 'unknown')).lower()
+    else:
+        norm_name = "no_norm"
+    folder_name = f"{denoise_name}_{vad_name}_{norm_name}"
+    return folder_name
+    
 def load_yaml(yaml_file):
     '''
     Load a .yaml file
@@ -54,12 +83,11 @@ def load_yaml(yaml_file):
         print(f"Error parsing YAML file: {e}")
         return {}
 
-
 def _remove_dysfluencies(text):
     '''
     remove filter words from a text
     '''
-    # dysfluency words determined by manual evaluation of project datasets, modify as requried.
+    # filler words determined by manual evaluation of project datasets, modify as requried.
     filter_words = {'um', 'uh', 'ohh', 'mmm', 'oh', 'ah', 'eh', 'erm'}
     # match filter words (as whole words (\b))
     pattern = r'\b(' + '|'.join(filter_words) + r')\b'
@@ -67,29 +95,54 @@ def _remove_dysfluencies(text):
     text = re.sub(r'\s+', ' ', text).strip()
     return text
 
-
 itn = InverseNormalizer(lang='en')
+def chunk_text(text, max_chars=800):
+    """
+    Split itn sentences into chunks for inverse text normalisation by max character length. Some predictions for some datasets 
+    were too long/lacked puncuation for itn.split_text_into_sentences and therefore this method was more consistent.
+    """
+    sentences = itn.split_text_into_sentences(text)
+    chunks = []
+    for sentence in sentences:
+        if len(sentence) <= max_chars:
+            chunks.append(sentence)
+        else:  # split sentence
+            words = sentence.split()
+            current = []
+            current_len = 0
+            for word in words:
+                if current_len + len(word) + 1 > max_chars and current:
+                    chunks.append(" ".join(current))
+                    current = [word]
+                    current_len = len(word)
+                else:
+                    current.append(word)
+                    current_len += len(word) + 1
+            if current:
+                chunks.append(" ".join(current))
+    return chunks
+
 def pre_process_transcript(text, lowercase=True, remove_punctuation=True, normalise_numbers=True, remove_hyphen=True, remove_dysfluencies=True):
     '''
-    normalise transcripts
+    normalise transcripts as per config toggles.
     '''
     if remove_hyphen:
         text = re.sub(r'[‑–—-]', ' ', text)
     if remove_dysfluencies:
         text = _remove_dysfluencies(text)
     if normalise_numbers:
-        sentences = itn.split_text_into_sentences(text)
-        normalized = itn.inverse_normalize_list(sentences, verbose=False)
+        chunks = chunk_text(text, max_chars=800)
+        normalized = itn.inverse_normalize_list(chunks, verbose=False)
         text = " ".join(normalized)
     if lowercase:
         text = text.lower()
     if remove_punctuation:
-        # text = text.replace("'", "") # handle apostrophes
         text = re.sub(r"[‘’'´`]", "", text)
         other_punct = string.punctuation.replace("'", "")
         punct_pattern = f"[{re.escape(other_punct)}]"
         text = re.sub(punct_pattern, ' ', text)
-        text = re.sub(r'\s+', ' ', text).strip() # remvoe multiple white space        
+        text = re.sub(r'\s+', ' ', text).strip() # remove multiple white space  
+    text = normalizer(text) # basic text normaliser
     return text
     
 class Audio_Processor():
