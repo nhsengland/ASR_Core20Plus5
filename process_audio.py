@@ -332,7 +332,7 @@ def processing_loop(processor, configs, dataset_dir, csv_dir, output_dir):
         if all_rows:
             processed_df = pd.DataFrame(all_rows)
             processed_df.to_csv(os.path.join(output_dir, f"{dataset}.csv"), index=False)
-            print(f"--> Saved {len(processed_df)} files.")
+            print(f"--> Saved {len(processed_df)} audio files.")
         # create csv of failed audio
         if failed_entries:
             pd.DataFrame(failed_entries).to_csv(

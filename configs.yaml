@@ -32,3 +32,12 @@ audio_processing:
     params:
       target_rms: 0.1     # for RMS
       target_lufs: -16.0  # for loudness
+
+# ASR inference params
+ASR:
+  ASR_models: ["patrickvonplaten/wavlm-libri-clean-100h-large","facebook/wav2vec2-large-960h-lv60-self", 
+              "facebook/hubert-large-ls960-ft", "olmo-small", "openai/whisper-large-v3"]
+  batch_size: 4
+  chunk_length_s: 20
+  stride_length_s: 5
+  whisper_generate_datasets: ['ESLTTS', 'TORGO', 'MSEABI']   # Use Whisper Generate with these datasets. Default is HF pipeline for Whisper.

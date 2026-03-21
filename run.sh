@@ -28,3 +28,9 @@ echo "Running process_audio.py..."
 echo ""
 
 python ./process_audio.py "$DATASET_DIR" --csv_dir "$OUTPUT_DIR/datasets" --output_dir "$OUTPUT_DIR"
+
+
+echo "Running run_inference.py..."
+echo ""
+
+python ./run_inference.py "$DATASET_DIR" --output_dir "$OUTPUT_DIR"
