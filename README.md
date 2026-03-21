@@ -102,9 +102,13 @@ To process audio for your own dataset(s): save a .csv to the CSV_DIR (the .csv w
 
 # run_inference
 
-Perform ASR inference on audio files. The pipeline has currently been tested on:
+Perform ASR inference on audio files. The pipeline inclues (and has been tested on):
 
-
+- [WavLM](https://huggingface.co/docs/transformers/en/model_doc/wavlm).
+- [Wav2Vec2](https://huggingface.co/docs/transformers/en/model_doc/wav2vec2).
+- [HuBERT](https://huggingface.co/docs/transformers/en/model_doc/hubert).
+- [Whisper](https://huggingface.co/docs/transformers/en/model_doc/whisper).
+- [OlMOASR](https://github.com/allenai/OLMoASR).
 
 Use:
 ```bash
