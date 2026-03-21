@@ -104,11 +104,10 @@ To process audio for your own dataset(s): save a .csv to the CSV_DIR (the .csv w
 
 Perform ASR inference on audio files. The pipeline inclues (and has been tested on):
 
-- [WavLM](https://huggingface.co/docs/transformers/en/model_doc/wavlm).
-- [Wav2Vec2](https://huggingface.co/docs/transformers/en/model_doc/wav2vec2).
-- [HuBERT](https://huggingface.co/docs/transformers/en/model_doc/hubert).
-- [Whisper](https://huggingface.co/docs/transformers/en/model_doc/whisper).
-- [OlMOASR](https://github.com/allenai/OLMoASR).
+- [WavLM](https://huggingface.co/docs/transformers/en/model_doc/wavlm), [Wav2Vec2](https://huggingface.co/docs/transformers/en/model_doc/wav2vec2), [HuBERT](https://huggingface.co/docs/transformers/en/model_doc/hubert), [Whisper](https://huggingface.co/docs/transformers/en/model_doc/whisper), [OlMOASR](https://github.com/allenai/OLMoASR).
+
+The ASR models included can be modified in the ASR configs.  
+Note: if a new ASR model ID is added to configs['ASR']['ASR_models'] array it will default to HF pipeline with model=model ID. 
 
 Use:
 ```bash
