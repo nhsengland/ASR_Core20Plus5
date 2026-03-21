@@ -97,4 +97,23 @@ python ./process_audio.py <DATASET_DIR> --csv_dir <CSV_DIR> --output_dir <OUTPUT
 
 DATASET_DIR is the root dir of where your datasets are saved. CSV_DIR is where the .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with updated processed audio paths.  
 
-To process audio for your own dataset(s): Save a .csv to the CSV_DIR (the .csv will need to have an 'audio' column with audio paths). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file saved in CSV_DIR as 'f{dataset name}.csv'.
+To process audio for your own dataset(s): save a .csv to the CSV_DIR (the .csv will need to have an 'audio' column with audio paths). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file saved in CSV_DIR as 'f{dataset name}.csv'.
+
+
+# run_inference
+
+Perform ASR inference on audio files. The pipeline has currently been tested on:
+
+
+
+Use:
+```bash
+cd ASR_Core20Plus5 
+
+python ./run_inference.py <DATASET_DIR> --input_dir <INPUT_DIR> --output_dir <OUTPUT_DIR>
+
+```
+
+DATASET_DIR is the root dir of where your datasets are saved. INPUT_DIR is where the input .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with updated 'prediction' column with the ASR transcripts.
+
+To perform ASR inference on your own dataset(s): save a .csv to the CSV_DIR (the .csv will need to have an 'audio' column with audio paths, and a 'label' column with ground truth transcriptions). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file saved in INPUT_DIR as 'f{dataset name}.csv'.
