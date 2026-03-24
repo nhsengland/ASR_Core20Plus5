@@ -142,7 +142,8 @@ def pre_process_transcript(text, lowercase=True, remove_punctuation=True, normal
         punct_pattern = f"[{re.escape(other_punct)}]"
         text = re.sub(punct_pattern, ' ', text)
         text = re.sub(r'\s+', ' ', text).strip() # remove multiple white space  
-    text = normalizer(text) # basic text normaliser
+    if basictextnormalizer:
+        text = normalizer(text) # basic text normaliser
     return text
     
 class Audio_Processor():

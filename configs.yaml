@@ -5,14 +5,16 @@ datasets: ['TORGO', 'MSEABI', 'ESLTTS', 'SPMIR', 'primock57']
 seed: 42
 sampling_rate: 16000
 
-# dataset processing params
+# dataset processing params. The steps appear in the order that they will be implemented.
 dataset:    
   batch_size: 4
-  lowercase: True
-  remove_punctuation: True
-  normalise_numbers: True
   remove_hyphen: True
-  remove_dysfluencies: True
+  remove_dysfluencies: True   # filter filler words
+  normalise_numbers: False    # inverse text normalisation
+  lowercase: False
+  remove_punctuation: False
+  basictextnormalizer: True   # Whisper BasicTextNormalizer (remove symbols and diacritics, normalise to lower case, remove words between brackets and parenthesis, collapse whitespace)
+  
 
 # audio processing params
 audio_processing:

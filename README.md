@@ -15,6 +15,16 @@ pip install soundfile librosa tqdm pandas "numpy<2" PyYAML TextGrid scispacy nem
 # additional dependencies for audio processing
 pip install speechbrain pyloudnorm transformers 
 conda install pytorch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 pytorch-cuda=12.4 -c pytorch -c nvidia -y
+
+# additional dependencies for run_inference
+pip install datasets evaluate jiwer pyctcdecode https://github.com/kpu/kenlm/archive/master.zip
+```
+
+Alternatively:
+```bash
+cd ASR_Core20Plus5 # Move to the repo root
+
+pip install -r requirements.txt
 ```
 
 Specific datasets used in this project require additional tools:
@@ -104,10 +114,10 @@ To process audio for your own dataset(s): save a .csv to the CSV_DIR (the .csv w
 
 Perform ASR inference on audio files. The pipeline inclues (and has been tested on):
 
-- [WavLM](https://huggingface.co/docs/transformers/en/model_doc/wavlm), [Wav2Vec2](https://huggingface.co/docs/transformers/en/model_doc/wav2vec2), [HuBERT](https://huggingface.co/docs/transformers/en/model_doc/hubert), [Whisper](https://huggingface.co/docs/transformers/en/model_doc/whisper), [OlMOASR](https://github.com/allenai/OLMoASR).
+- [WavLM](https://huggingface.co/docs/transformers/en/model_doc/wavlm), [Wav2Vec2](https://huggingface.co/docs/transformers/en/model_doc/wav2vec2), [HuBERT](https://huggingface.co/docs/transformers/en/model_doc/hubert), [Whisper](https://huggingface.co/docs/transformers/en/model_doc/whisper), and [OlMOASR](https://github.com/allenai/OLMoASR).
 
-The ASR models included can be modified in the ASR configs.  
-Note: if a new ASR model ID is added to configs['ASR']['ASR_models'] array it will default to HF pipeline with model=model ID. 
+The ASR models included in run_inference can be modified in the ASR configs.  
+Note: if a new ASR model ID is added to the configs['ASR']['ASR_models'] array it will default to [HF pipeline](https://huggingface.co/docs/transformers/en/main_classes/pipelines) with model=model ID. 
 
 Use:
 ```bash
@@ -117,6 +127,6 @@ python ./run_inference.py <DATASET_DIR> --input_dir <INPUT_DIR> --output_dir <OU
 
 ```
 
-DATASET_DIR is the root dir of where your datasets are saved. INPUT_DIR is where the input .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with updated 'prediction' column with the ASR transcripts.
+DATASET_DIR is the root dir of where your datasets are saved. INPUT_DIR is where the input .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with an updated 'prediction' column with the ASR transcripts.
 
 To perform ASR inference on your own dataset(s): save a .csv to the CSV_DIR (the .csv will need to have an 'audio' column with audio paths, and a 'label' column with ground truth transcriptions). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file saved in INPUT_DIR as 'f{dataset name}.csv'.
