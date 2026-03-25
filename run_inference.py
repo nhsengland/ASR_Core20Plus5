@@ -23,7 +23,6 @@ from tqdm.auto import tqdm
 import warnings
 # from nemo.collections.asr.models import EncDecCTCModel, EncDecRNNTModel
 
-import warnings
 warnings.filterwarnings("ignore", category=UserWarning, message="Support for mismatched key_padding_mask.*")
 
 
@@ -415,7 +414,7 @@ def inference_loop(configs, csv_dir, output_dir, device):
 
 def merge_segment_df(df):
     '''
-    Convert VAD segmented df to be consistent with non-segmented manifests. Merge segmened audio by original wav and 
+    Convert VAD segmented df to be consistent with non-segmented manifests. Merge segmented audio by original wav and
     concatenate segmented transcript predictions.
     '''
     if 'original_wav' not in df.columns:

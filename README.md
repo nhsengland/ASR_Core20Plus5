@@ -1,6 +1,6 @@
-# NHSE ASR Core20PLUS5 
+# NHSE ASR Core20PLUS5
 
-This repository contains the 
+This repository contains the code for an end-to-end ASR (Automatic Speech Recognition) pipeline designed to process healthcare speech datasets and evaluate ASR model performance.
 
 # Installation
 

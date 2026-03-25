@@ -1,0 +1,28 @@
+# Dependencies for prepare_dataset
+soundfile
+librosa
+tqdm
+pandas
+numpy<2
+PyYAML
+TextGrid
+scispacy
+nemo_text_processing
+gdown
+whisper_normalizer
+
+# Additional dependencies for audio processing
+speechbrain
+pyloudnorm
+transformers
+
+# Additional dependencies for run_inference
+datasets
+evaluate
+jiwer
+pyctcdecode
+https://github.com/kpu/kenlm/archive/master.zip
+
+# Note: PyTorch dependencies should be installed separately based on your platform:
+# conda install pytorch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 pytorch-cuda=12.4 -c pytorch -c nvidia -y
+# Or use pip: https://pytorch.org/get-started/locally/
