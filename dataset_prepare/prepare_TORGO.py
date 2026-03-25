@@ -35,7 +35,8 @@ class TORGO_Processor():
                                             remove_punctuation=self.d_configs['remove_punctuation'],
                                             normalise_numbers=self.d_configs['normalise_numbers'], 
                                             remove_hyphen=self.d_configs['remove_hyphen'],
-                                            remove_dysfluencies=self.d_configs['remove_dysfluencies']
+                                            remove_dysfluencies=self.d_configs['remove_dysfluencies'],
+                                            basictextnormalizer=d_configs['basictextnormalizer'],
                                           )
         self.df = self.make_csv(self.OUT, self.wav_lst, self.text_labels, self.text_file)
     

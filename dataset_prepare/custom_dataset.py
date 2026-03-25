@@ -122,7 +122,8 @@ def chunk_text(text, max_chars=800):
                 chunks.append(" ".join(current))
     return chunks
 
-def pre_process_transcript(text, lowercase=True, remove_punctuation=True, normalise_numbers=True, remove_hyphen=True, remove_dysfluencies=True):
+def pre_process_transcript(text, lowercase=True, remove_punctuation=True, normalise_numbers=True, remove_hyphen=True, 
+                           remove_dysfluencies=True, basictextnormalizer=True):
     '''
     normalise transcripts as per config toggles.
     '''

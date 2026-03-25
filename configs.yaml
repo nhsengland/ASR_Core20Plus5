@@ -10,7 +10,7 @@ dataset:
   batch_size: 4
   remove_hyphen: True
   remove_dysfluencies: True   # filter filler words
-  normalise_numbers: False    # inverse text normalisation
+  normalise_numbers: True    # inverse text normalisation
   lowercase: False
   remove_punctuation: False
   basictextnormalizer: True   # Whisper BasicTextNormalizer (remove symbols and diacritics, normalise to lower case, remove words between brackets and parenthesis, collapse whitespace)

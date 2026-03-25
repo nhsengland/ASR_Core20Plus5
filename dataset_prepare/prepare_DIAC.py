@@ -93,7 +93,8 @@ def create_csv(target_dir, configs):
                                 remove_punctuation=d_configs['remove_punctuation'],
                                 normalise_numbers=d_configs['normalise_numbers'], 
                                 remove_hyphen=d_configs['remove_hyphen'],
-                                remove_dysfluencies=d_configs['remove_dysfluencies']
+                                remove_dysfluencies=d_configs['remove_dysfluencies'],
+                                basictextnormalizer=d_configs['basictextnormalizer'],
                                 )
             row_data = {
                 'audio': audio_path,

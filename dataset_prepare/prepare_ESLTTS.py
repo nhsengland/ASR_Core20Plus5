@@ -66,7 +66,8 @@ def make_csv(target_dir, configs):
                                 remove_punctuation=d_configs['remove_punctuation'],
                                 normalise_numbers=d_configs['normalise_numbers'], 
                                 remove_hyphen=d_configs['remove_hyphen'],
-                                remove_dysfluencies=d_configs['remove_dysfluencies']
+                                remove_dysfluencies=d_configs['remove_dysfluencies'],
+                                basictextnormalizer=d_configs['basictextnormalizer'],
                                 )
             esl_dir = audio_path.split('/')[-2]
             esl = '_'.join(esl_dir.split('_')[0:1])

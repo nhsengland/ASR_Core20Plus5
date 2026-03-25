@@ -142,7 +142,8 @@ def main(dataset_dir, config_path, dict_path, output_dir):
                                                         remove_punctuation=d_configs['remove_punctuation'],
                                                         normalise_numbers=d_configs['normalise_numbers'], 
                                                         remove_hyphen=d_configs['remove_hyphen'],
-                                                        remove_dysfluencies=d_configs['remove_dysfluencies']
+                                                        remove_dysfluencies=d_configs['remove_dysfluencies'],
+                                                        basictextnormalizer=d_configs['basictextnormalizer'],
                                                     )
     Processor = ds.Audio_Processor(df, OUT, 'primock57', target_SR=configs['sampling_rate'], batch_size=d_configs['batch_size'])
 
