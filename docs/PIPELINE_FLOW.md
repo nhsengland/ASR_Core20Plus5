@@ -1,64 +1,19 @@
 # Pipeline Flow Documentation
 
-## Quick Start
+## Overview
 
-**Single command** - Run the entire pipeline:
+ASR_Core20Plus5 processes healthcare speech datasets through a three-stage pipeline: Dataset Preparation → Audio Processing → ASR Inference.
+
+**Run the pipeline:**
 ```bash
 ./run.sh <DATASET_DIR> <OUTPUT_DIR>
 ```
 
-**Individual stages** - Run with custom configurations:
-```bash
-# Stage 1: Dataset Preparation
-python prepare_datasets.py <DATASET_DIR> --output_dir <OUTPUT_DIR>
-
-# Stage 2: Audio Processing
-python process_audio.py <DATASET_DIR> --csv_dir <CSV_DIR> --output_dir <OUTPUT_DIR>
-
-# Stage 3: ASR Inference
-python run_inference.py <DATASET_DIR> --output_dir <OUTPUT_DIR>
-```
-
-**Configuration** - Edit `configs.yaml` to control pipeline behavior.
+**Configure:** Edit `configs.yaml` to control processing options.
 
 ---
 
-## User Interaction Overview
-
-```mermaid
-flowchart TB
-    subgraph User["👤 User Input"]
-        datasets[DATASET_DIR<br/>Where datasets are/will be stored]
-        output[OUTPUT_DIR<br/>Where results are saved]
-        config[configs.yaml<br/>Pipeline configuration]
-    end
-
-    subgraph Pipeline["🔄 Pipeline Execution"]
-        run[./run.sh or individual scripts]
-    end
-
-    subgraph Results["📊 Outputs"]
-        csv1[CSV manifests]
-        audio[Processed audio files]
-        pred[ASR predictions + metrics]
-    end
-
-    datasets --> run
-    output --> run
-    config --> run
-
-    run --> csv1
-    run --> audio
-    run --> pred
-
-    style User fill:#e1f5ff
-    style Pipeline fill:#fff4e1
-    style Results fill:#e8f5e9
-```
-
----
-
-## Three-Stage Pipeline Flow
+## Complete Data Flow
 
 ```mermaid
 flowchart TB
