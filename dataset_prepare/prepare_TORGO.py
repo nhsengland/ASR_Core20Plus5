@@ -11,7 +11,7 @@ import random
 import yaml
 import argparse
 import re
-
+from whisper_normalizer.basic import BasicTextNormalizer
 import dataset_prepare.custom_dataset as ds
 
 import logging
@@ -36,7 +36,7 @@ class TORGO_Processor():
                                             normalise_numbers=self.d_configs['normalise_numbers'], 
                                             remove_hyphen=self.d_configs['remove_hyphen'],
                                             remove_dysfluencies=self.d_configs['remove_dysfluencies'],
-                                            basictextnormalizer=d_configs['basictextnormalizer'],
+                                            basictextnormalizer=self.d_configs['basictextnormalizer'],
                                           )
         self.df = self.make_csv(self.OUT, self.wav_lst, self.text_labels, self.text_file)
     
@@ -89,7 +89,8 @@ class TORGO_Processor():
 
             print("Download and extraction completed.")
     
-    def get_labels(self, text_files, lowercase=True, remove_punctuation=True, normalise_numbers=True, remove_hyphen=True, remove_dysfluencies=True):
+    def get_labels(self, text_files, lowercase=True, remove_punctuation=True, normalise_numbers=True, remove_hyphen=True, 
+                   remove_dysfluencies=True, basictextnormalizer=True):
         '''
         create a dictionary of tag: label for processing
         '''
@@ -106,7 +107,8 @@ class TORGO_Processor():
             if not full_text:
                 continue
             # normalise labels as pre configs
-            full_text = ds.pre_process_transcript(full_text, lowercase, remove_punctuation, normalise_numbers, remove_hyphen)
+            full_text = ds.pre_process_transcript(full_text, lowercase, remove_punctuation, normalise_numbers, remove_hyphen, remove_dysfluencies, 
+            basictextnormalizer)
             text_labels[tag2] = full_text
         return text_labels
     
