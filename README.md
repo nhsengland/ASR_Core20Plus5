@@ -2,6 +2,10 @@
 
 This repository contains the code for an end-to-end ASR (Automatic Speech Recognition) pipeline designed to process healthcare speech datasets and evaluate ASR model performance.
 
+## Documentation
+
+📖 **[Pipeline Flow Documentation](docs/PIPELINE_FLOW.md)** - Visual guide to understanding how data flows through the three-stage pipeline (Dataset Preparation → Audio Processing → ASR Inference), with Mermaid diagrams showing user interaction points and data transformations.
+
 # Installation
 
 **Python 3.10**
