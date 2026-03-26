@@ -14,7 +14,7 @@ logging.getLogger("nemo_text_processing.inverse_text_normalization").setLevel(lo
 
 import dataset_prepare.custom_dataset as ds
 
-def clean_transcript_SPMIR(file_path, lowercase=True, remove_punctuation=True, normalise_numbers=True, remove_hyphen=True, remove_dysfluencies=True):
+def clean_transcript_SPMIR(file_path, d_configs):
     '''
     Clean transcripts and normalise
     '''
@@ -33,7 +33,7 @@ def clean_transcript_SPMIR(file_path, lowercase=True, remove_punctuation=True, n
     text = re.sub(r'^[A-Za-z]+:\s*', '', content, flags=re.MULTILINE)
     text = text.replace('\n', ' ')
     # normalise labels as per configs
-    text = ds.pre_process_transcript(text, lowercase, remove_punctuation, normalise_numbers, remove_hyphen)
+    text = ds.pre_process_transcript(text, d_configs)
     return text
 
 def check_SPMIR(dataset_dir, SPMIR_dir):
@@ -96,14 +96,7 @@ def main(dataset_dir, config_path, output_dir):
     check_SPMIR(dataset_dir, SPMIR_dir)
     df = make_csv_SPMIR(SPMIR_dir)
     print('Pre-processing transcripts...')
-    df['label'] = df['transcript_file'].progress_apply(clean_transcript_SPMIR, 
-                                                        lowercase=d_configs['lowercase'], 
-                                                        remove_punctuation=d_configs['remove_punctuation'],
-                                                        normalise_numbers=d_configs['normalise_numbers'], 
-                                                        remove_hyphen=d_configs['remove_hyphen'],
-                                                        remove_dysfluencies=d_configs['remove_dysfluencies'],
-                                                        basictextnormalizer=d_configs['basictextnormalizer'],
-                                                    )
+    df['label'] = df['transcript_file'].progress_apply(clean_transcript_SPMIR, d_configs=d_configs)
     Processor = ds.Audio_Processor(df, OUT, 'SPMIR', target_SR=configs['sampling_rate'], batch_size=d_configs['batch_size'])
 
 

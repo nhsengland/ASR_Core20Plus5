@@ -87,15 +87,7 @@ def create_csv(target_dir, configs):
             label_df = pd.read_csv(transcript_p)
             transcript_text = ". ".join(label_df['Text'].dropna().astype(str).str.strip())
             # normalise labels as per configs
-            label = ds.pre_process_transcript(
-                                transcript_text,   
-                                lowercase=d_configs['lowercase'], 
-                                remove_punctuation=d_configs['remove_punctuation'],
-                                normalise_numbers=d_configs['normalise_numbers'], 
-                                remove_hyphen=d_configs['remove_hyphen'],
-                                remove_dysfluencies=d_configs['remove_dysfluencies'],
-                                basictextnormalizer=d_configs['basictextnormalizer'],
-                                )
+            label = ds.pre_process_transcript(transcript_text, d_configs)
             row_data = {
                 'audio': audio_path,
                         'label': label,

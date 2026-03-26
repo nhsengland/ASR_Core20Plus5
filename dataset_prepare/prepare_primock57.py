@@ -42,7 +42,7 @@ def check_primock57(primock_dir, output_dir):
         print(f"Primock57 dataset already exists at {primock_dir}. Skipping clone.")
 
 
-def clean_transcript_primock(file_path, lowercase=True, remove_punctuation=True, normalise_numbers=True, remove_hyphen=True, remove_dysfluencies=True):
+def clean_transcript_primock(file_path, d_configs):
     if not os.path.exists(file_path):
         return ""
     with open(file_path, 'r') as f:
@@ -51,7 +51,7 @@ def clean_transcript_primock(file_path, lowercase=True, remove_punctuation=True,
     text = re.sub(r'^[A-Za-z]+:\s*', '', content, flags=re.MULTILINE)
     text = text.replace('\n', ' ')
     # normalise labels as pre configs
-    text = ds.pre_process_transcript(text, lowercase, remove_punctuation, normalise_numbers, remove_hyphen)
+    text = ds.pre_process_transcript(text, d_configs)
     return text
 
 
@@ -137,14 +137,7 @@ def main(dataset_dir, config_path, dict_path, output_dir):
     df = mix_primock_audio(primock_dir, esl_dict)
     print('Pre-processing transcripts...')
     # normalise labels as per configs
-    df['label'] = df['transcript_file'].progress_apply(clean_transcript_primock,
-                                                       lowercase=d_configs['lowercase'], 
-                                                        remove_punctuation=d_configs['remove_punctuation'],
-                                                        normalise_numbers=d_configs['normalise_numbers'], 
-                                                        remove_hyphen=d_configs['remove_hyphen'],
-                                                        remove_dysfluencies=d_configs['remove_dysfluencies'],
-                                                        basictextnormalizer=d_configs['basictextnormalizer'],
-                                                    )
+    df['label'] = df['transcript_file'].progress_apply(clean_transcript_primock, d_configs=d_configs)
     Processor = ds.Audio_Processor(df, OUT, 'primock57', target_SR=configs['sampling_rate'], batch_size=d_configs['batch_size'])
 
 

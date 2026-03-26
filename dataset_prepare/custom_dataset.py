@@ -21,6 +21,7 @@ from whisper_normalizer.basic import BasicTextNormalizer
 import logging
 import warnings
 from nemo_text_processing.inverse_text_normalization.inverse_normalize import InverseNormalizer
+from nemo_text_processing.text_normalization.normalize import Normalizer
 warnings.filterwarnings("ignore", category=FutureWarning)
 logging.getLogger("PyRuSH").setLevel(logging.WARNING)
 
@@ -96,6 +97,9 @@ def _remove_dysfluencies(text):
     return text
 
 itn = InverseNormalizer(lang='en')
+tn = Normalizer(lang='en', input_case='cased')
+normalizer = BasicTextNormalizer()  
+
 def chunk_text(text, max_chars=800):
     """
     Split itn sentences into chunks for inverse text normalisation by max character length. Some predictions for some datasets 
@@ -121,29 +125,44 @@ def chunk_text(text, max_chars=800):
             if current:
                 chunks.append(" ".join(current))
     return chunks
-normalizer = BasicTextNormalizer()  
-def pre_process_transcript(text, lowercase=True, remove_punctuation=True, normalise_numbers=True, remove_hyphen=True, 
-                           remove_dysfluencies=True, basictextnormalizer=True):
+
+def pre_process_transcript(text, d_configs=None):
     '''
     normalise transcripts as per config toggles.
     '''
-    if remove_hyphen:
-        text = re.sub(r'[‑–—-]', ' ', text)
-    if remove_dysfluencies:
+    if d_configs is None:
+        d_configs = {}
+    # debug pre-processing steps
+    steps = (
+        ['remove_dysfluencies'] * bool(d_configs.get('remove_dysfluencies')) +
+        ['nemo_text_normalisation'] * bool(d_configs.get('nemo_text_normalisation', {}).get('enabled')) +
+        ['inverse'] * bool(d_configs.get('nemo_text_normalisation', {}).get('inverse')) +
+        ['remove_hyphen'] * bool(d_configs.get('remove_hyphen')) +
+        ['lowercase'] * bool(d_configs.get('lowercase')) +
+        ['remove_punctuation'] * bool(d_configs.get('remove_punctuation')) +
+        ['basictextnormalizer'] * bool(d_configs.get('basictextnormalizer'))
+    )
+    print(f"Processing: {', '.join(steps)}")
+    if d_configs.get('remove_dysfluencies'):
         text = _remove_dysfluencies(text)
-    if normalise_numbers:
+    if d_configs.get('nemo_text_normalisation', {}).get('enabled'):
         chunks = chunk_text(text, max_chars=800)
-        normalized = itn.inverse_normalize_list(chunks, verbose=False)
+        if d_configs.get('nemo_text_normalisation', {}).get('inverse'):
+            normalized = itn.inverse_normalize_list(chunks, verbose=False)
+        else:
+            normalized = tn.normalize_list(chunks, verbose=False)
         text = " ".join(normalized)
-    if lowercase:
+    if d_configs.get('remove_hyphen'):
+        text = re.sub(r'[‑–—-]', ' ', text)
+    if d_configs.get('lowercase'):
         text = text.lower()
-    if remove_punctuation:
+    if d_configs.get('remove_punctuation'):
         text = re.sub(r"[‘’'´`]", "", text)
         other_punct = string.punctuation.replace("'", "")
         punct_pattern = f"[{re.escape(other_punct)}]"
         text = re.sub(punct_pattern, ' ', text)
         text = re.sub(r'\s+', ' ', text).strip() # remove multiple white space  
-    if basictextnormalizer:
+    if d_configs.get('basictextnormalizer'):
         text = normalizer(text) # basic text normaliser
     return text
     
@@ -329,9 +348,9 @@ class Audio_Processor():
             for category, counter in stats['by_category'].items():
                 unique_cat_count = len(counter)
                 report_file.append(f"{category}: {unique_cat_count}")
-                with open(os.path.join(output_dir, f'{category}_uq_medical_words.txt'), 'w') as file:
-                    for term in sorted(counter.keys()): 
-                        file.write(f"{term}\n")
+                # with open(os.path.join(output_dir, f'{dataset_name}_{category}_uq_medical_words.txt'), 'w') as file:
+                #     for term in sorted(counter.keys()): 
+                #         file.write(f"{term}\n")
             
         # dataset report summary
         report_file.append(f"\nTotal number of audio files removed: {total_files}")

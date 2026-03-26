@@ -31,12 +31,7 @@ class TORGO_Processor():
         self.wav_lst, self.txt_lst = self.wav_txt_lst(self.TORGO_dir)
         print('Pre-processing transcripts...')
         self.text_labels = self.get_labels(self.txt_lst, 
-                                            lowercase=self.d_configs['lowercase'], 
-                                            remove_punctuation=self.d_configs['remove_punctuation'],
-                                            normalise_numbers=self.d_configs['normalise_numbers'], 
-                                            remove_hyphen=self.d_configs['remove_hyphen'],
-                                            remove_dysfluencies=self.d_configs['remove_dysfluencies'],
-                                            basictextnormalizer=self.d_configs['basictextnormalizer'],
+                                           self.d_configs,
                                           )
         self.df = self.make_csv(self.OUT, self.wav_lst, self.text_labels, self.text_file)
     
@@ -89,8 +84,7 @@ class TORGO_Processor():
 
             print("Download and extraction completed.")
     
-    def get_labels(self, text_files, lowercase=True, remove_punctuation=True, normalise_numbers=True, remove_hyphen=True, 
-                   remove_dysfluencies=True, basictextnormalizer=True):
+    def get_labels(self, text_files, d_configs):
         '''
         create a dictionary of tag: label for processing
         '''
@@ -107,8 +101,7 @@ class TORGO_Processor():
             if not full_text:
                 continue
             # normalise labels as pre configs
-            full_text = ds.pre_process_transcript(full_text, lowercase, remove_punctuation, normalise_numbers, remove_hyphen, remove_dysfluencies, 
-            basictextnormalizer)
+            full_text = ds.pre_process_transcript(full_text, d_configs)
             text_labels[tag2] = full_text
         return text_labels
     
@@ -118,7 +111,7 @@ class TORGO_Processor():
         pre-process transcripts
         '''
         # list of filter words, edit as required
-        filter_words = ['JPG', 'AHPEEE', 'PAHTAHKAH', 'PAH TAH', 'EEEPAH', 'FOR 5 SECONDS', 
+        filter_words = ['JPG', 'JPEG', 'AHPEEE', 'PAHTAHKAH', 'PAH TAH', 'EEEPAH', 'FOR 5 SECONDS', 
                     'HE WILL ALLOW A RARE', "SAY 'OA' AS IN COAT", 'EEE', 'SAY OA', 
                     'RELAX YOUR MOUTH', 'XXX']
         pattern = '|'.join(filter_words)

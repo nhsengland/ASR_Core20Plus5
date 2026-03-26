@@ -63,12 +63,7 @@ def create_csv(target_dir, d_configs):
             # normalise labels as per configs
             label = ds.pre_process_transcript(
                     matching_row['label'].values[0],   
-                    lowercase=d_configs['lowercase'], 
-                    remove_punctuation=d_configs['remove_punctuation'],
-                    normalise_numbers=d_configs['normalise_numbers'], 
-                    remove_hyphen=d_configs['remove_hyphen'],
-                    remove_dysfluencies=d_configs['remove_dysfluencies'],
-                    basictextnormalizer=d_configs['basictextnormalizer'],
+                    d_configs,
                     )
             data.append({
                 'audio': audio,

@@ -6,11 +6,13 @@ seed: 42
 sampling_rate: 16000
 
 # dataset processing params. The steps appear in the order that they will be implemented.
-dataset:    
+dataset:
   batch_size: 4
-  remove_hyphen: True
   remove_dysfluencies: True   # filter filler words
-  normalise_numbers: True    # inverse text normalisation
+  nemo_text_normalisation: # WSFTs for text normalisation. See: https://github.com/NVIDIA/NeMo-text-processing
+    enabled: True    #  Text normalisation
+    inverse: False         # inverse text normalisation
+  remove_hyphen: false
   lowercase: False
   remove_punctuation: False
   basictextnormalizer: True   # Whisper BasicTextNormalizer (remove symbols and diacritics, normalise to lower case, remove words between brackets and parenthesis, collapse whitespace)
