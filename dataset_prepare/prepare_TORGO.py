@@ -5,6 +5,7 @@ import pandas as pd
 import json
 import subprocess
 from tqdm import tqdm
+tqdm.pandas()
 import librosa
 import numpy as np
 import random
@@ -29,11 +30,9 @@ class TORGO_Processor():
         self.text_file = []
         self.check_TORGO(self.TORGO_dir)
         self.wav_lst, self.txt_lst = self.wav_txt_lst(self.TORGO_dir)
-        print('Pre-processing transcripts...')
-        self.text_labels = self.get_labels(self.txt_lst, 
-                                           self.d_configs,
-                                          )
-        self.df = self.make_csv(self.OUT, self.wav_lst, self.text_labels, self.text_file)
+        print('loading transcripts...')
+        self.text_labels = self.get_labels(self.txt_lst)
+        self.df = self.make_csv(self.OUT, self.wav_lst, self.text_labels, self.text_file, self.d_configs)
     
     def wav_txt_lst(self, dataset_dir):
         '''
@@ -84,7 +83,7 @@ class TORGO_Processor():
 
             print("Download and extraction completed.")
     
-    def get_labels(self, text_files, d_configs):
+    def get_labels(self, text_files):
         '''
         create a dictionary of tag: label for processing
         '''
@@ -100,8 +99,6 @@ class TORGO_Processor():
                 full_text = f.read().replace('\n', ' ').strip()
             if not full_text:
                 continue
-            # normalise labels as pre configs
-            full_text = ds.pre_process_transcript(full_text, d_configs)
             text_labels[tag2] = full_text
         return text_labels
     
@@ -111,7 +108,7 @@ class TORGO_Processor():
         pre-process transcripts
         '''
         # list of filter words, edit as required
-        filter_words = ['JPG', 'JPEG', 'AHPEEE', 'PAHTAHKAH', 'PAH TAH', 'EEEPAH', 'FOR 5 SECONDS', 
+        filter_words = ['JPG', 'JPEG', 'AHPEEE', 'PAHTAHKAH', 'PAH-TAH-KAH', 'PAH TAH', 'EEEPAH', 'FOR 5 SECONDS', 
                     'HE WILL ALLOW A RARE', "SAY 'OA' AS IN COAT", 'EEE', 'SAY OA', 
                     'RELAX YOUR MOUTH', 'XXX']
         pattern = '|'.join(filter_words)
@@ -121,7 +118,7 @@ class TORGO_Processor():
             self.text_file.append(f"{row['audio']}|{row['label']}|filter word")
         return df[~mask].copy()
     
-    def make_csv(self, output_dir, wav_lst, text_labels, text_file):
+    def make_csv(self, output_dir, wav_lst, text_labels, text_file, d_configs):
         '''
         create a csv manifest
         '''
@@ -169,7 +166,11 @@ class TORGO_Processor():
         df = pd.DataFrame(csv_data[1:], columns=csv_data[0])  # Skip the header row
         df['intelligibility'] = df['speaker'].map(speaker_to_sev).fillna('control_speaker')
         filtered_df = self.process_transcripts(df)
-        filtered_df['label'] = filtered_df['label'].str.lower()
+        # pre-process transcripts as per configs
+        filtered_df['label'] = filtered_df['label'].progress_apply(
+            ds.pre_process_transcript, 
+            d_configs=d_configs
+        )
         return filtered_df
 
 

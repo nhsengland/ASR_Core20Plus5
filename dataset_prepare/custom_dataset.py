@@ -132,17 +132,7 @@ def pre_process_transcript(text, d_configs=None):
     '''
     if d_configs is None:
         d_configs = {}
-    # debug pre-processing steps
-    steps = (
-        ['remove_dysfluencies'] * bool(d_configs.get('remove_dysfluencies')) +
-        ['nemo_text_normalisation'] * bool(d_configs.get('nemo_text_normalisation', {}).get('enabled')) +
-        ['inverse'] * bool(d_configs.get('nemo_text_normalisation', {}).get('inverse')) +
-        ['remove_hyphen'] * bool(d_configs.get('remove_hyphen')) +
-        ['lowercase'] * bool(d_configs.get('lowercase')) +
-        ['remove_punctuation'] * bool(d_configs.get('remove_punctuation')) +
-        ['basictextnormalizer'] * bool(d_configs.get('basictextnormalizer'))
-    )
-    print(f"Processing: {', '.join(steps)}")
+    
     if d_configs.get('remove_dysfluencies'):
         text = _remove_dysfluencies(text)
     if d_configs.get('nemo_text_normalisation', {}).get('enabled'):
