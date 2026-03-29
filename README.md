@@ -62,7 +62,7 @@ Download and pre-process the [MSEABI](https://www.openslr.org/83/), [ESLTTS](htt
 
 - filtering corrupt or empty audio files
 - audio length filtering, e.g. identifying samples that are too short to contain speech (< 0.4 seconds)
-- normalise transcripts (options: remove dysfluencies, [NEMO text normalisation](https://github.com/NVIDIA/NeMo-text-processing), lower case, remove punctuation, [BasicTextNormalizer](https://github.com/openai/whisper/blob/main/whisper/normalizers/basic.py)). Note: as per the documentation, the BasicTextNormalizer normalises case and removes punctuation, therefore 'lower
+- normalise transcripts (options: remove dysfluencies, [NEMO text normalisation](https://github.com/NVIDIA/NeMo-text-processing), lower case, remove punctuation, [BasicTextNormalizer](https://github.com/openai/whisper/blob/main/whisper/normalizers/basic.py)). Note: the BasicTextNormalizer normalises case and removes punctuation, therefore lower case and remove punctuation are not required if this is enabled. 
 
 The datasets included and transcription normalisation steps can be modified in the config.yaml file. 
 
