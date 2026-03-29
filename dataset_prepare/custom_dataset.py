@@ -337,7 +337,7 @@ class Audio_Processor():
 
         # summary of medical concept terms
         if medical_terms:
-            stats, df = self.get_medical_term_stats(df.copy(), nlp=self.nlp, linker=self.linker, batch_size=batch_size)
+            stats, df = get_medical_term_stats(df.copy(), nlp=self.nlp, linker=self.linker, batch_size=batch_size)
             df.to_csv(os.path.join(self.output_dir, f"{self.dataset_name}.csv"), index=False)
             report_file.append(f"Total medical terms found: {stats['total_count']}")
             report_file.append(f"Unique medical terms: {len(stats['unique_terms'])}")

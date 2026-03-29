@@ -151,6 +151,6 @@ python ./calculate_semantic.py <DATASET_DIR> -config_path <CONFIG_PATH> --result
 
 DATASET_DIR is the root dir of where your datasets are saved. CONFIG_PATH is where the configs.yaml is saved, by default this is: "./configs.yaml". RESULTS_DIR is where the results .csv manifests from ASR inference are saved. OUTPUT_DIR is where (i) the new .csv manifests will be saved, with an updated 'norm_prediction' column with normalised prediction transcripts, and prediction medical concept word columns, and (ii) .csv results files.
 
-Note: calculate_metrics normalises the prediction transcripts and extracts medical concept tags, so you may need to run this before calcualte_semantic if the rele
+Note: prediction transcript normalisation and extraction of medical concept tags are carried out in calculate_metrics.
 
 To calculate metrics for your own results, specify RESULTS_DIR with where your .csv results files are saved (the .csv will need to have a 'label' column with reference transcriptions, and a 'prediciton' column with prediction transcripts. For MC-WER, the .csv will need to have reference medical concept tag columns).
