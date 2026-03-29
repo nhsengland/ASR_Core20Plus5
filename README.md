@@ -137,8 +137,8 @@ To perform ASR inference on your own dataset(s): save a .csv to the CSV_DIR (the
 Normalise prediction transcripts (as per configs) and extract medical concept tags. Calculate evaluation metrics on the results manifests output from ASR inference, including:
 - word error rate (WER) using [Jiwer](https://github.com/jitsi/jiwer)
 - medical concept WER (Mc-WER)
-- cosine similarity between RoBERTA large embeddings
-- F1 [BERTScore](https://github.com/Tiiiger/bert_score)
+- [RoBERTA large](https://huggingface.co/sentence-transformers/all-roberta-large-v1) sentence embedding cosine similarity
+- [BERTScore](https://github.com/Tiiiger/bert_score) F1 measure.
 
 Use:
 ```bash
