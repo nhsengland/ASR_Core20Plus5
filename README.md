@@ -76,11 +76,11 @@ Use:
 ```bash
 cd ASR_Core20Plus5 
 
-python ./prepare_datasets.py <DATASET_DIR> --output_dir <OUTPUT_DIR>
+python ./prepare_datasets.py <DATASET_DIR> --config_path <CONFIG_PATH> --output_dir <OUTPUT_DIR>
 
 ```
 
-DATASET_DIR is where the datasets are saved, and if it doesn't exist the datasets will downloaded and extracted here. OUTPUT_DIR is where the csv manifests will be saved.
+DATASET_DIR is where the datasets are saved, and if it doesn't exist the datasets will downloaded and extracted here. CONFIG_PATH is where the configs.yaml is saved, by default this is: "./configs.yaml". OUTPUT_DIR is where the csv manifests will be saved.
 
 
 # process_audio
@@ -101,11 +101,11 @@ Use:
 ```bash
 cd ASR_Core20Plus5 
 
-python ./process_audio.py <DATASET_DIR> --csv_dir <CSV_DIR> --output_dir <OUTPUT_DIR>
+python ./process_audio.py <DATASET_DIR> --config_path <CONFIG_PATH> --csv_dir <CSV_DIR> --output_dir <OUTPUT_DIR>
 
 ```
 
-DATASET_DIR is the root dir of where your datasets are saved. CSV_DIR is where the .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with updated processed audio paths.  
+DATASET_DIR is the root dir of where your datasets are saved. CONFIG_PATH is where the configs.yaml is saved, by default this is: "./configs.yaml". CSV_DIR is where the .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with updated processed audio paths.  
 
 To process audio for your own dataset(s): save a .csv to the CSV_DIR (the .csv will need to have an 'audio' column with audio paths). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file saved in CSV_DIR as 'f{dataset name}.csv'.
 
@@ -123,10 +123,34 @@ Use:
 ```bash
 cd ASR_Core20Plus5 
 
-python ./run_inference.py <DATASET_DIR> --input_dir <INPUT_DIR> --output_dir <OUTPUT_DIR>
+python ./run_inference.py <DATASET_DIR> --config_path <CONFIG_PATH> --input_dir <INPUT_DIR> --output_dir <OUTPUT_DIR>
 
 ```
 
-DATASET_DIR is the root dir of where your datasets are saved. INPUT_DIR is where the input .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with an updated 'prediction' column with the ASR transcripts.
+DATASET_DIR is the root dir of where your datasets are saved. CONFIG_PATH is where the configs.yaml is saved, by default this is: "./configs.yaml". INPUT_DIR is where the input .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with an updated 'prediction' column with the ASR transcripts.
 
 To perform ASR inference on your own dataset(s): save a .csv to the CSV_DIR (the .csv will need to have an 'audio' column with audio paths, and a 'label' column with ground truth transcriptions). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file saved in INPUT_DIR as 'f{dataset name}.csv'.
+
+
+# calculate_metrics
+
+Normalise prediction transcripts (as per configs) and extract medical concept tags. Calculate evaluation metrics on the results manifests output from ASR inference, including:
+- word error rate (WER) using [Jiwer](https://github.com/jitsi/jiwer)
+- medical concept WER (Mc-WER)
+- cosine similarity between RoBERTA large embeddings
+- F1 [BERTScore](https://github.com/Tiiiger/bert_score)
+
+Use:
+```bash
+cd ASR_Core20Plus5 
+
+python ./calculate_metrics.py <DATASET_DIR> -config_path <CONFIG_PATH> --results_dir <RESULTS_DIR> --output_dir <OUTPUT_DIR>
+python ./calculate_semantic.py <DATASET_DIR> -config_path <CONFIG_PATH> --results_dir <RESULTS_DIR> --output_dir <OUTPUT_DIR>
+
+```
+
+DATASET_DIR is the root dir of where your datasets are saved. CONFIG_PATH is where the configs.yaml is saved, by default this is: "./configs.yaml". RESULTS_DIR is where the results .csv manifests from ASR inference are saved. OUTPUT_DIR is where (i) the new .csv manifests will be saved, with an updated 'norm_prediction' column with normalised prediction transcripts, and prediction medical concept word columns, and (ii) .csv results files.
+
+Note: calculate_metrics normalises the prediction transcripts and extracts medical concept tags, so you may need to run this before calcualte_semantic if the rele
+
+To calculate metrics for your own results, specify RESULTS_DIR with where your .csv results files are saved (the .csv will need to have a 'label' column with reference transcriptions, and a 'prediciton' column with prediction transcripts. For MC-WER, the .csv will need to have reference medical concept tag columns).
