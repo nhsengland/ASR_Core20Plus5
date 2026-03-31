@@ -6,28 +6,25 @@ This repository contains the
 
 **Python 3.10**
 
-The following dependencies are required:
-
 ```bash
-# dependencies for prepare_dataset
-pip install soundfile librosa tqdm pandas "numpy<2" PyYAML TextGrid scispacy nemo_text_processing gdown whisper_normalizer
+# Install Torch with Cuda
+pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
 
-# additional dependencies for audio processing
-pip install speechbrain pyloudnorm transformers 
-conda install pytorch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 pytorch-cuda=12.4 -c pytorch -c nvidia -y
+# Install OLMoASR first if you are using it, to avoid datasets clash
+pip install -e git+https://github.com/allenai/OLMoASR.git@8e8032b6f78f7e3a726851b98e1689e91b5395b9#egg=olmoasr
 
-# additional dependencies for run_inference
-pip install datasets evaluate jiwer pyctcdecode https://github.com/kpu/kenlm/archive/master.zip
-```
-
-Alternatively:
-```bash
-cd ASR_Core20Plus5 # Move to the repo root
-
+# Install other dependencies
 pip install -r requirements.txt
 ```
 
-Specific datasets used in this project require additional tools:
+Note: you will need unzip, git and ffmpeg system tools. For ubuntu users, the tools can be installed via apt:
+
+```
+sudo apt update
+sudo apt install -y unzip ffmpeg git
+```
+
+Also, specific datasets used in this project require additional tools:
 * Git LFS and SoX: required for the PriMock57 dataset (Korfatis et al., 2022). [Git LFS documentation.](https://git-lfs.com) [SoX documentation.](https://sourceforge.net/projects/sox)
 
 
@@ -135,9 +132,9 @@ To perform ASR inference on your own dataset(s): save a .csv to the CSV_DIR (the
 # calculate_metrics
 
 Normalise prediction transcripts (as per configs) and extract medical concept tags. Calculate evaluation metrics on the results manifests output from ASR inference, including:
-- word error rate (WER) using [Jiwer](https://github.com/jitsi/jiwer)
-- medical concept WER (Mc-WER)
-- [RoBERTA large](https://huggingface.co/sentence-transformers/all-roberta-large-v1) sentence embedding cosine similarity
+- word error rate (WER) (using [Jiwer](https://github.com/jitsi/jiwer)).
+- medical concept WER (MC-WER).
+- [RoBERTA large](https://huggingface.co/sentence-transformers/all-roberta-large-v1) sentence embedding cosine similarity.
 - [BERTScore](https://github.com/Tiiiger/bert_score) F1 measure.
 
 Use:
