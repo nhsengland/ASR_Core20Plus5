@@ -44,4 +44,4 @@ ASR:
   batch_size: 4
   chunk_length_s: 20   # for HF pipeline
   stride_length_s: 5   # for HF pipeline
-  whisper_generate_datasets: ['ESLTTS', 'TORGO', 'MSEABI']   # Use Whisper Generate with these datasets. Default is HF pipeline for Whisper.
+  shortform_datasets: ['ESLTTS', 'TORGO', 'MSEABI']   # Use Whisper Generate with these datasets. Default is HF pipeline for Whisper.
