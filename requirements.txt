@@ -26,6 +26,7 @@ en_core_sci_lg @ https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.
 sentencepiece>=0.2.1
 nemo_text_processing>=1.1.0
 tokenizers>=0.22.2
+sentence_transformers
 
 
 wandb>=0.25.0
