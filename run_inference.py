@@ -18,10 +18,13 @@ import argparse
 import random
 from torch.utils.data import Dataset, DataLoader
 import torchaudio
-# from tqdm import tqdm
 from tqdm.auto import tqdm
 import warnings
 # from nemo.collections.asr.models import EncDecCTCModel, EncDecRNNTModel
+
+from whisper import audio as whisper_audio, DecodingOptions
+SAMPLE_RATE = 16000
+DEFAULT_N_MELS = 80
 
 warnings.filterwarnings("ignore", category=UserWarning, message="Support for mismatched key_padding_mask.*")
 
@@ -64,6 +67,26 @@ class AudioDataset(Dataset):
 def collate_fn(batch):
     paths, audios = zip(*batch)
     return list(paths), list(audios)
+
+# olmo dataset class for short form audio
+class OlmoShortFormDataset(Dataset):
+    def __init__(self, df, n_mels=DEFAULT_N_MELS):
+        self.paths = df["audio"].tolist()
+        self.n_mels = n_mels
+
+    def __len__(self):
+        return len(self.paths)
+
+    def __getitem__(self, idx):
+        path = self.paths[idx]
+        audio_arr = whisper_audio.load_audio(path, sr=SAMPLE_RATE)
+        audio_arr = whisper_audio.pad_or_trim(audio_arr).astype(np.float32)
+        mel = whisper_audio.log_mel_spectrogram(audio_arr, n_mels=self.n_mels)
+        return path, audio_arr, mel
+
+def collate_short_form(batch):
+    paths, audio_arrs, mels = zip(*batch)
+    return list(paths), list(audio_arrs), torch.stack(mels)
 
 # Dataset class for whisper generate
 class WhisperDataset(Dataset):
@@ -135,43 +158,55 @@ def run_inference_parakeet_ctc(df, nemo_model, device):
 
     return results
 
-def run_inference_olmo(df, model, batch_size=4, num_workers=4):
 
-    dataset = AudioDataset(df)
 
-    dataloader = DataLoader(
-        dataset,
-        batch_size=batch_size,
-        shuffle=False,
-        num_workers=num_workers,
-        collate_fn=collate_fn,
-    )
+def run_inference_olmo(df, model, batch_size=4, num_workers=4, short_form=False, device=None):
 
-    # # configs from OlMO github benchmark
-    # options = dict(
-    #             task="transcribe",
-    #             language="en",
-    #             without_timestamps=False,
-    #             beam_size=5,
-    #             best_of=5,
-    #         )
-    results = []
-    
-    with torch.no_grad():
-        for paths, audio_batch in tqdm(
-            dataloader,
-            desc="OLMo inference",
-            total=len(dataloader),
-            file=sys.stderr,
-        ):
+    if short_form:
+        dataset = OlmoShortFormDataset(df)
+        dataloader = DataLoader(
+            dataset,
+            batch_size=batch_size,
+            shuffle=False,
+            num_workers=num_workers,
+            collate_fn=collate_short_form,
+        )
+        results = []
+        with torch.no_grad():
+            for paths, _, mel_batch in tqdm(
+                dataloader,
+                desc="OLMo short-form inference",
+                total=len(dataloader),
+                file=sys.stderr,
+            ):
+                mel_batch = mel_batch.to(device)
+                options = DecodingOptions(language="en", without_timestamps=True)
+                decoded = model.decode(mel_batch, options)
+                results.extend(r.text for r in decoded)
+        return results
 
-            for audio in audio_batch:
-                audio = audio.numpy()
-                out = model.transcribe(audio)
-                # out = model.transcribe(audio, **options)  # If wanting to use options and look at beam size etc, add args/override to function
-                results.append(out["text"])
-
-    return results
+    else:
+        dataset = AudioDataset(df)
+        dataloader = DataLoader(
+            dataset,
+            batch_size=batch_size,
+            shuffle=False,
+            num_workers=num_workers,
+            collate_fn=collate_fn,
+        )
+        results = []
+        with torch.no_grad():
+            for paths, audio_batch in tqdm(
+                dataloader,
+                desc="OLMo long-form inference",
+                total=len(dataloader),
+                file=sys.stderr,
+            ):
+                for audio in audio_batch:
+                    audio = audio.numpy()
+                    out = model.transcribe(audio)
+                    results.append(out["text"])
+        return results
 
 
 
@@ -230,8 +265,8 @@ def run_inference_whisper_generate(df, model, processor, device, batch_size=4):
 
     return results
 
-def whisper_uses_generate(dataset_name, whisper_generate_datasets):
-    return dataset_name in whisper_generate_datasets
+def whisper_uses_generate(dataset_name, shortform_datasets):
+    return dataset_name in shortform_datasets
 
 def run_inference(
     df,
@@ -240,17 +275,14 @@ def run_inference(
     chunk_length,
     model_id,
     dataset,
-    whisper_generate_datasets,
+    shortform_datasets,
     model=None,
     processor=None,
     device=None,
 ):
     is_whisper = "whisper" in model_id.lower()
 
-    # ---- Whisper path: use generate() ----
-    # if is_whisper:
-    #     if whisper_uses_generate(dataset, whisper_generate_datasets):
-    if is_whisper and whisper_uses_generate(dataset, whisper_generate_datasets):
+    if is_whisper and whisper_uses_generate(dataset, shortform_datasets):
         return run_inference_whisper_generate(
             df=df,
             model=model,
@@ -267,15 +299,13 @@ def run_inference(
         )
 
     if is_olmo(model_id):
-        return run_inference_olmo(df, model, batch_size)
-
-    # if is_olmo(model_id):
-    #     return run_inference_olmo_generate(
-    #         df=df,
-    #         model=model,
-    #         processor=processor,
-    #         device=device,
-    #     )
+        return run_inference_olmo(
+            df=df,
+            model=model,
+            batch_size=batch_size,
+            short_form=dataset in shortform_datasets,
+            device=device,
+        )
     
     # ---- Pipeline path ----
     def data_generator():
@@ -344,7 +374,6 @@ def inference_loop(configs, csv_dir, output_dir, device):
             import olmoasr
             size = model_id.replace("olmo-", "")
             model = olmoasr.load_model(size, inference=True)
-            # model = olmoasr.load_model(model_id, inference=True)
             pipe = None
             processor = None
         # elif is_olmo(model_id):
@@ -369,7 +398,7 @@ def inference_loop(configs, csv_dir, output_dir, device):
             csv_path = os.path.join(csv_dir, f"{dataset}.csv")
             print(f"\n--- Dataset: {dataset} from {csv_path} ---")
             df = pd.read_csv(csv_path).copy()
-            # if configs['audio_processing']['vad']['mode'] == 'segment':
+            # merge transcripts if audio was segmented
             df = merge_segment_df(df)
             total_audio_s = df["duration"].sum()
 
@@ -382,7 +411,7 @@ def inference_loop(configs, csv_dir, output_dir, device):
                 chunk_length=configs["ASR"]["chunk_length_s"],
                 model_id=model_id,
                 dataset=dataset,
-                whisper_generate_datasets = configs["ASR"]['whisper_generate_datasets'],
+                shortform_datasets = configs["ASR"]['shortform_datasets'],
                 model=model,
                 processor=processor,
                 device=device,
@@ -394,10 +423,13 @@ def inference_loop(configs, csv_dir, output_dir, device):
             df["rtf"] = rtf
             df["elapsed_s"] = elapsed
             
-            if is_whisper and dataset in configs["ASR"]['whisper_generate_datasets']:
+            if is_whisper and dataset in configs["ASR"]['shortform_datasets']:
                 method = 'generate'
             elif is_olmo(model_id):
-                method = ''
+                if dataset in configs["ASR"]['shortform_datasets']:
+                    method = 'decode'
+                else:
+                    method = 'transcribe'
             else:
                 method = 'chunk'
             out_path = os.path.join(
@@ -466,6 +498,7 @@ def main(dataset_dir, config_path, input_dir, output_dir):
 
     # call inference loop with csv_dir where df manifests are saved, and results dir args.
     inference_loop(configs, INPUT_DIR, OUT, device)
+
 
 
 

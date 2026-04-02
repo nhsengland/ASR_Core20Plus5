@@ -6,28 +6,25 @@ This repository contains the code for an end-to-end ASR (Automatic Speech Recogn
 
 **Python 3.10**
 
-The following dependencies are required:
-
 ```bash
-# dependencies for prepare_dataset
-pip install soundfile librosa tqdm pandas "numpy<2" PyYAML TextGrid scispacy nemo_text_processing gdown whisper_normalizer
+# Install Torch with Cuda
+pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
 
-# additional dependencies for audio processing
-pip install speechbrain pyloudnorm transformers 
-conda install pytorch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 pytorch-cuda=12.4 -c pytorch -c nvidia -y
+# Install OLMoASR first if you are using it, to avoid datasets clash
+pip install -e git+https://github.com/allenai/OLMoASR.git@8e8032b6f78f7e3a726851b98e1689e91b5395b9#egg=olmoasr
 
-# additional dependencies for run_inference
-pip install datasets evaluate jiwer pyctcdecode https://github.com/kpu/kenlm/archive/master.zip
-```
-
-Alternatively:
-```bash
-cd ASR_Core20Plus5 # Move to the repo root
-
+# Install other dependencies
 pip install -r requirements.txt
 ```
 
-Specific datasets used in this project require additional tools:
+Note: you will need unzip, git and ffmpeg system tools. For ubuntu users, the tools can be installed via apt:
+
+```
+sudo apt update
+sudo apt install -y unzip ffmpeg git
+```
+
+Also, specific datasets used in this project require additional tools:
 * Git LFS and SoX: required for the PriMock57 dataset (Korfatis et al., 2022). [Git LFS documentation.](https://git-lfs.com) [SoX documentation.](https://sourceforge.net/projects/sox)
 
 
@@ -62,12 +59,12 @@ Download and pre-process the [MSEABI](https://www.openslr.org/83/), [ESLTTS](htt
 
 - filtering corrupt or empty audio files
 - audio length filtering, e.g. identifying samples that are too short to contain speech (< 0.4 seconds)
-- normalise transcripts (remove punctuation, normalise case, normalise numbers, remove dysfluencies)
+- normalise transcripts (options: remove dysfluencies, [NEMO text normalisation](https://github.com/NVIDIA/NeMo-text-processing), lower case, remove punctuation, [BasicTextNormalizer](https://github.com/openai/whisper/blob/main/whisper/normalizers/basic.py)). Note: the BasicTextNormalizer normalises case and removes punctuation, therefore lower case and remove punctuation are not required if this is enabled. 
 
 The datasets included and transcription normalisation steps can be modified in the config.yaml file. 
 
 NOTE: 
-- The TORGO dataset pre-processing is from https://github.com/WingZLeung/M-TTDS. Please refer to the repo for full details, and please cite the paper if you use the code to process the TORGO in your work.
+- The TORGO dataset pre-processing is from https://github.com/WingZLeung/TTDS. Please refer to the repo for full details, and please cite the paper if you use the code to process the TORGO in your work.
 - The [DIAC](https://dcapswoz.ict.usc.edu/) dataset was also processed as part of this project, but as the dataset is request only, url links in the prepare_DIAC python script have been redacted. Please see https://dcapswoz.ict.usc.edu/ r.e. requesting the dataset and License Agreement(s). Once this has been completed, you can update the prepare_DIAC.py file with the download url and process the dataset.
 
 
@@ -76,11 +73,11 @@ Use:
 ```bash
 cd ASR_Core20Plus5 
 
-python ./prepare_datasets.py <DATASET_DIR> --output_dir <OUTPUT_DIR>
+python ./prepare_datasets.py <DATASET_DIR> --config_path <CONFIG_PATH> --output_dir <OUTPUT_DIR>
 
 ```
 
-DATASET_DIR is where the datasets are saved, and if it doesn't exist the datasets will downloaded and extracted here. OUTPUT_DIR is where the csv manifests will be saved.
+DATASET_DIR is where the datasets are saved, and if it doesn't exist the datasets will downloaded and extracted here. CONFIG_PATH is where the configs.yaml is saved, by default this is: "./configs.yaml". OUTPUT_DIR is where the csv manifests will be saved.
 
 
 # process_audio
@@ -101,11 +98,11 @@ Use:
 ```bash
 cd ASR_Core20Plus5 
 
-python ./process_audio.py <DATASET_DIR> --csv_dir <CSV_DIR> --output_dir <OUTPUT_DIR>
+python ./process_audio.py <DATASET_DIR> --config_path <CONFIG_PATH> --csv_dir <CSV_DIR> --output_dir <OUTPUT_DIR>
 
 ```
 
-DATASET_DIR is the root dir of where your datasets are saved. CSV_DIR is where the .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with updated processed audio paths.  
+DATASET_DIR is the root dir of where your datasets are saved. CONFIG_PATH is where the configs.yaml is saved, by default this is: "./configs.yaml". CSV_DIR is where the .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with updated processed audio paths.  
 
 To process audio for your own dataset(s): save a .csv to the CSV_DIR (the .csv will need to have an 'audio' column with audio paths). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file saved in CSV_DIR as 'f{dataset name}.csv'.
 
@@ -123,10 +120,34 @@ Use:
 ```bash
 cd ASR_Core20Plus5 
 
-python ./run_inference.py <DATASET_DIR> --input_dir <INPUT_DIR> --output_dir <OUTPUT_DIR>
+python ./run_inference.py <DATASET_DIR> --config_path <CONFIG_PATH> --input_dir <INPUT_DIR> --output_dir <OUTPUT_DIR>
 
 ```
 
-DATASET_DIR is the root dir of where your datasets are saved. INPUT_DIR is where the input .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with an updated 'prediction' column with the ASR transcripts.
+DATASET_DIR is the root dir of where your datasets are saved. CONFIG_PATH is where the configs.yaml is saved, by default this is: "./configs.yaml". INPUT_DIR is where the input .csv dataset manifests are saved. OUTPUT_DIR is where the new .csv manifests will be saved, with an updated 'prediction' column with the ASR transcripts.
 
 To perform ASR inference on your own dataset(s): save a .csv to the CSV_DIR (the .csv will need to have an 'audio' column with audio paths, and a 'label' column with ground truth transcriptions). You will also need to add the dataset name to the array in the configs.yaml datasets key, and name the corresponding file saved in INPUT_DIR as 'f{dataset name}.csv'.
+
+
+# calculate_metrics
+
+Normalise prediction transcripts (as per configs) and extract medical concept tags. Calculate evaluation metrics on the results manifests output from ASR inference, including:
+- word error rate (WER) (using [Jiwer](https://github.com/jitsi/jiwer)).
+- medical concept WER (MC-WER).
+- [RoBERTA large](https://huggingface.co/sentence-transformers/all-roberta-large-v1) sentence embedding cosine similarity.
+- [BERTScore](https://github.com/Tiiiger/bert_score) F1 measure.
+
+Use:
+```bash
+cd ASR_Core20Plus5 
+
+python ./calculate_metrics.py <DATASET_DIR> -config_path <CONFIG_PATH> --results_dir <RESULTS_DIR> --output_dir <OUTPUT_DIR>
+python ./calculate_semantic.py <DATASET_DIR> -config_path <CONFIG_PATH> --results_dir <RESULTS_DIR> --output_dir <OUTPUT_DIR>
+
+```
+
+DATASET_DIR is the root dir of where your datasets are saved. CONFIG_PATH is where the configs.yaml is saved, by default this is: "./configs.yaml". RESULTS_DIR is where the results .csv manifests from ASR inference are saved. OUTPUT_DIR is where (i) the new .csv manifests will be saved, with an updated 'norm_prediction' column with normalised prediction transcripts, and prediction medical concept word columns, and (ii) .csv results files.
+
+Note: prediction transcript normalisation and extraction of medical concept tags are carried out in calculate_metrics.
+
+To calculate metrics for your own results, specify RESULTS_DIR with where your .csv results files are saved (the .csv will need to have a 'label' column with reference transcriptions, and a 'prediciton' column with prediction transcripts. For MC-WER, the .csv will need to have reference medical concept tag columns).

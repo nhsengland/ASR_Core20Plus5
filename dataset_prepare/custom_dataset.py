@@ -21,6 +21,7 @@ from whisper_normalizer.basic import BasicTextNormalizer
 import logging
 import warnings
 from nemo_text_processing.inverse_text_normalization.inverse_normalize import InverseNormalizer
+from nemo_text_processing.text_normalization.normalize import Normalizer
 warnings.filterwarnings("ignore", category=FutureWarning)
 logging.getLogger("PyRuSH").setLevel(logging.WARNING)
 
@@ -96,6 +97,9 @@ def _remove_dysfluencies(text):
     return text
 
 itn = InverseNormalizer(lang='en')
+tn = Normalizer(lang='en', input_case='cased')
+normalizer = BasicTextNormalizer()  
+
 def chunk_text(text, max_chars=800):
     """
     Split itn sentences into chunks for inverse text normalisation by max character length. Some predictions for some datasets 
@@ -121,32 +125,106 @@ def chunk_text(text, max_chars=800):
             if current:
                 chunks.append(" ".join(current))
     return chunks
-normalizer = BasicTextNormalizer()  
-def pre_process_transcript(text, lowercase=True, remove_punctuation=True, normalise_numbers=True, remove_hyphen=True, 
-                           remove_dysfluencies=True, basictextnormalizer=True):
+
+def pre_process_transcript(text, d_configs=None):
     '''
     normalise transcripts as per config toggles.
     '''
-    if remove_hyphen:
-        text = re.sub(r'[‑–—-]', ' ', text)
-    if remove_dysfluencies:
+    if d_configs is None:
+        d_configs = {}
+    
+    if d_configs.get('remove_dysfluencies'):
         text = _remove_dysfluencies(text)
-    if normalise_numbers:
+    if d_configs.get('nemo_text_normalisation', {}).get('enabled'):
         chunks = chunk_text(text, max_chars=800)
-        normalized = itn.inverse_normalize_list(chunks, verbose=False)
+        if d_configs.get('nemo_text_normalisation', {}).get('inverse'):
+            normalized = itn.inverse_normalize_list(chunks, verbose=False)
+        else:
+            normalized = tn.normalize_list(chunks, verbose=False)
         text = " ".join(normalized)
-    if lowercase:
+    if d_configs.get('remove_hyphen'):
+        text = re.sub(r'[‑–—-]', ' ', text)
+    if d_configs.get('lowercase'):
         text = text.lower()
-    if remove_punctuation:
+    if d_configs.get('remove_punctuation'):
         text = re.sub(r"[‘’'´`]", "", text)
         other_punct = string.punctuation.replace("'", "")
         punct_pattern = f"[{re.escape(other_punct)}]"
         text = re.sub(punct_pattern, ' ', text)
         text = re.sub(r'\s+', ' ', text).strip() # remove multiple white space  
-    if basictextnormalizer:
+    if d_configs.get('basictextnormalizer'):
         text = normalizer(text) # basic text normaliser
     return text
+
+
+def get_medical_term_stats(df, nlp, linker, source_column='label', column_prefix='', batch_size=4, score_threshold=0.70):
+    # Group TUIs into categories, final TBD.
+    GROUPS = {
+        "diseases": {"T033", "T047", "T184", "T191"},
+        "medications": {"T121", "T195", "T200"},
+        "procedures": {"T058", "T060", "T061"}
+    }
     
+    term_storage = {cat: [] for cat in GROUPS}
+    all_terms = []
+
+    med_terms_col = f"{column_prefix}med_terms"
+    diseases_col = f"{column_prefix}diseases"
+    medications_col = f"{column_prefix}medications"
+    procedures_col = f"{column_prefix}procedures"
+
+    df[med_terms_col] = ""
+    df[diseases_col] = ""
+    df[medications_col] = ""
+    df[procedures_col] = ""
+
+    texts = df[source_column].astype(str).tolist()
+
+    print("Checking medical terms...")
+    for idx, doc in tqdm(zip(df.index, nlp.pipe(texts, batch_size=batch_size, n_process=1)), total=len(df)):
+        row_entities = {
+        "med_terms": [],
+        "diseases": [],
+        "medications": [],
+        "procedures": []
+        }
+        for entity in doc.ents:
+            if not entity._.kb_ents:
+                continue
+            
+            best_match = entity._.kb_ents[0]
+            cui, score = best_match[0], best_match[1]
+            
+            if score > score_threshold:
+                umls_data = linker.kb.cui_to_entity[cui]
+                entity_types = umls_data.types
+                
+                term_text = entity.text.lower().strip()
+                
+                # Check each group
+                matched = False
+                for group_name, tui_set in GROUPS.items():
+                    if any(t in tui_set for t in entity_types):
+                        term_storage[group_name].append(term_text)
+                        row_entities[group_name].append(term_text)
+                        matched = True
+                
+                if matched:
+                    all_terms.append(term_text)
+                    row_entities["med_terms"].append(term_text)
+        df.at[idx, med_terms_col] = ", ".join(row_entities["med_terms"])
+        df.at[idx, diseases_col] = ", ".join(row_entities["diseases"])
+        df.at[idx, medications_col] = ", ".join(row_entities["medications"])
+        df.at[idx, procedures_col] = ", ".join(row_entities["procedures"])
+        
+    stats = {
+        "total_count": len(all_terms),
+        "unique_terms": list(set(all_terms)),
+        "by_category": {cat: Counter(terms) for cat, terms in term_storage.items()}
+    }
+    return stats, df
+
+
 class Audio_Processor():
     def __init__(self, csv, output_dir, dataset_name, DURATION_MIN=0.4, DURATION_MAX = None, text_file = [],
                  target_SR=16000, medical_terms = True,batch_size=4):
@@ -218,66 +296,6 @@ class Audio_Processor():
         checked_csv = csv.drop(corrupt_files)
         return checked_csv
 
-    def get_medical_term_stats(self, df, batch_size=4):
-        # Group TUIs into categories, final TBD.
-        GROUPS = {
-            "diseases": {"T033", "T047", "T184", "T191"},
-            "medications": {"T121", "T195", "T200"},
-            "procedures": {"T058", "T060", "T061"}
-        }
-
-        results = []
-        ALL_CLINICAL = {t for group in GROUPS.values() for t in group}
-        term_storage = {cat: [] for cat in GROUPS}
-        all_terms = []
-        texts = df['label'].astype(str).tolist()
-    
-        print("Checking medical terms...")
-        for doc in tqdm(self.nlp.pipe(texts, batch_size=batch_size, n_process=1), total=len(df)):
-            row_entities = {
-            "med_terms": [],
-            "diseases": [],
-            "medications": [],
-            "procedures": []
-            }
-            for entity in doc.ents:
-                if not entity._.kb_ents:
-                    continue
-                
-                best_match = entity._.kb_ents[0]
-                cui, score = best_match[0], best_match[1]
-                
-                if score > 0.70:
-                    umls_data = self.linker.kb.cui_to_entity[cui]
-                    entity_types = umls_data.types
-                    
-                    term_text = entity.text.lower().strip()
-                    
-                    # Check each group
-                    matched = False
-                    for group_name, tui_set in GROUPS.items():
-                        if any(t in tui_set for t in entity_types):
-                            term_storage[group_name].append(term_text)
-                            row_entities[group_name].append(term_text)
-                            matched = True
-                    
-                    if matched:
-                        all_terms.append(term_text)
-                        row_entities["med_terms"].append(term_text)
-            results.append({
-                "med_terms": ", ".join(row_entities["med_terms"]),
-                "diseases": ", ".join(row_entities["diseases"]),
-                "medications": ", ".join(row_entities["medications"]),
-                "procedures": ", ".join(row_entities["procedures"])
-            })
-        stats = {
-            "total_count": len(all_terms),
-            "unique_terms": list(set(all_terms)),
-            "by_category": {cat: Counter(terms) for cat, terms in term_storage.items()}
-        }
-        entities_df = pd.DataFrame(results)
-        final_df = pd.concat([df.reset_index(drop=True), entities_df], axis=1)
-        return stats, final_df
     
     def analyse_csv(self,df, output_dir, dataset_name, medical_terms=True, batch_size=4):
         '''
@@ -319,7 +337,7 @@ class Audio_Processor():
 
         # summary of medical concept terms
         if medical_terms:
-            stats, df = self.get_medical_term_stats(df, batch_size=batch_size)
+            stats, df = get_medical_term_stats(df.copy(), nlp=self.nlp, linker=self.linker, batch_size=batch_size)
             df.to_csv(os.path.join(self.output_dir, f"{self.dataset_name}.csv"), index=False)
             report_file.append(f"Total medical terms found: {stats['total_count']}")
             report_file.append(f"Unique medical terms: {len(stats['unique_terms'])}")
@@ -329,9 +347,9 @@ class Audio_Processor():
             for category, counter in stats['by_category'].items():
                 unique_cat_count = len(counter)
                 report_file.append(f"{category}: {unique_cat_count}")
-                with open(os.path.join(output_dir, f'{category}_uq_medical_words.txt'), 'w') as file:
-                    for term in sorted(counter.keys()): 
-                        file.write(f"{term}\n")
+                # with open(os.path.join(output_dir, f'{dataset_name}_{category}_uq_medical_words.txt'), 'w') as file:
+                #     for term in sorted(counter.keys()): 
+                #         file.write(f"{term}\n")
             
         # dataset report summary
         report_file.append(f"\nTotal number of audio files removed: {total_files}")

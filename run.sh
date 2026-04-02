@@ -34,3 +34,14 @@ echo "Running run_inference.py..."
 echo ""
 
 python ./run_inference.py "$DATASET_DIR" --output_dir "$OUTPUT_DIR"
+
+
+echo "Running calculate_metrics.py..."
+echo ""
+
+python ./calculate_metrics.py "$DATASET_DIR" --output_dir "$OUTPUT_DIR"
+
+echo "Running calculate_semantic.py..."
+echo ""
+
+python ./calculate_semantic.py "$DATASET_DIR" --output_dir "$OUTPUT_DIR"
