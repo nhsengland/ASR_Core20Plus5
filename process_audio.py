@@ -182,7 +182,7 @@ class AudioProcessor:
 
     def _norm_lufs(self, y):
         """
-        Normalise bsed on LUFS.
+        Normalise based on LUFS.
         """
         meter = pyln.Meter(self.sr) 
         y_np = y.numpy()

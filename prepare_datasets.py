@@ -28,7 +28,7 @@ def prepare_dataset_loop(datasets, dataset_dir, output_dir):
 
 
 def main(dataset_dir, config_path, output_dir):
-    print(f'Reading configs from: config_path')
+    print(f'Reading configs from: {config_path}')
     configs = ds.load_yaml(config_path)
     datasets = configs['datasets']
     prepare_dataset_loop(datasets, dataset_dir, output_dir)

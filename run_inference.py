@@ -19,7 +19,6 @@ import random
 from torch.utils.data import Dataset, DataLoader
 import torchaudio
 from tqdm.auto import tqdm
-import warnings
 # from nemo.collections.asr.models import EncDecCTCModel, EncDecRNNTModel
 
 from whisper import audio as whisper_audio, DecodingOptions
@@ -447,7 +446,7 @@ def inference_loop(configs, csv_dir, output_dir, device):
 
 def merge_segment_df(df):
     '''
-    Convert VAD segmented df to be consistent with non-segmented manifests. Merge segmened audio by original wav and 
+    Convert VAD segmented df to be consistent with non-segmented manifests. Merge segmented audio by original wav and 
     concatenate segmented transcript predictions.
     '''
     if 'original_wav' not in df.columns:
