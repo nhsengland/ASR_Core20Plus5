@@ -1,0 +1,7 @@
+ref_idx,ref_word,ref_norm,med_term,hyp_idx,hyp_word,hyp_norm,confidence,correct
+258,diabetes,diabetes,diabetes,202,diabetes,diabetes,0.996,true
+262,blood,blood,blood pressure,205,blood,blood,0.99,true
+263,pressure.,pressure,blood pressure,206,pressure.,pressure,0.999,true
+267,Metformin,metformin,metformin,212,low,low,0.953,false
+268,losartan,losartan,losartan,213,certain,certain,0.519,false
+270,Amlodipine.,amlodipine,amlodipine,218,going,going,0.118,false

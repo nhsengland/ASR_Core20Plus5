@@ -1,0 +1,69 @@
+Name: whisper-timestamped
+Version: 1.15.9
+Location: /Users/ziyuan/Documents/ASR_Core20Plus5/.venv310/lib/python3.10/site-packages
+Requires: Cython, dtw-python, openai-whisper
+Name: openai-whisper
+Version: 20250625
+Location: /Users/ziyuan/Documents/ASR_Core20Plus5/.venv310/lib/python3.10/site-packages
+Requires: more-itertools, numba, numpy, tiktoken, torch, tqdm
+Name: torch
+Version: 2.8.0
+Location: /Users/ziyuan/Documents/ASR_Core20Plus5/.venv310/lib/python3.10/site-packages
+Requires: filelock, fsspec, jinja2, networkx, sympy, typing-extensions
+Name: tiktoken
+Version: 0.13.0
+Location: /Users/ziyuan/Documents/ASR_Core20Plus5/.venv310/lib/python3.10/site-packages
+Requires: regex, requests
+Name: dtw-python
+Version: 1.7.4
+Location: /Users/ziyuan/Documents/ASR_Core20Plus5/.venv310/lib/python3.10/site-packages
+Requires: numpy, scipy
+--- pip show end ---
+=== env ===
+python                : 3.10.14
+torch                 : 2.8.0
+openai-whisper        : 20250625
+whisper-timestamped   : 1.15.9
+device                : cpu
+model                 : tiny
+language              : en
+audio                 : logs/primock57_smoke_test/primock57/audio/day2_consultation09_patient.wav
+audio sha256          : b6f4703a9e850feb8ed908ded3dc03bcd03bb23df66098460174ae06dbc911c8
+out_dir               : logs/primock57_smoke_test/whisper_word_confidence_A
+
+=== load model ===
+download_root         : /Users/ziyuan/Documents/ASR_Core20Plus5/.whisper_cache
+loaded in 0.22s  is_multilingual=True
+
+=== load audio (soundfile, bypass ffmpeg) ===
+sample rate           : 16000
+shape                 : (6915840,)  dtype=float32
+
+=== transcribe ===
+  0%|          | 0/43224 [00:00<?, ?frames/s]  5%|▌         | 2300/43224 [00:00<00:04, 10221.04frames/s] 11%|█         | 4600/43224 [00:00<00:03, 10735.29frames/s] 16%|█▋        | 7100/43224 [00:00<00:03, 10949.53frames/s] 23%|██▎       | 10100/43224 [00:00<00:02, 11554.11frames/s] 28%|██▊       | 11900/43224 [00:01<00:02, 11772.05frames/s] 34%|███▍      | 14600/43224 [00:01<00:02, 10861.80frames/s] 39%|███▉      | 16800/43224 [00:01<00:02, 10400.82frames/s] 46%|████▌     | 19800/43224 [00:01<00:01, 11951.23frames/s] 52%|█████▏    | 22300/43224 [00:02<00:01, 11043.87frames/s] 55%|█████▌    | 23800/43224 [00:02<00:01, 10542.31frames/s] 60%|█████▉    | 25900/43224 [00:02<00:01, 10671.89frames/s] 65%|██████▌   | 28300/43224 [00:02<00:01, 11768.16frames/s] 71%|███████▏  | 30800/43224 [00:02<00:01, 11452.00frames/s] 78%|███████▊  | 33600/43224 [00:03<00:00, 11060.39frames/s] 82%|████████▏ | 35600/43224 [00:03<00:00, 10373.56frames/s] 89%|████████▉ | 38600/43224 [00:04<00:00, 5080.34frames/s]  96%|█████████▌| 41600/43224 [00:04<00:00, 6373.94frames/s] 99%|█████████▉| 43000/43224 [00:04<00:00, 6684.51frames/s] 99%|█████████▉| 43000/43224 [00:04<00:00, 8791.23frames/s]
+transcribe took 5.05s  segments=44
+wrote logs/primock57_smoke_test/whisper_word_confidence_A/raw_output.json  (91283 bytes)
+
+=== layer c: per-word csv ===
+wrote logs/primock57_smoke_test/whisper_word_confidence_A/word_confidence.csv  rows=497
+
+=== layer b: worked example ===
+chosen segment idx                : 10
+segment text                      : " Well, like, I feel no pain, but just can't move it."
+segment tokens (content only ids) : [1042, 11, 411, 11, 286, 841, 572, 1822, 11, 457, 445, 393, 380, 1286, 309, 13]
+segment tokens (decoded pieces)   : [' Well', ',', ' like', ',', ' I', ' feel', ' no', ' pain', ',', ' but', ' just', ' can', "'t", ' move', ' it', '.']
+segment avg_logprob               : -0.244548
+segment confidence (c_seg)        : 0.876
+ln(c_seg)                         : -0.132389
+ln(c_seg) - avg_logprob           : +0.112159   (c_seg excludes punctuation+timestamps; avg_logprob includes all)
+
+chosen word idx in segment        : 8
+word text                         : "can't"
+word start, end                   : 74.64, 75.28
+word confidence (c_word)          : 0.827
+ln(c_word) (= mean per-tok logp)  : -0.189951
+sub-token ids (encode(' '+word))  : [393, 380]
+sub-token decoded pieces          : [' can', "'t"]
+n_subtokens                       : 2
+
+=== done ===

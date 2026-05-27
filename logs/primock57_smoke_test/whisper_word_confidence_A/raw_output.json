@@ -1,0 +1,4352 @@
+{
+  "text": " Hello there. Good afternoon. Please talk. I dare. Yes, my name is Jack Armani. And my data birth is 12 August 1958. Yes, I am. I am so I woke up this morning. And I am a bit worried because I woke up this morning about an hour ago. And I could have moved my left arm anymore. Well, like, I feel no pain, but just can't move it. Yes. No, no, it's really the first time. No, everything is usual. No. Not really. The arm feels fine apart from me not being able to move it. No, but I feel a bit of tingling on the left side of my face. But since I woke up, since I started to feel the pain, since the arm really stopped moving. So, an hour ago. I was trying to train fairly and I dribbled a bit and tingling on the left side. Yeah. Yeah, it feels, it's more complicated, maybe. Be more slow. I need to think more about it. And no. But this something I should be worried about. Wow. Should I call, would you be able to call the ambulance for me? Okay, okay. Thank you. Sure. I have type 2 diabetes and high blood pressure. I'm taking milk form in low certain and low d-peen. I'm going to say, can I feel any pain? I believe. My dad has got heart disease. But I don't know more detail. I used to. I will have a few drinks over the weekend. Maybe a couple more during the winter. I think that's a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a okay is there anything I should be doing now? okay I'm gonna go to the door thank you",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 4.56,
+      "end": 5.06,
+      "text": " Hello there.",
+      "tokens": [
+        50364,
+        2425,
+        456,
+        13,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5556162631872928,
+      "compression_ratio": 0.975,
+      "no_speech_prob": 0.3524385094642639,
+      "confidence": 0.603,
+      "words": [
+        {
+          "text": "Hello",
+          "start": 4.56,
+          "end": 4.8,
+          "confidence": 0.404
+        },
+        {
+          "text": "there.",
+          "start": 4.8,
+          "end": 5.06,
+          "confidence": 0.899
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 6.1,
+      "end": 6.56,
+      "text": " Good afternoon.",
+      "tokens": [
+        50614,
+        2205,
+        6499,
+        13,
+        50714
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5556162631872928,
+      "compression_ratio": 0.975,
+      "no_speech_prob": 0.3524385094642639,
+      "confidence": 0.617,
+      "words": [
+        {
+          "text": "Good",
+          "start": 6.1,
+          "end": 6.24,
+          "confidence": 0.388
+        },
+        {
+          "text": "afternoon.",
+          "start": 6.24,
+          "end": 6.56,
+          "confidence": 0.982
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 7.14,
+      "end": 7.72,
+      "text": " Please talk.",
+      "tokens": [
+        50714,
+        2555,
+        751,
+        13,
+        50864
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5556162631872928,
+      "compression_ratio": 0.975,
+      "no_speech_prob": 0.3524385094642639,
+      "confidence": 0.228,
+      "words": [
+        {
+          "text": "Please",
+          "start": 7.14,
+          "end": 7.34,
+          "confidence": 0.311
+        },
+        {
+          "text": "talk.",
+          "start": 7.34,
+          "end": 7.72,
+          "confidence": 0.167
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 12.5,
+      "end": 13.02,
+      "text": " I dare.",
+      "tokens": [
+        50864,
+        286,
+        8955,
+        13,
+        51264
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5556162631872928,
+      "compression_ratio": 0.975,
+      "no_speech_prob": 0.3524385094642639,
+      "confidence": 0.569,
+      "words": [
+        {
+          "text": "I",
+          "start": 12.5,
+          "end": 12.72,
+          "confidence": 0.473
+        },
+        {
+          "text": "dare.",
+          "start": 12.72,
+          "end": 13.02,
+          "confidence": 0.685
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 18.44,
+      "end": 21.74,
+      "text": " Yes, my name is Jack Armani.",
+      "tokens": [
+        51264,
+        1079,
+        11,
+        452,
+        1315,
+        307,
+        4718,
+        1587,
+        43717,
+        13,
+        51514
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5556162631872928,
+      "compression_ratio": 0.975,
+      "no_speech_prob": 0.3524385094642639,
+      "confidence": 0.809,
+      "words": [
+        {
+          "text": "Yes,",
+          "start": 18.44,
+          "end": 18.8,
+          "confidence": 0.906
+        },
+        {
+          "text": "my",
+          "start": 19.74,
+          "end": 19.94,
+          "confidence": 0.848
+        },
+        {
+          "text": "name",
+          "start": 19.94,
+          "end": 20.24,
+          "confidence": 0.997
+        },
+        {
+          "text": "is",
+          "start": 20.24,
+          "end": 20.6,
+          "confidence": 0.998
+        },
+        {
+          "text": "Jack",
+          "start": 20.6,
+          "end": 21.0,
+          "confidence": 0.372
+        },
+        {
+          "text": "Armani.",
+          "start": 21.0,
+          "end": 21.74,
+          "confidence": 0.893
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "seek": 2300,
+      "start": 23.66,
+      "end": 29.72,
+      "text": " And my data birth is 12 August 1958.",
+      "tokens": [
+        50364,
+        400,
+        452,
+        1412,
+        3965,
+        307,
+        2272,
+        6897,
+        45868,
+        13,
+        50964
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4091425557290354,
+      "compression_ratio": 0.9753086419753086,
+      "no_speech_prob": 0.08625496923923492,
+      "confidence": 0.599,
+      "words": [
+        {
+          "text": "And",
+          "start": 23.66,
+          "end": 23.86,
+          "confidence": 0.293
+        },
+        {
+          "text": "my",
+          "start": 23.86,
+          "end": 24.2,
+          "confidence": 0.9
+        },
+        {
+          "text": "data",
+          "start": 24.2,
+          "end": 24.78,
+          "confidence": 0.213
+        },
+        {
+          "text": "birth",
+          "start": 24.78,
+          "end": 25.4,
+          "confidence": 0.957
+        },
+        {
+          "text": "is",
+          "start": 25.4,
+          "end": 27.22,
+          "confidence": 0.96
+        },
+        {
+          "text": "12",
+          "start": 27.22,
+          "end": 28.0,
+          "confidence": 0.363
+        },
+        {
+          "text": "August",
+          "start": 28.0,
+          "end": 28.6,
+          "confidence": 0.958
+        },
+        {
+          "text": "1958.",
+          "start": 28.6,
+          "end": 29.72,
+          "confidence": 0.918
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "seek": 2300,
+      "start": 35.68,
+      "end": 36.82,
+      "text": " Yes, I am.",
+      "tokens": [
+        50964,
+        1079,
+        11,
+        286,
+        669,
+        13,
+        51164
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4091425557290354,
+      "compression_ratio": 0.9753086419753086,
+      "no_speech_prob": 0.08625496923923492,
+      "confidence": 0.995,
+      "words": [
+        {
+          "text": "Yes,",
+          "start": 35.68,
+          "end": 35.96,
+          "confidence": 0.991
+        },
+        {
+          "text": "I",
+          "start": 36.0,
+          "end": 36.14,
+          "confidence": 0.994
+        },
+        {
+          "text": "am.",
+          "start": 36.14,
+          "end": 36.82,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "seek": 2300,
+      "start": 39.68,
+      "end": 44.96,
+      "text": " I am so I woke up this morning.",
+      "tokens": [
+        51164,
+        286,
+        669,
+        370,
+        286,
+        12852,
+        493,
+        341,
+        2446,
+        13,
+        51514
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4091425557290354,
+      "compression_ratio": 0.9753086419753086,
+      "no_speech_prob": 0.08625496923923492,
+      "confidence": 0.761,
+      "words": [
+        {
+          "text": "I",
+          "start": 39.68,
+          "end": 40.3,
+          "confidence": 0.476
+        },
+        {
+          "text": "am",
+          "start": 40.3,
+          "end": 40.32,
+          "confidence": 0.789
+        },
+        {
+          "text": "so",
+          "start": 40.32,
+          "end": 41.34,
+          "confidence": 0.596
+        },
+        {
+          "text": "I",
+          "start": 41.34,
+          "end": 42.28,
+          "confidence": 0.532
+        },
+        {
+          "text": "woke",
+          "start": 42.28,
+          "end": 42.72,
+          "confidence": 0.974
+        },
+        {
+          "text": "up",
+          "start": 42.72,
+          "end": 43.36,
+          "confidence": 0.998
+        },
+        {
+          "text": "this",
+          "start": 43.36,
+          "end": 44.48,
+          "confidence": 0.971
+        },
+        {
+          "text": "morning.",
+          "start": 44.48,
+          "end": 44.96,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "seek": 4600,
+      "start": 54.74,
+      "end": 60.18,
+      "text": " And I am a bit worried because I woke up this morning about an hour ago.",
+      "tokens": [
+        50364,
+        400,
+        286,
+        669,
+        257,
+        857,
+        5804,
+        570,
+        286,
+        12852,
+        493,
+        341,
+        2446,
+        466,
+        364,
+        1773,
+        2057,
+        13,
+        51064
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.33909690741336707,
+      "compression_ratio": 1.183673469387755,
+      "no_speech_prob": 0.14991427958011627,
+      "confidence": 0.627,
+      "words": [
+        {
+          "text": "And",
+          "start": 54.74,
+          "end": 55.9,
+          "confidence": 0.404
+        },
+        {
+          "text": "I",
+          "start": 55.9,
+          "end": 55.92,
+          "confidence": 0.428
+        },
+        {
+          "text": "am",
+          "start": 55.92,
+          "end": 56.02,
+          "confidence": 0.145
+        },
+        {
+          "text": "a",
+          "start": 56.02,
+          "end": 56.06,
+          "confidence": 0.225
+        },
+        {
+          "text": "bit",
+          "start": 56.06,
+          "end": 56.26,
+          "confidence": 0.875
+        },
+        {
+          "text": "worried",
+          "start": 56.26,
+          "end": 56.6,
+          "confidence": 0.979
+        },
+        {
+          "text": "because",
+          "start": 56.6,
+          "end": 56.94,
+          "confidence": 0.756
+        },
+        {
+          "text": "I",
+          "start": 56.94,
+          "end": 57.1,
+          "confidence": 0.388
+        },
+        {
+          "text": "woke",
+          "start": 57.1,
+          "end": 57.36,
+          "confidence": 0.588
+        },
+        {
+          "text": "up",
+          "start": 57.36,
+          "end": 57.6,
+          "confidence": 0.997
+        },
+        {
+          "text": "this",
+          "start": 57.6,
+          "end": 57.84,
+          "confidence": 0.98
+        },
+        {
+          "text": "morning",
+          "start": 57.84,
+          "end": 58.28,
+          "confidence": 0.984
+        },
+        {
+          "text": "about",
+          "start": 58.28,
+          "end": 59.34,
+          "confidence": 0.732
+        },
+        {
+          "text": "an",
+          "start": 59.34,
+          "end": 59.64,
+          "confidence": 0.985
+        },
+        {
+          "text": "hour",
+          "start": 59.64,
+          "end": 59.88,
+          "confidence": 0.998
+        },
+        {
+          "text": "ago.",
+          "start": 59.88,
+          "end": 60.18,
+          "confidence": 0.992
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "seek": 4600,
+      "start": 60.26,
+      "end": 63.78,
+      "text": " And I could have moved my left arm anymore.",
+      "tokens": [
+        51064,
+        400,
+        286,
+        727,
+        362,
+        4259,
+        452,
+        1411,
+        3726,
+        3602,
+        13,
+        51614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.33909690741336707,
+      "compression_ratio": 1.183673469387755,
+      "no_speech_prob": 0.14991427958011627,
+      "confidence": 0.915,
+      "words": [
+        {
+          "text": "And",
+          "start": 60.26,
+          "end": 60.52,
+          "confidence": 0.763
+        },
+        {
+          "text": "I",
+          "start": 60.52,
+          "end": 60.68,
+          "confidence": 0.976
+        },
+        {
+          "text": "could",
+          "start": 60.68,
+          "end": 61.06,
+          "confidence": 0.937
+        },
+        {
+          "text": "have",
+          "start": 61.06,
+          "end": 61.22,
+          "confidence": 0.859
+        },
+        {
+          "text": "moved",
+          "start": 61.22,
+          "end": 61.4,
+          "confidence": 0.965
+        },
+        {
+          "text": "my",
+          "start": 61.4,
+          "end": 61.82,
+          "confidence": 0.989
+        },
+        {
+          "text": "left",
+          "start": 61.82,
+          "end": 62.14,
+          "confidence": 0.981
+        },
+        {
+          "text": "arm",
+          "start": 62.14,
+          "end": 62.4,
+          "confidence": 0.994
+        },
+        {
+          "text": "anymore.",
+          "start": 62.4,
+          "end": 63.78,
+          "confidence": 0.805
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "seek": 7100,
+      "start": 71.12,
+      "end": 76.6,
+      "text": " Well, like, I feel no pain, but just can't move it.",
+      "tokens": [
+        50364,
+        1042,
+        11,
+        411,
+        11,
+        286,
+        841,
+        572,
+        1822,
+        11,
+        457,
+        445,
+        393,
+        380,
+        1286,
+        309,
+        13,
+        50914
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.24454808235168457,
+      "compression_ratio": 1.0454545454545454,
+      "no_speech_prob": 0.05174145847558975,
+      "confidence": 0.876,
+      "words": [
+        {
+          "text": "Well,",
+          "start": 71.12,
+          "end": 71.66,
+          "confidence": 0.685
+        },
+        {
+          "text": "like,",
+          "start": 72.24,
+          "end": 72.26,
+          "confidence": 0.576
+        },
+        {
+          "text": "I",
+          "start": 72.42,
+          "end": 72.78,
+          "confidence": 0.955
+        },
+        {
+          "text": "feel",
+          "start": 72.78,
+          "end": 72.96,
+          "confidence": 0.947
+        },
+        {
+          "text": "no",
+          "start": 72.96,
+          "end": 73.24,
+          "confidence": 0.899
+        },
+        {
+          "text": "pain,",
+          "start": 73.24,
+          "end": 73.6,
+          "confidence": 0.996
+        },
+        {
+          "text": "but",
+          "start": 74.06,
+          "end": 74.08,
+          "confidence": 0.987
+        },
+        {
+          "text": "just",
+          "start": 74.08,
+          "end": 74.64,
+          "confidence": 0.981
+        },
+        {
+          "text": "can't",
+          "start": 74.64,
+          "end": 75.28,
+          "confidence": 0.827
+        },
+        {
+          "text": "move",
+          "start": 75.28,
+          "end": 75.46,
+          "confidence": 0.994
+        },
+        {
+          "text": "it.",
+          "start": 75.46,
+          "end": 76.6,
+          "confidence": 0.975
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "seek": 7100,
+      "start": 82.4,
+      "end": 82.76,
+      "text": " Yes.",
+      "tokens": [
+        50914,
+        1079,
+        13,
+        51314
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.24454808235168457,
+      "compression_ratio": 1.0454545454545454,
+      "no_speech_prob": 0.05174145847558975,
+      "confidence": 0.985,
+      "words": [
+        {
+          "text": "Yes.",
+          "start": 82.4,
+          "end": 82.76,
+          "confidence": 0.985
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "seek": 7100,
+      "start": 91.48,
+      "end": 93.74,
+      "text": " No, no, it's really the first time.",
+      "tokens": [
+        51314,
+        883,
+        11,
+        572,
+        11,
+        309,
+        311,
+        534,
+        264,
+        700,
+        565,
+        13,
+        51514
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.24454808235168457,
+      "compression_ratio": 1.0454545454545454,
+      "no_speech_prob": 0.05174145847558975,
+      "confidence": 0.878,
+      "words": [
+        {
+          "text": "No,",
+          "start": 91.48,
+          "end": 91.56,
+          "confidence": 0.764
+        },
+        {
+          "text": "no,",
+          "start": 91.86,
+          "end": 91.98,
+          "confidence": 0.783
+        },
+        {
+          "text": "it's",
+          "start": 92.58,
+          "end": 92.92,
+          "confidence": 0.824
+        },
+        {
+          "text": "really",
+          "start": 92.92,
+          "end": 93.08,
+          "confidence": 0.913
+        },
+        {
+          "text": "the",
+          "start": 93.08,
+          "end": 93.24,
+          "confidence": 0.955
+        },
+        {
+          "text": "first",
+          "start": 93.24,
+          "end": 93.48,
+          "confidence": 0.996
+        },
+        {
+          "text": "time.",
+          "start": 93.48,
+          "end": 93.74,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "seek": 10100,
+      "start": 101.44,
+      "end": 104.06,
+      "text": " No, everything is usual.",
+      "tokens": [
+        50364,
+        883,
+        11,
+        1203,
+        307,
+        7713,
+        13,
+        50864
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4366330419267927,
+      "compression_ratio": 0.7777777777777778,
+      "no_speech_prob": 0.05549668148159981,
+      "confidence": 0.596,
+      "words": [
+        {
+          "text": "No,",
+          "start": 101.44,
+          "end": 101.98,
+          "confidence": 0.497
+        },
+        {
+          "text": "everything",
+          "start": 103.0,
+          "end": 103.38,
+          "confidence": 0.948
+        },
+        {
+          "text": "is",
+          "start": 103.38,
+          "end": 103.62,
+          "confidence": 0.336
+        },
+        {
+          "text": "usual.",
+          "start": 103.62,
+          "end": 104.06,
+          "confidence": 0.795
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "seek": 10100,
+      "start": 117.0,
+      "end": 117.02,
+      "text": " No.",
+      "tokens": [
+        50864,
+        883,
+        13,
+        51264
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4366330419267927,
+      "compression_ratio": 0.7777777777777778,
+      "no_speech_prob": 0.05549668148159981,
+      "confidence": 0.807,
+      "words": [
+        {
+          "text": "No.",
+          "start": 117.0,
+          "end": 117.02,
+          "confidence": 0.807
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "seek": 11900,
+      "start": 119.0,
+      "end": 119.44,
+      "text": " Not really.",
+      "tokens": [
+        50364,
+        1726,
+        534,
+        13,
+        50414
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3058651990668718,
+      "compression_ratio": 1.2429906542056075,
+      "no_speech_prob": 0.2868582606315613,
+      "confidence": 0.503,
+      "words": [
+        {
+          "text": "Not",
+          "start": 119.0,
+          "end": 119.14,
+          "confidence": 0.256
+        },
+        {
+          "text": "really.",
+          "start": 119.14,
+          "end": 119.44,
+          "confidence": 0.988
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "seek": 11900,
+      "start": 119.5,
+      "end": 128.72,
+      "text": " The arm feels fine apart from me not being able to move it.",
+      "tokens": [
+        50414,
+        440,
+        3726,
+        3417,
+        2489,
+        4936,
+        490,
+        385,
+        406,
+        885,
+        1075,
+        281,
+        1286,
+        309,
+        13,
+        51064
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3058651990668718,
+      "compression_ratio": 1.2429906542056075,
+      "no_speech_prob": 0.2868582606315613,
+      "confidence": 0.694,
+      "words": [
+        {
+          "text": "The",
+          "start": 119.5,
+          "end": 120.46,
+          "confidence": 0.434
+        },
+        {
+          "text": "arm",
+          "start": 120.46,
+          "end": 121.42,
+          "confidence": 0.964
+        },
+        {
+          "text": "feels",
+          "start": 121.42,
+          "end": 122.12,
+          "confidence": 0.443
+        },
+        {
+          "text": "fine",
+          "start": 122.12,
+          "end": 122.68,
+          "confidence": 0.999
+        },
+        {
+          "text": "apart",
+          "start": 122.68,
+          "end": 123.2,
+          "confidence": 0.493
+        },
+        {
+          "text": "from",
+          "start": 123.2,
+          "end": 124.18,
+          "confidence": 0.996
+        },
+        {
+          "text": "me",
+          "start": 124.18,
+          "end": 124.36,
+          "confidence": 0.553
+        },
+        {
+          "text": "not",
+          "start": 124.36,
+          "end": 124.52,
+          "confidence": 0.639
+        },
+        {
+          "text": "being",
+          "start": 124.52,
+          "end": 124.7,
+          "confidence": 0.283
+        },
+        {
+          "text": "able",
+          "start": 124.7,
+          "end": 124.94,
+          "confidence": 1.0
+        },
+        {
+          "text": "to",
+          "start": 124.94,
+          "end": 125.02,
+          "confidence": 0.997
+        },
+        {
+          "text": "move",
+          "start": 125.02,
+          "end": 125.24,
+          "confidence": 0.997
+        },
+        {
+          "text": "it.",
+          "start": 125.24,
+          "end": 128.72,
+          "confidence": 0.955
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "seek": 11900,
+      "start": 132.5,
+      "end": 138.32,
+      "text": " No, but I feel a bit of tingling on the left side of my face.",
+      "tokens": [
+        51064,
+        883,
+        11,
+        457,
+        286,
+        841,
+        257,
+        857,
+        295,
+        17922,
+        1688,
+        322,
+        264,
+        1411,
+        1252,
+        295,
+        452,
+        1851,
+        13,
+        51714
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3058651990668718,
+      "compression_ratio": 1.2429906542056075,
+      "no_speech_prob": 0.2868582606315613,
+      "confidence": 0.906,
+      "words": [
+        {
+          "text": "No,",
+          "start": 132.5,
+          "end": 132.58,
+          "confidence": 0.462
+        },
+        {
+          "text": "but",
+          "start": 133.42,
+          "end": 134.52,
+          "confidence": 0.961
+        },
+        {
+          "text": "I",
+          "start": 134.52,
+          "end": 135.04,
+          "confidence": 0.847
+        },
+        {
+          "text": "feel",
+          "start": 135.04,
+          "end": 135.28,
+          "confidence": 0.99
+        },
+        {
+          "text": "a",
+          "start": 135.28,
+          "end": 135.44,
+          "confidence": 0.976
+        },
+        {
+          "text": "bit",
+          "start": 135.44,
+          "end": 135.58,
+          "confidence": 0.98
+        },
+        {
+          "text": "of",
+          "start": 135.58,
+          "end": 135.74,
+          "confidence": 0.979
+        },
+        {
+          "text": "tingling",
+          "start": 135.74,
+          "end": 136.16,
+          "confidence": 0.824
+        },
+        {
+          "text": "on",
+          "start": 136.16,
+          "end": 136.62,
+          "confidence": 0.974
+        },
+        {
+          "text": "the",
+          "start": 136.62,
+          "end": 137.0,
+          "confidence": 0.994
+        },
+        {
+          "text": "left",
+          "start": 137.0,
+          "end": 137.28,
+          "confidence": 0.999
+        },
+        {
+          "text": "side",
+          "start": 137.28,
+          "end": 137.58,
+          "confidence": 0.998
+        },
+        {
+          "text": "of",
+          "start": 137.58,
+          "end": 137.68,
+          "confidence": 0.898
+        },
+        {
+          "text": "my",
+          "start": 137.68,
+          "end": 137.82,
+          "confidence": 0.998
+        },
+        {
+          "text": "face.",
+          "start": 137.82,
+          "end": 138.32,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "seek": 14600,
+      "start": 146.0,
+      "end": 153.28,
+      "text": " But since I woke up, since I started to feel the pain, since the arm really stopped moving.",
+      "tokens": [
+        50364,
+        583,
+        1670,
+        286,
+        12852,
+        493,
+        11,
+        1670,
+        286,
+        1409,
+        281,
+        841,
+        264,
+        1822,
+        11,
+        1670,
+        264,
+        3726,
+        534,
+        5936,
+        2684,
+        13,
+        50964
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38224847388989996,
+      "compression_ratio": 1.1868131868131868,
+      "no_speech_prob": 0.3830743730068207,
+      "confidence": 0.745,
+      "words": [
+        {
+          "text": "But",
+          "start": 146.0,
+          "end": 146.18,
+          "confidence": 0.216
+        },
+        {
+          "text": "since",
+          "start": 146.18,
+          "end": 146.56,
+          "confidence": 0.748
+        },
+        {
+          "text": "I",
+          "start": 146.56,
+          "end": 146.7,
+          "confidence": 0.922
+        },
+        {
+          "text": "woke",
+          "start": 146.7,
+          "end": 146.96,
+          "confidence": 0.531
+        },
+        {
+          "text": "up,",
+          "start": 146.96,
+          "end": 147.8,
+          "confidence": 0.998
+        },
+        {
+          "text": "since",
+          "start": 147.84,
+          "end": 148.12,
+          "confidence": 0.957
+        },
+        {
+          "text": "I",
+          "start": 148.12,
+          "end": 148.3,
+          "confidence": 0.99
+        },
+        {
+          "text": "started",
+          "start": 148.3,
+          "end": 148.8,
+          "confidence": 0.988
+        },
+        {
+          "text": "to",
+          "start": 148.8,
+          "end": 149.0,
+          "confidence": 0.883
+        },
+        {
+          "text": "feel",
+          "start": 149.0,
+          "end": 149.18,
+          "confidence": 0.997
+        },
+        {
+          "text": "the",
+          "start": 149.18,
+          "end": 149.3,
+          "confidence": 0.936
+        },
+        {
+          "text": "pain,",
+          "start": 149.3,
+          "end": 149.5,
+          "confidence": 0.67
+        },
+        {
+          "text": "since",
+          "start": 150.04,
+          "end": 150.46,
+          "confidence": 0.979
+        },
+        {
+          "text": "the",
+          "start": 150.46,
+          "end": 151.0,
+          "confidence": 0.886
+        },
+        {
+          "text": "arm",
+          "start": 151.0,
+          "end": 151.78,
+          "confidence": 0.409
+        },
+        {
+          "text": "really",
+          "start": 151.78,
+          "end": 152.26,
+          "confidence": 0.4
+        },
+        {
+          "text": "stopped",
+          "start": 152.26,
+          "end": 152.56,
+          "confidence": 0.88
+        },
+        {
+          "text": "moving.",
+          "start": 152.56,
+          "end": 153.28,
+          "confidence": 0.975
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "seek": 14600,
+      "start": 157.5,
+      "end": 160.74,
+      "text": " So, an hour ago.",
+      "tokens": [
+        50964,
+        407,
+        11,
+        364,
+        1773,
+        2057,
+        13,
+        51464
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38224847388989996,
+      "compression_ratio": 1.1868131868131868,
+      "no_speech_prob": 0.3830743730068207,
+      "confidence": 0.737,
+      "words": [
+        {
+          "text": "So,",
+          "start": 157.5,
+          "end": 158.88,
+          "confidence": 0.54
+        },
+        {
+          "text": "an",
+          "start": 159.66,
+          "end": 159.78,
+          "confidence": 0.547
+        },
+        {
+          "text": "hour",
+          "start": 159.78,
+          "end": 159.8,
+          "confidence": 0.998
+        },
+        {
+          "text": "ago.",
+          "start": 159.8,
+          "end": 160.74,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "seek": 16800,
+      "start": 180.74,
+      "end": 192.92,
+      "text": " I was trying to train fairly and I dribbled a bit and tingling on the left side.",
+      "tokens": [
+        50364,
+        286,
+        390,
+        1382,
+        281,
+        3847,
+        6457,
+        293,
+        286,
+        1630,
+        6692,
+        1493,
+        257,
+        857,
+        293,
+        17922,
+        1688,
+        322,
+        264,
+        1411,
+        1252,
+        13,
+        51614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6234583059946696,
+      "compression_ratio": 1.0810810810810811,
+      "no_speech_prob": 0.18600906431674957,
+      "confidence": 0.538,
+      "words": [
+        {
+          "text": "I",
+          "start": 180.74,
+          "end": 180.98,
+          "confidence": 0.103
+        },
+        {
+          "text": "was",
+          "start": 180.98,
+          "end": 181.68,
+          "confidence": 0.219
+        },
+        {
+          "text": "trying",
+          "start": 181.68,
+          "end": 185.26,
+          "confidence": 0.756
+        },
+        {
+          "text": "to",
+          "start": 185.26,
+          "end": 185.42,
+          "confidence": 0.991
+        },
+        {
+          "text": "train",
+          "start": 185.42,
+          "end": 185.78,
+          "confidence": 0.452
+        },
+        {
+          "text": "fairly",
+          "start": 185.78,
+          "end": 186.24,
+          "confidence": 0.417
+        },
+        {
+          "text": "and",
+          "start": 186.24,
+          "end": 187.2,
+          "confidence": 0.263
+        },
+        {
+          "text": "I",
+          "start": 187.2,
+          "end": 187.62,
+          "confidence": 0.651
+        },
+        {
+          "text": "dribbled",
+          "start": 187.62,
+          "end": 188.22,
+          "confidence": 0.427
+        },
+        {
+          "text": "a",
+          "start": 188.22,
+          "end": 188.5,
+          "confidence": 0.88
+        },
+        {
+          "text": "bit",
+          "start": 188.5,
+          "end": 188.92,
+          "confidence": 0.99
+        },
+        {
+          "text": "and",
+          "start": 188.92,
+          "end": 189.32,
+          "confidence": 0.464
+        },
+        {
+          "text": "tingling",
+          "start": 189.32,
+          "end": 191.34,
+          "confidence": 0.506
+        },
+        {
+          "text": "on",
+          "start": 191.34,
+          "end": 192.14,
+          "confidence": 0.974
+        },
+        {
+          "text": "the",
+          "start": 192.14,
+          "end": 192.3,
+          "confidence": 0.99
+        },
+        {
+          "text": "left",
+          "start": 192.3,
+          "end": 192.54,
+          "confidence": 0.996
+        },
+        {
+          "text": "side.",
+          "start": 192.54,
+          "end": 192.92,
+          "confidence": 0.987
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "seek": 19800,
+      "start": 200.04,
+      "end": 201.86,
+      "text": " Yeah.",
+      "tokens": [
+        50364,
+        865,
+        13,
+        50964
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38962705930074054,
+      "compression_ratio": 1.0909090909090908,
+      "no_speech_prob": 0.34810322523117065,
+      "confidence": 0.258,
+      "words": [
+        {
+          "text": "Yeah.",
+          "start": 200.04,
+          "end": 201.86,
+          "confidence": 0.258
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "seek": 19800,
+      "start": 210.08,
+      "end": 215.24,
+      "text": " Yeah, it feels, it's more complicated, maybe.",
+      "tokens": [
+        50964,
+        865,
+        11,
+        309,
+        3417,
+        11,
+        309,
+        311,
+        544,
+        6179,
+        11,
+        1310,
+        13,
+        51264
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38962705930074054,
+      "compression_ratio": 1.0909090909090908,
+      "no_speech_prob": 0.34810322523117065,
+      "confidence": 0.746,
+      "words": [
+        {
+          "text": "Yeah,",
+          "start": 210.08,
+          "end": 210.3,
+          "confidence": 0.614
+        },
+        {
+          "text": "it",
+          "start": 210.8,
+          "end": 210.82,
+          "confidence": 0.928
+        },
+        {
+          "text": "feels,",
+          "start": 210.82,
+          "end": 211.04,
+          "confidence": 0.995
+        },
+        {
+          "text": "it's",
+          "start": 211.18,
+          "end": 213.62,
+          "confidence": 0.491
+        },
+        {
+          "text": "more",
+          "start": 213.62,
+          "end": 213.82,
+          "confidence": 0.822
+        },
+        {
+          "text": "complicated,",
+          "start": 213.82,
+          "end": 214.4,
+          "confidence": 0.999
+        },
+        {
+          "text": "maybe.",
+          "start": 214.76,
+          "end": 215.24,
+          "confidence": 0.854
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "seek": 19800,
+      "start": 215.5,
+      "end": 216.92,
+      "text": " Be more slow.",
+      "tokens": [
+        51264,
+        879,
+        544,
+        2964,
+        13,
+        51364
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38962705930074054,
+      "compression_ratio": 1.0909090909090908,
+      "no_speech_prob": 0.34810322523117065,
+      "confidence": 0.569,
+      "words": [
+        {
+          "text": "Be",
+          "start": 215.5,
+          "end": 216.34,
+          "confidence": 0.242
+        },
+        {
+          "text": "more",
+          "start": 216.34,
+          "end": 216.54,
+          "confidence": 0.864
+        },
+        {
+          "text": "slow.",
+          "start": 216.54,
+          "end": 216.92,
+          "confidence": 0.882
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "seek": 19800,
+      "start": 217.86,
+      "end": 220.38,
+      "text": " I need to think more about it.",
+      "tokens": [
+        51364,
+        286,
+        643,
+        281,
+        519,
+        544,
+        466,
+        309,
+        13,
+        51614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38962705930074054,
+      "compression_ratio": 1.0909090909090908,
+      "no_speech_prob": 0.34810322523117065,
+      "confidence": 0.984,
+      "words": [
+        {
+          "text": "I",
+          "start": 217.86,
+          "end": 218.02,
+          "confidence": 0.914
+        },
+        {
+          "text": "need",
+          "start": 218.02,
+          "end": 218.18,
+          "confidence": 0.997
+        },
+        {
+          "text": "to",
+          "start": 218.18,
+          "end": 218.36,
+          "confidence": 0.999
+        },
+        {
+          "text": "think",
+          "start": 218.36,
+          "end": 218.64,
+          "confidence": 0.998
+        },
+        {
+          "text": "more",
+          "start": 218.64,
+          "end": 218.92,
+          "confidence": 0.995
+        },
+        {
+          "text": "about",
+          "start": 218.92,
+          "end": 219.2,
+          "confidence": 0.997
+        },
+        {
+          "text": "it.",
+          "start": 219.2,
+          "end": 220.38,
+          "confidence": 0.991
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "seek": 22300,
+      "start": 223.34,
+      "end": 224.72,
+      "text": " And no.",
+      "tokens": [
+        50364,
+        400,
+        572,
+        13,
+        50564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5724335246615939,
+      "compression_ratio": 0.8983050847457628,
+      "no_speech_prob": 0.5302711725234985,
+      "confidence": 0.298,
+      "words": [
+        {
+          "text": "And",
+          "start": 223.34,
+          "end": 223.68,
+          "confidence": 0.314
+        },
+        {
+          "text": "no.",
+          "start": 223.68,
+          "end": 224.72,
+          "confidence": 0.282
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "seek": 22300,
+      "start": 226.76,
+      "end": 230.6,
+      "text": " But this something I should be worried about.",
+      "tokens": [
+        50564,
+        583,
+        341,
+        746,
+        286,
+        820,
+        312,
+        5804,
+        466,
+        13,
+        51114
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5724335246615939,
+      "compression_ratio": 0.8983050847457628,
+      "no_speech_prob": 0.5302711725234985,
+      "confidence": 0.672,
+      "words": [
+        {
+          "text": "But",
+          "start": 226.76,
+          "end": 226.96,
+          "confidence": 0.719
+        },
+        {
+          "text": "this",
+          "start": 226.96,
+          "end": 227.26,
+          "confidence": 0.949
+        },
+        {
+          "text": "something",
+          "start": 227.26,
+          "end": 227.52,
+          "confidence": 0.256
+        },
+        {
+          "text": "I",
+          "start": 227.52,
+          "end": 227.64,
+          "confidence": 0.247
+        },
+        {
+          "text": "should",
+          "start": 227.64,
+          "end": 227.82,
+          "confidence": 0.985
+        },
+        {
+          "text": "be",
+          "start": 227.82,
+          "end": 228.18,
+          "confidence": 0.984
+        },
+        {
+          "text": "worried",
+          "start": 228.18,
+          "end": 228.44,
+          "confidence": 0.999
+        },
+        {
+          "text": "about.",
+          "start": 228.44,
+          "end": 230.6,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "seek": 23800,
+      "start": 238.02,
+      "end": 239.26,
+      "text": " Wow.",
+      "tokens": [
+        50364,
+        3153,
+        13,
+        50864
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2860586746879246,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.7885891199111938,
+      "confidence": 0.3,
+      "words": [
+        {
+          "text": "Wow.",
+          "start": 238.02,
+          "end": 239.26,
+          "confidence": 0.3
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "seek": 23800,
+      "start": 248.04,
+      "end": 252.72,
+      "text": " Should I call, would you be able to call the ambulance for me?",
+      "tokens": [
+        50864,
+        6454,
+        286,
+        818,
+        11,
+        576,
+        291,
+        312,
+        1075,
+        281,
+        818,
+        264,
+        26744,
+        337,
+        385,
+        30,
+        51414
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2860586746879246,
+      "compression_ratio": 1.0,
+      "no_speech_prob": 0.7885891199111938,
+      "confidence": 0.914,
+      "words": [
+        {
+          "text": "Should",
+          "start": 248.04,
+          "end": 248.3,
+          "confidence": 0.787
+        },
+        {
+          "text": "I",
+          "start": 248.3,
+          "end": 248.52,
+          "confidence": 0.988
+        },
+        {
+          "text": "call,",
+          "start": 248.52,
+          "end": 248.96,
+          "confidence": 0.916
+        },
+        {
+          "text": "would",
+          "start": 248.98,
+          "end": 249.28,
+          "confidence": 0.744
+        },
+        {
+          "text": "you",
+          "start": 249.28,
+          "end": 249.38,
+          "confidence": 0.746
+        },
+        {
+          "text": "be",
+          "start": 249.38,
+          "end": 249.5,
+          "confidence": 0.991
+        },
+        {
+          "text": "able",
+          "start": 249.5,
+          "end": 249.66,
+          "confidence": 1.0
+        },
+        {
+          "text": "to",
+          "start": 249.66,
+          "end": 249.82,
+          "confidence": 0.995
+        },
+        {
+          "text": "call",
+          "start": 249.82,
+          "end": 250.02,
+          "confidence": 0.998
+        },
+        {
+          "text": "the",
+          "start": 250.02,
+          "end": 250.18,
+          "confidence": 0.971
+        },
+        {
+          "text": "ambulance",
+          "start": 250.18,
+          "end": 250.62,
+          "confidence": 0.993
+        },
+        {
+          "text": "for",
+          "start": 250.62,
+          "end": 250.86,
+          "confidence": 0.827
+        },
+        {
+          "text": "me?",
+          "start": 250.86,
+          "end": 252.72,
+          "confidence": 0.998
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "seek": 25900,
+      "start": 259.0,
+      "end": 268.9,
+      "text": " Okay, okay.",
+      "tokens": [
+        50364,
+        1033,
+        11,
+        1392,
+        13,
+        50864
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38696875291712146,
+      "compression_ratio": 0.8235294117647058,
+      "no_speech_prob": 0.6640462875366211,
+      "confidence": 0.586,
+      "words": [
+        {
+          "text": "Okay,",
+          "start": 259.0,
+          "end": 268.34,
+          "confidence": 0.546
+        },
+        {
+          "text": "okay.",
+          "start": 268.68,
+          "end": 268.9,
+          "confidence": 0.629
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "seek": 25900,
+      "start": 268.9,
+      "end": 274.22,
+      "text": " Thank you.",
+      "tokens": [
+        50864,
+        1044,
+        291,
+        13,
+        51264
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38696875291712146,
+      "compression_ratio": 0.8235294117647058,
+      "no_speech_prob": 0.6640462875366211,
+      "confidence": 0.973,
+      "words": [
+        {
+          "text": "Thank",
+          "start": 268.9,
+          "end": 269.48,
+          "confidence": 0.956
+        },
+        {
+          "text": "you.",
+          "start": 269.48,
+          "end": 274.22,
+          "confidence": 0.991
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "seek": 25900,
+      "start": 280.68,
+      "end": 280.7,
+      "text": " Sure.",
+      "tokens": [
+        51264,
+        4894,
+        13,
+        51564
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.38696875291712146,
+      "compression_ratio": 0.8235294117647058,
+      "no_speech_prob": 0.6640462875366211,
+      "confidence": 0.523,
+      "words": [
+        {
+          "text": "Sure.",
+          "start": 280.68,
+          "end": 280.7,
+          "confidence": 0.523
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "seek": 28300,
+      "start": 283.06,
+      "end": 287.72,
+      "text": " I have type 2 diabetes and high blood pressure.",
+      "tokens": [
+        50364,
+        286,
+        362,
+        2010,
+        568,
+        13881,
+        293,
+        1090,
+        3390,
+        3321,
+        13,
+        50914
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43567128335275956,
+      "compression_ratio": 1.1,
+      "no_speech_prob": 0.3971650004386902,
+      "confidence": 0.794,
+      "words": [
+        {
+          "text": "I",
+          "start": 283.06,
+          "end": 283.3,
+          "confidence": 0.688
+        },
+        {
+          "text": "have",
+          "start": 283.3,
+          "end": 283.74,
+          "confidence": 0.945
+        },
+        {
+          "text": "type",
+          "start": 283.74,
+          "end": 284.8,
+          "confidence": 0.415
+        },
+        {
+          "text": "2",
+          "start": 284.8,
+          "end": 285.12,
+          "confidence": 0.586
+        },
+        {
+          "text": "diabetes",
+          "start": 285.12,
+          "end": 285.74,
+          "confidence": 0.996
+        },
+        {
+          "text": "and",
+          "start": 285.74,
+          "end": 286.46,
+          "confidence": 0.883
+        },
+        {
+          "text": "high",
+          "start": 286.46,
+          "end": 287.0,
+          "confidence": 0.909
+        },
+        {
+          "text": "blood",
+          "start": 287.0,
+          "end": 287.22,
+          "confidence": 0.99
+        },
+        {
+          "text": "pressure.",
+          "start": 287.22,
+          "end": 287.72,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "seek": 28300,
+      "start": 295.88,
+      "end": 302.4,
+      "text": " I'm taking milk form in low certain and low d-peen.",
+      "tokens": [
+        50914,
+        286,
+        478,
+        1940,
+        5392,
+        1254,
+        294,
+        2295,
+        1629,
+        293,
+        2295,
+        274,
+        12,
+        494,
+        268,
+        13,
+        51614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.43567128335275956,
+      "compression_ratio": 1.1,
+      "no_speech_prob": 0.3971650004386902,
+      "confidence": 0.531,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 295.88,
+          "end": 295.9,
+          "confidence": 0.871
+        },
+        {
+          "text": "taking",
+          "start": 295.9,
+          "end": 295.92,
+          "confidence": 0.957
+        },
+        {
+          "text": "milk",
+          "start": 295.92,
+          "end": 296.7,
+          "confidence": 0.145
+        },
+        {
+          "text": "form",
+          "start": 296.7,
+          "end": 297.06,
+          "confidence": 0.337
+        },
+        {
+          "text": "in",
+          "start": 297.06,
+          "end": 297.64,
+          "confidence": 0.902
+        },
+        {
+          "text": "low",
+          "start": 297.64,
+          "end": 298.16,
+          "confidence": 0.953
+        },
+        {
+          "text": "certain",
+          "start": 298.16,
+          "end": 298.62,
+          "confidence": 0.519
+        },
+        {
+          "text": "and",
+          "start": 298.62,
+          "end": 299.46,
+          "confidence": 0.694
+        },
+        {
+          "text": "low",
+          "start": 299.46,
+          "end": 300.0,
+          "confidence": 0.545
+        },
+        {
+          "text": "d-peen.",
+          "start": 300.0,
+          "end": 302.4,
+          "confidence": 0.392
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "seek": 30800,
+      "start": 308.0,
+      "end": 309.94,
+      "text": " I'm going to say, can I feel any pain?",
+      "tokens": [
+        50364,
+        286,
+        478,
+        516,
+        281,
+        584,
+        11,
+        393,
+        286,
+        841,
+        604,
+        1822,
+        30,
+        50864
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6981207847595214,
+      "compression_ratio": 1.101010101010101,
+      "no_speech_prob": 0.46884098649024963,
+      "confidence": 0.279,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 308.0,
+          "end": 308.02,
+          "confidence": 0.17
+        },
+        {
+          "text": "going",
+          "start": 308.02,
+          "end": 308.12,
+          "confidence": 0.118
+        },
+        {
+          "text": "to",
+          "start": 308.12,
+          "end": 308.3,
+          "confidence": 0.937
+        },
+        {
+          "text": "say,",
+          "start": 308.3,
+          "end": 308.58,
+          "confidence": 0.076
+        },
+        {
+          "text": "can",
+          "start": 308.94,
+          "end": 309.34,
+          "confidence": 0.501
+        },
+        {
+          "text": "I",
+          "start": 309.34,
+          "end": 309.44,
+          "confidence": 0.454
+        },
+        {
+          "text": "feel",
+          "start": 309.44,
+          "end": 309.58,
+          "confidence": 0.529
+        },
+        {
+          "text": "any",
+          "start": 309.58,
+          "end": 309.8,
+          "confidence": 0.276
+        },
+        {
+          "text": "pain?",
+          "start": 309.8,
+          "end": 309.94,
+          "confidence": 0.359
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "seek": 30800,
+      "start": 322.76,
+      "end": 323.48,
+      "text": " I believe.",
+      "tokens": [
+        50864,
+        286,
+        1697,
+        13,
+        51114
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6981207847595214,
+      "compression_ratio": 1.101010101010101,
+      "no_speech_prob": 0.46884098649024963,
+      "confidence": 0.524,
+      "words": [
+        {
+          "text": "I",
+          "start": 322.76,
+          "end": 322.9,
+          "confidence": 0.334
+        },
+        {
+          "text": "believe.",
+          "start": 322.9,
+          "end": 323.48,
+          "confidence": 0.824
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "seek": 30800,
+      "start": 329.38,
+      "end": 329.56,
+      "text": " My dad has got heart disease.",
+      "tokens": [
+        51114,
+        1222,
+        3546,
+        575,
+        658,
+        1917,
+        4752,
+        13,
+        51414
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6981207847595214,
+      "compression_ratio": 1.101010101010101,
+      "no_speech_prob": 0.46884098649024963,
+      "confidence": 0.645,
+      "words": [
+        {
+          "text": "My",
+          "start": 329.38,
+          "end": 329.4,
+          "confidence": 0.359
+        },
+        {
+          "text": "dad",
+          "start": 329.4,
+          "end": 329.48,
+          "confidence": 0.663
+        },
+        {
+          "text": "has",
+          "start": 329.48,
+          "end": 329.5,
+          "confidence": 0.802
+        },
+        {
+          "text": "got",
+          "start": 329.5,
+          "end": 329.52,
+          "confidence": 0.882
+        },
+        {
+          "text": "heart",
+          "start": 329.52,
+          "end": 329.54,
+          "confidence": 0.431
+        },
+        {
+          "text": "disease.",
+          "start": 329.54,
+          "end": 329.56,
+          "confidence": 0.993
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "seek": 30800,
+      "start": 332.94,
+      "end": 335.48,
+      "text": " But I don't know more detail.",
+      "tokens": [
+        51414,
+        583,
+        286,
+        500,
+        380,
+        458,
+        544,
+        2607,
+        13,
+        51764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6981207847595214,
+      "compression_ratio": 1.101010101010101,
+      "no_speech_prob": 0.46884098649024963,
+      "confidence": 0.808,
+      "words": [
+        {
+          "text": "But",
+          "start": 332.94,
+          "end": 333.36,
+          "confidence": 0.488
+        },
+        {
+          "text": "I",
+          "start": 333.36,
+          "end": 333.38,
+          "confidence": 0.532
+        },
+        {
+          "text": "don't",
+          "start": 333.38,
+          "end": 335.42,
+          "confidence": 0.986
+        },
+        {
+          "text": "know",
+          "start": 335.42,
+          "end": 335.44,
+          "confidence": 0.971
+        },
+        {
+          "text": "more",
+          "start": 335.44,
+          "end": 335.46,
+          "confidence": 0.988
+        },
+        {
+          "text": "detail.",
+          "start": 335.46,
+          "end": 335.48,
+          "confidence": 0.932
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "seek": 33600,
+      "start": 336.84,
+      "end": 339.88,
+      "text": " I used to.",
+      "tokens": [
+        50414,
+        286,
+        1143,
+        281,
+        13,
+        50764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32033278147379557,
+      "compression_ratio": 1.1219512195121952,
+      "no_speech_prob": 0.23511700332164764,
+      "confidence": 0.908,
+      "words": [
+        {
+          "text": "I",
+          "start": 336.84,
+          "end": 337.26,
+          "confidence": 0.84
+        },
+        {
+          "text": "used",
+          "start": 337.26,
+          "end": 337.5,
+          "confidence": 0.898
+        },
+        {
+          "text": "to.",
+          "start": 337.5,
+          "end": 339.88,
+          "confidence": 0.993
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "seek": 33600,
+      "start": 344.34,
+      "end": 346.48,
+      "text": " I will have a few drinks over the weekend.",
+      "tokens": [
+        50764,
+        286,
+        486,
+        362,
+        257,
+        1326,
+        12142,
+        670,
+        264,
+        6711,
+        13,
+        50964
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32033278147379557,
+      "compression_ratio": 1.1219512195121952,
+      "no_speech_prob": 0.23511700332164764,
+      "confidence": 0.764,
+      "words": [
+        {
+          "text": "I",
+          "start": 344.34,
+          "end": 344.42,
+          "confidence": 0.926
+        },
+        {
+          "text": "will",
+          "start": 344.42,
+          "end": 344.68,
+          "confidence": 0.544
+        },
+        {
+          "text": "have",
+          "start": 344.68,
+          "end": 344.8,
+          "confidence": 0.994
+        },
+        {
+          "text": "a",
+          "start": 344.8,
+          "end": 344.98,
+          "confidence": 0.998
+        },
+        {
+          "text": "few",
+          "start": 344.98,
+          "end": 345.08,
+          "confidence": 0.999
+        },
+        {
+          "text": "drinks",
+          "start": 345.08,
+          "end": 345.46,
+          "confidence": 0.986
+        },
+        {
+          "text": "over",
+          "start": 345.46,
+          "end": 345.72,
+          "confidence": 0.336
+        },
+        {
+          "text": "the",
+          "start": 345.72,
+          "end": 345.88,
+          "confidence": 0.54
+        },
+        {
+          "text": "weekend.",
+          "start": 345.88,
+          "end": 346.48,
+          "confidence": 0.993
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "seek": 33600,
+      "start": 349.94,
+      "end": 351.98,
+      "text": " Maybe a couple more during the winter.",
+      "tokens": [
+        50964,
+        2704,
+        257,
+        1916,
+        544,
+        1830,
+        264,
+        6355,
+        13,
+        51364
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.32033278147379557,
+      "compression_ratio": 1.1219512195121952,
+      "no_speech_prob": 0.23511700332164764,
+      "confidence": 0.828,
+      "words": [
+        {
+          "text": "Maybe",
+          "start": 349.94,
+          "end": 349.96,
+          "confidence": 0.909
+        },
+        {
+          "text": "a",
+          "start": 349.96,
+          "end": 350.1,
+          "confidence": 0.839
+        },
+        {
+          "text": "couple",
+          "start": 350.1,
+          "end": 350.32,
+          "confidence": 0.993
+        },
+        {
+          "text": "more",
+          "start": 350.32,
+          "end": 350.66,
+          "confidence": 0.997
+        },
+        {
+          "text": "during",
+          "start": 350.66,
+          "end": 350.88,
+          "confidence": 0.635
+        },
+        {
+          "text": "the",
+          "start": 350.88,
+          "end": 351.02,
+          "confidence": 0.993
+        },
+        {
+          "text": "winter.",
+          "start": 351.02,
+          "end": 351.98,
+          "confidence": 0.562
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "seek": 35600,
+      "start": 372.62,
+      "end": 385.98,
+      "text": " I think that's a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a bit of a",
+      "tokens": [
+        50364,
+        286,
+        519,
+        300,
+        311,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257,
+        857,
+        295,
+        257
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20068316609335587,
+      "compression_ratio": 18.97142857142857,
+      "no_speech_prob": 0.3793811500072479,
+      "confidence": 0.818,
+      "words": [
+        {
+          "text": "I",
+          "start": 372.62,
+          "end": 372.7,
+          "confidence": 0.119
+        },
+        {
+          "text": "think",
+          "start": 372.7,
+          "end": 372.84,
+          "confidence": 0.241
+        },
+        {
+          "text": "that's",
+          "start": 372.84,
+          "end": 373.34,
+          "confidence": 0.218
+        },
+        {
+          "text": "a",
+          "start": 373.34,
+          "end": 374.26,
+          "confidence": 0.19
+        },
+        {
+          "text": "bit",
+          "start": 374.26,
+          "end": 374.28,
+          "confidence": 0.224
+        },
+        {
+          "text": "of",
+          "start": 374.28,
+          "end": 375.0,
+          "confidence": 0.23
+        },
+        {
+          "text": "a",
+          "start": 375.0,
+          "end": 375.02,
+          "confidence": 0.434
+        },
+        {
+          "text": "bit",
+          "start": 375.02,
+          "end": 375.04,
+          "confidence": 0.131
+        },
+        {
+          "text": "of",
+          "start": 375.04,
+          "end": 375.06,
+          "confidence": 0.673
+        },
+        {
+          "text": "a",
+          "start": 375.06,
+          "end": 375.08,
+          "confidence": 0.356
+        },
+        {
+          "text": "bit",
+          "start": 375.08,
+          "end": 375.1,
+          "confidence": 0.128
+        },
+        {
+          "text": "of",
+          "start": 375.1,
+          "end": 375.12,
+          "confidence": 0.784
+        },
+        {
+          "text": "a",
+          "start": 375.12,
+          "end": 375.14,
+          "confidence": 0.472
+        },
+        {
+          "text": "bit",
+          "start": 375.14,
+          "end": 375.16,
+          "confidence": 0.271
+        },
+        {
+          "text": "of",
+          "start": 375.16,
+          "end": 375.18,
+          "confidence": 0.838
+        },
+        {
+          "text": "a",
+          "start": 375.18,
+          "end": 375.2,
+          "confidence": 0.586
+        },
+        {
+          "text": "bit",
+          "start": 375.2,
+          "end": 375.22,
+          "confidence": 0.459
+        },
+        {
+          "text": "of",
+          "start": 375.22,
+          "end": 375.24,
+          "confidence": 0.861
+        },
+        {
+          "text": "a",
+          "start": 375.24,
+          "end": 375.26,
+          "confidence": 0.66
+        },
+        {
+          "text": "bit",
+          "start": 375.26,
+          "end": 375.28,
+          "confidence": 0.648
+        },
+        {
+          "text": "of",
+          "start": 375.28,
+          "end": 375.3,
+          "confidence": 0.866
+        },
+        {
+          "text": "a",
+          "start": 375.3,
+          "end": 375.32,
+          "confidence": 0.699
+        },
+        {
+          "text": "bit",
+          "start": 375.32,
+          "end": 375.34,
+          "confidence": 0.733
+        },
+        {
+          "text": "of",
+          "start": 375.34,
+          "end": 375.36,
+          "confidence": 0.866
+        },
+        {
+          "text": "a",
+          "start": 375.36,
+          "end": 375.38,
+          "confidence": 0.713
+        },
+        {
+          "text": "bit",
+          "start": 375.38,
+          "end": 375.4,
+          "confidence": 0.786
+        },
+        {
+          "text": "of",
+          "start": 375.4,
+          "end": 375.42,
+          "confidence": 0.859
+        },
+        {
+          "text": "a",
+          "start": 375.42,
+          "end": 375.44,
+          "confidence": 0.72
+        },
+        {
+          "text": "bit",
+          "start": 375.44,
+          "end": 375.46,
+          "confidence": 0.813
+        },
+        {
+          "text": "of",
+          "start": 375.46,
+          "end": 375.48,
+          "confidence": 0.846
+        },
+        {
+          "text": "a",
+          "start": 375.48,
+          "end": 375.5,
+          "confidence": 0.715
+        },
+        {
+          "text": "bit",
+          "start": 375.5,
+          "end": 375.52,
+          "confidence": 0.844
+        },
+        {
+          "text": "of",
+          "start": 375.52,
+          "end": 375.54,
+          "confidence": 0.849
+        },
+        {
+          "text": "a",
+          "start": 375.54,
+          "end": 375.56,
+          "confidence": 0.714
+        },
+        {
+          "text": "bit",
+          "start": 375.56,
+          "end": 375.58,
+          "confidence": 0.858
+        },
+        {
+          "text": "of",
+          "start": 375.58,
+          "end": 375.6,
+          "confidence": 0.852
+        },
+        {
+          "text": "a",
+          "start": 375.6,
+          "end": 375.62,
+          "confidence": 0.729
+        },
+        {
+          "text": "bit",
+          "start": 375.62,
+          "end": 375.64,
+          "confidence": 0.876
+        },
+        {
+          "text": "of",
+          "start": 375.64,
+          "end": 375.66,
+          "confidence": 0.861
+        },
+        {
+          "text": "a",
+          "start": 375.66,
+          "end": 375.68,
+          "confidence": 0.746
+        },
+        {
+          "text": "bit",
+          "start": 375.68,
+          "end": 375.7,
+          "confidence": 0.889
+        },
+        {
+          "text": "of",
+          "start": 375.7,
+          "end": 375.72,
+          "confidence": 0.873
+        },
+        {
+          "text": "a",
+          "start": 375.72,
+          "end": 375.74,
+          "confidence": 0.763
+        },
+        {
+          "text": "bit",
+          "start": 375.74,
+          "end": 375.76,
+          "confidence": 0.893
+        },
+        {
+          "text": "of",
+          "start": 375.76,
+          "end": 375.78,
+          "confidence": 0.88
+        },
+        {
+          "text": "a",
+          "start": 375.78,
+          "end": 375.8,
+          "confidence": 0.783
+        },
+        {
+          "text": "bit",
+          "start": 375.8,
+          "end": 375.82,
+          "confidence": 0.908
+        },
+        {
+          "text": "of",
+          "start": 375.82,
+          "end": 375.84,
+          "confidence": 0.886
+        },
+        {
+          "text": "a",
+          "start": 375.84,
+          "end": 375.86,
+          "confidence": 0.796
+        },
+        {
+          "text": "bit",
+          "start": 375.86,
+          "end": 375.88,
+          "confidence": 0.922
+        },
+        {
+          "text": "of",
+          "start": 375.88,
+          "end": 375.9,
+          "confidence": 0.888
+        },
+        {
+          "text": "a",
+          "start": 375.9,
+          "end": 375.92,
+          "confidence": 0.8
+        },
+        {
+          "text": "bit",
+          "start": 375.92,
+          "end": 375.94,
+          "confidence": 0.928
+        },
+        {
+          "text": "of",
+          "start": 375.94,
+          "end": 375.96,
+          "confidence": 0.887
+        },
+        {
+          "text": "a",
+          "start": 375.96,
+          "end": 375.98,
+          "confidence": 0.804
+        },
+        {
+          "text": "bit",
+          "start": 375.98,
+          "end": 376.0,
+          "confidence": 0.936
+        },
+        {
+          "text": "of",
+          "start": 376.0,
+          "end": 376.02,
+          "confidence": 0.889
+        },
+        {
+          "text": "a",
+          "start": 376.02,
+          "end": 376.04,
+          "confidence": 0.813
+        },
+        {
+          "text": "bit",
+          "start": 376.04,
+          "end": 376.06,
+          "confidence": 0.945
+        },
+        {
+          "text": "of",
+          "start": 376.06,
+          "end": 376.08,
+          "confidence": 0.891
+        },
+        {
+          "text": "a",
+          "start": 376.08,
+          "end": 376.1,
+          "confidence": 0.814
+        },
+        {
+          "text": "bit",
+          "start": 376.1,
+          "end": 376.12,
+          "confidence": 0.946
+        },
+        {
+          "text": "of",
+          "start": 376.12,
+          "end": 376.14,
+          "confidence": 0.896
+        },
+        {
+          "text": "a",
+          "start": 376.14,
+          "end": 376.16,
+          "confidence": 0.82
+        },
+        {
+          "text": "bit",
+          "start": 376.16,
+          "end": 376.18,
+          "confidence": 0.949
+        },
+        {
+          "text": "of",
+          "start": 376.18,
+          "end": 376.2,
+          "confidence": 0.901
+        },
+        {
+          "text": "a",
+          "start": 376.2,
+          "end": 376.22,
+          "confidence": 0.826
+        },
+        {
+          "text": "bit",
+          "start": 376.22,
+          "end": 376.24,
+          "confidence": 0.955
+        },
+        {
+          "text": "of",
+          "start": 376.24,
+          "end": 376.26,
+          "confidence": 0.908
+        },
+        {
+          "text": "a",
+          "start": 376.26,
+          "end": 376.28,
+          "confidence": 0.825
+        },
+        {
+          "text": "bit",
+          "start": 376.28,
+          "end": 376.3,
+          "confidence": 0.957
+        },
+        {
+          "text": "of",
+          "start": 376.3,
+          "end": 376.32,
+          "confidence": 0.909
+        },
+        {
+          "text": "a",
+          "start": 376.32,
+          "end": 376.34,
+          "confidence": 0.833
+        },
+        {
+          "text": "bit",
+          "start": 376.34,
+          "end": 376.36,
+          "confidence": 0.962
+        },
+        {
+          "text": "of",
+          "start": 376.36,
+          "end": 376.38,
+          "confidence": 0.913
+        },
+        {
+          "text": "a",
+          "start": 376.38,
+          "end": 376.4,
+          "confidence": 0.835
+        },
+        {
+          "text": "bit",
+          "start": 376.4,
+          "end": 376.42,
+          "confidence": 0.966
+        },
+        {
+          "text": "of",
+          "start": 376.42,
+          "end": 376.44,
+          "confidence": 0.918
+        },
+        {
+          "text": "a",
+          "start": 376.44,
+          "end": 376.46,
+          "confidence": 0.836
+        },
+        {
+          "text": "bit",
+          "start": 376.46,
+          "end": 376.48,
+          "confidence": 0.968
+        },
+        {
+          "text": "of",
+          "start": 376.48,
+          "end": 376.5,
+          "confidence": 0.921
+        },
+        {
+          "text": "a",
+          "start": 376.5,
+          "end": 376.52,
+          "confidence": 0.837
+        },
+        {
+          "text": "bit",
+          "start": 376.52,
+          "end": 376.54,
+          "confidence": 0.969
+        },
+        {
+          "text": "of",
+          "start": 376.54,
+          "end": 376.56,
+          "confidence": 0.921
+        },
+        {
+          "text": "a",
+          "start": 376.56,
+          "end": 376.58,
+          "confidence": 0.844
+        },
+        {
+          "text": "bit",
+          "start": 376.58,
+          "end": 376.6,
+          "confidence": 0.971
+        },
+        {
+          "text": "of",
+          "start": 376.6,
+          "end": 376.62,
+          "confidence": 0.927
+        },
+        {
+          "text": "a",
+          "start": 376.62,
+          "end": 376.64,
+          "confidence": 0.843
+        },
+        {
+          "text": "bit",
+          "start": 376.64,
+          "end": 376.66,
+          "confidence": 0.974
+        },
+        {
+          "text": "of",
+          "start": 376.66,
+          "end": 376.68,
+          "confidence": 0.927
+        },
+        {
+          "text": "a",
+          "start": 376.68,
+          "end": 376.7,
+          "confidence": 0.842
+        },
+        {
+          "text": "bit",
+          "start": 376.7,
+          "end": 376.72,
+          "confidence": 0.976
+        },
+        {
+          "text": "of",
+          "start": 376.72,
+          "end": 376.74,
+          "confidence": 0.931
+        },
+        {
+          "text": "a",
+          "start": 376.74,
+          "end": 376.76,
+          "confidence": 0.841
+        },
+        {
+          "text": "bit",
+          "start": 376.76,
+          "end": 376.78,
+          "confidence": 0.976
+        },
+        {
+          "text": "of",
+          "start": 376.78,
+          "end": 376.8,
+          "confidence": 0.932
+        },
+        {
+          "text": "a",
+          "start": 376.8,
+          "end": 376.82,
+          "confidence": 0.842
+        },
+        {
+          "text": "bit",
+          "start": 376.82,
+          "end": 376.84,
+          "confidence": 0.977
+        },
+        {
+          "text": "of",
+          "start": 376.84,
+          "end": 376.86,
+          "confidence": 0.925
+        },
+        {
+          "text": "a",
+          "start": 376.86,
+          "end": 376.88,
+          "confidence": 0.841
+        },
+        {
+          "text": "bit",
+          "start": 376.88,
+          "end": 376.9,
+          "confidence": 0.979
+        },
+        {
+          "text": "of",
+          "start": 376.9,
+          "end": 376.92,
+          "confidence": 0.924
+        },
+        {
+          "text": "a",
+          "start": 376.92,
+          "end": 376.94,
+          "confidence": 0.839
+        },
+        {
+          "text": "bit",
+          "start": 376.94,
+          "end": 376.96,
+          "confidence": 0.979
+        },
+        {
+          "text": "of",
+          "start": 376.96,
+          "end": 376.98,
+          "confidence": 0.923
+        },
+        {
+          "text": "a",
+          "start": 376.98,
+          "end": 377.0,
+          "confidence": 0.836
+        },
+        {
+          "text": "bit",
+          "start": 377.0,
+          "end": 377.02,
+          "confidence": 0.981
+        },
+        {
+          "text": "of",
+          "start": 377.02,
+          "end": 377.04,
+          "confidence": 0.921
+        },
+        {
+          "text": "a",
+          "start": 377.04,
+          "end": 377.06,
+          "confidence": 0.835
+        },
+        {
+          "text": "bit",
+          "start": 377.06,
+          "end": 377.08,
+          "confidence": 0.982
+        },
+        {
+          "text": "of",
+          "start": 377.08,
+          "end": 377.1,
+          "confidence": 0.927
+        },
+        {
+          "text": "a",
+          "start": 377.1,
+          "end": 377.12,
+          "confidence": 0.832
+        },
+        {
+          "text": "bit",
+          "start": 377.12,
+          "end": 377.14,
+          "confidence": 0.983
+        },
+        {
+          "text": "of",
+          "start": 377.14,
+          "end": 377.16,
+          "confidence": 0.931
+        },
+        {
+          "text": "a",
+          "start": 377.16,
+          "end": 377.18,
+          "confidence": 0.829
+        },
+        {
+          "text": "bit",
+          "start": 377.18,
+          "end": 377.2,
+          "confidence": 0.982
+        },
+        {
+          "text": "of",
+          "start": 377.2,
+          "end": 377.22,
+          "confidence": 0.935
+        },
+        {
+          "text": "a",
+          "start": 377.22,
+          "end": 377.24,
+          "confidence": 0.83
+        },
+        {
+          "text": "bit",
+          "start": 377.24,
+          "end": 377.26,
+          "confidence": 0.983
+        },
+        {
+          "text": "of",
+          "start": 377.26,
+          "end": 377.28,
+          "confidence": 0.94
+        },
+        {
+          "text": "a",
+          "start": 377.28,
+          "end": 377.3,
+          "confidence": 0.834
+        },
+        {
+          "text": "bit",
+          "start": 377.3,
+          "end": 377.32,
+          "confidence": 0.982
+        },
+        {
+          "text": "of",
+          "start": 377.32,
+          "end": 377.34,
+          "confidence": 0.941
+        },
+        {
+          "text": "a",
+          "start": 377.34,
+          "end": 377.36,
+          "confidence": 0.829
+        },
+        {
+          "text": "bit",
+          "start": 377.36,
+          "end": 377.38,
+          "confidence": 0.983
+        },
+        {
+          "text": "of",
+          "start": 377.38,
+          "end": 377.4,
+          "confidence": 0.941
+        },
+        {
+          "text": "a",
+          "start": 377.4,
+          "end": 377.42,
+          "confidence": 0.826
+        },
+        {
+          "text": "bit",
+          "start": 377.42,
+          "end": 377.44,
+          "confidence": 0.983
+        },
+        {
+          "text": "of",
+          "start": 377.44,
+          "end": 377.46,
+          "confidence": 0.94
+        },
+        {
+          "text": "a",
+          "start": 377.46,
+          "end": 377.48,
+          "confidence": 0.832
+        },
+        {
+          "text": "bit",
+          "start": 377.48,
+          "end": 377.5,
+          "confidence": 0.982
+        },
+        {
+          "text": "of",
+          "start": 377.5,
+          "end": 377.52,
+          "confidence": 0.937
+        },
+        {
+          "text": "a",
+          "start": 377.52,
+          "end": 377.54,
+          "confidence": 0.832
+        },
+        {
+          "text": "bit",
+          "start": 377.54,
+          "end": 377.56,
+          "confidence": 0.983
+        },
+        {
+          "text": "of",
+          "start": 377.56,
+          "end": 377.58,
+          "confidence": 0.937
+        },
+        {
+          "text": "a",
+          "start": 377.58,
+          "end": 377.6,
+          "confidence": 0.839
+        },
+        {
+          "text": "bit",
+          "start": 377.6,
+          "end": 377.62,
+          "confidence": 0.985
+        },
+        {
+          "text": "of",
+          "start": 377.62,
+          "end": 377.64,
+          "confidence": 0.935
+        },
+        {
+          "text": "a",
+          "start": 377.64,
+          "end": 377.66,
+          "confidence": 0.844
+        },
+        {
+          "text": "bit",
+          "start": 377.66,
+          "end": 377.68,
+          "confidence": 0.986
+        },
+        {
+          "text": "of",
+          "start": 377.68,
+          "end": 377.7,
+          "confidence": 0.94
+        },
+        {
+          "text": "a",
+          "start": 377.7,
+          "end": 377.72,
+          "confidence": 0.845
+        },
+        {
+          "text": "bit",
+          "start": 377.72,
+          "end": 377.74,
+          "confidence": 0.986
+        },
+        {
+          "text": "of",
+          "start": 377.74,
+          "end": 377.76,
+          "confidence": 0.941
+        },
+        {
+          "text": "a",
+          "start": 377.76,
+          "end": 377.78,
+          "confidence": 0.851
+        },
+        {
+          "text": "bit",
+          "start": 377.78,
+          "end": 377.8,
+          "confidence": 0.987
+        },
+        {
+          "text": "of",
+          "start": 377.8,
+          "end": 377.82,
+          "confidence": 0.941
+        },
+        {
+          "text": "a",
+          "start": 377.82,
+          "end": 377.84,
+          "confidence": 0.854
+        },
+        {
+          "text": "bit",
+          "start": 377.84,
+          "end": 377.86,
+          "confidence": 0.988
+        },
+        {
+          "text": "of",
+          "start": 377.86,
+          "end": 377.88,
+          "confidence": 0.944
+        },
+        {
+          "text": "a",
+          "start": 377.88,
+          "end": 377.9,
+          "confidence": 0.853
+        },
+        {
+          "text": "bit",
+          "start": 377.9,
+          "end": 377.92,
+          "confidence": 0.988
+        },
+        {
+          "text": "of",
+          "start": 377.92,
+          "end": 377.94,
+          "confidence": 0.943
+        },
+        {
+          "text": "a",
+          "start": 377.94,
+          "end": 377.96,
+          "confidence": 0.857
+        },
+        {
+          "text": "bit",
+          "start": 377.96,
+          "end": 377.98,
+          "confidence": 0.989
+        },
+        {
+          "text": "of",
+          "start": 377.98,
+          "end": 378.0,
+          "confidence": 0.948
+        },
+        {
+          "text": "a",
+          "start": 378.0,
+          "end": 378.02,
+          "confidence": 0.868
+        },
+        {
+          "text": "bit",
+          "start": 378.02,
+          "end": 378.04,
+          "confidence": 0.99
+        },
+        {
+          "text": "of",
+          "start": 378.04,
+          "end": 378.06,
+          "confidence": 0.95
+        },
+        {
+          "text": "a",
+          "start": 378.06,
+          "end": 378.08,
+          "confidence": 0.865
+        },
+        {
+          "text": "bit",
+          "start": 378.08,
+          "end": 378.1,
+          "confidence": 0.99
+        },
+        {
+          "text": "of",
+          "start": 378.1,
+          "end": 378.12,
+          "confidence": 0.95
+        },
+        {
+          "text": "a",
+          "start": 378.12,
+          "end": 378.14,
+          "confidence": 0.87
+        },
+        {
+          "text": "bit",
+          "start": 378.14,
+          "end": 378.16,
+          "confidence": 0.991
+        },
+        {
+          "text": "of",
+          "start": 378.16,
+          "end": 378.18,
+          "confidence": 0.947
+        },
+        {
+          "text": "a",
+          "start": 378.18,
+          "end": 378.2,
+          "confidence": 0.865
+        },
+        {
+          "text": "bit",
+          "start": 378.2,
+          "end": 378.22,
+          "confidence": 0.991
+        },
+        {
+          "text": "of",
+          "start": 378.22,
+          "end": 378.24,
+          "confidence": 0.956
+        },
+        {
+          "text": "a",
+          "start": 378.24,
+          "end": 378.26,
+          "confidence": 0.868
+        },
+        {
+          "text": "bit",
+          "start": 378.26,
+          "end": 378.28,
+          "confidence": 0.991
+        },
+        {
+          "text": "of",
+          "start": 378.28,
+          "end": 378.3,
+          "confidence": 0.957
+        },
+        {
+          "text": "a",
+          "start": 378.3,
+          "end": 378.32,
+          "confidence": 0.867
+        },
+        {
+          "text": "bit",
+          "start": 378.32,
+          "end": 378.34,
+          "confidence": 0.991
+        },
+        {
+          "text": "of",
+          "start": 378.34,
+          "end": 378.36,
+          "confidence": 0.958
+        },
+        {
+          "text": "a",
+          "start": 378.36,
+          "end": 378.38,
+          "confidence": 0.858
+        },
+        {
+          "text": "bit",
+          "start": 378.38,
+          "end": 378.4,
+          "confidence": 0.989
+        },
+        {
+          "text": "of",
+          "start": 378.4,
+          "end": 378.42,
+          "confidence": 0.957
+        },
+        {
+          "text": "a",
+          "start": 378.42,
+          "end": 378.44,
+          "confidence": 0.849
+        },
+        {
+          "text": "bit",
+          "start": 378.44,
+          "end": 378.46,
+          "confidence": 0.991
+        },
+        {
+          "text": "of",
+          "start": 378.46,
+          "end": 378.48,
+          "confidence": 0.958
+        },
+        {
+          "text": "a",
+          "start": 378.48,
+          "end": 378.5,
+          "confidence": 0.827
+        },
+        {
+          "text": "bit",
+          "start": 378.5,
+          "end": 378.52,
+          "confidence": 0.989
+        },
+        {
+          "text": "of",
+          "start": 378.52,
+          "end": 378.54,
+          "confidence": 0.956
+        },
+        {
+          "text": "a",
+          "start": 378.54,
+          "end": 378.56,
+          "confidence": 0.817
+        },
+        {
+          "text": "bit",
+          "start": 378.56,
+          "end": 378.58,
+          "confidence": 0.991
+        },
+        {
+          "text": "of",
+          "start": 378.58,
+          "end": 378.6,
+          "confidence": 0.956
+        },
+        {
+          "text": "a",
+          "start": 378.6,
+          "end": 378.62,
+          "confidence": 0.813
+        },
+        {
+          "text": "bit",
+          "start": 378.62,
+          "end": 378.64,
+          "confidence": 0.988
+        },
+        {
+          "text": "of",
+          "start": 378.64,
+          "end": 378.66,
+          "confidence": 0.956
+        },
+        {
+          "text": "a",
+          "start": 378.66,
+          "end": 378.68,
+          "confidence": 0.789
+        },
+        {
+          "text": "bit",
+          "start": 378.68,
+          "end": 378.7,
+          "confidence": 0.988
+        },
+        {
+          "text": "of",
+          "start": 378.7,
+          "end": 378.72,
+          "confidence": 0.955
+        },
+        {
+          "text": "a",
+          "start": 378.72,
+          "end": 378.74,
+          "confidence": 0.781
+        },
+        {
+          "text": "bit",
+          "start": 378.74,
+          "end": 378.76,
+          "confidence": 0.989
+        },
+        {
+          "text": "of",
+          "start": 378.76,
+          "end": 378.78,
+          "confidence": 0.955
+        },
+        {
+          "text": "a",
+          "start": 378.78,
+          "end": 378.8,
+          "confidence": 0.775
+        },
+        {
+          "text": "bit",
+          "start": 378.8,
+          "end": 378.82,
+          "confidence": 0.985
+        },
+        {
+          "text": "of",
+          "start": 378.82,
+          "end": 378.84,
+          "confidence": 0.955
+        },
+        {
+          "text": "a",
+          "start": 378.84,
+          "end": 378.86,
+          "confidence": 0.775
+        },
+        {
+          "text": "bit",
+          "start": 378.86,
+          "end": 378.88,
+          "confidence": 0.983
+        },
+        {
+          "text": "of",
+          "start": 378.88,
+          "end": 378.9,
+          "confidence": 0.956
+        },
+        {
+          "text": "a",
+          "start": 378.9,
+          "end": 378.92,
+          "confidence": 0.764
+        },
+        {
+          "text": "bit",
+          "start": 378.92,
+          "end": 378.94,
+          "confidence": 0.981
+        },
+        {
+          "text": "of",
+          "start": 378.94,
+          "end": 378.96,
+          "confidence": 0.958
+        },
+        {
+          "text": "a",
+          "start": 378.96,
+          "end": 378.98,
+          "confidence": 0.772
+        },
+        {
+          "text": "bit",
+          "start": 378.98,
+          "end": 379.0,
+          "confidence": 0.984
+        },
+        {
+          "text": "of",
+          "start": 379.0,
+          "end": 379.02,
+          "confidence": 0.958
+        },
+        {
+          "text": "a",
+          "start": 379.02,
+          "end": 379.04,
+          "confidence": 0.759
+        },
+        {
+          "text": "bit",
+          "start": 379.04,
+          "end": 379.06,
+          "confidence": 0.982
+        },
+        {
+          "text": "of",
+          "start": 379.06,
+          "end": 379.08,
+          "confidence": 0.959
+        },
+        {
+          "text": "a",
+          "start": 379.08,
+          "end": 379.1,
+          "confidence": 0.772
+        },
+        {
+          "text": "bit",
+          "start": 379.1,
+          "end": 379.12,
+          "confidence": 0.978
+        },
+        {
+          "text": "of",
+          "start": 379.12,
+          "end": 379.14,
+          "confidence": 0.957
+        },
+        {
+          "text": "a",
+          "start": 379.14,
+          "end": 379.16,
+          "confidence": 0.755
+        },
+        {
+          "text": "bit",
+          "start": 379.16,
+          "end": 379.18,
+          "confidence": 0.98
+        },
+        {
+          "text": "of",
+          "start": 379.18,
+          "end": 379.2,
+          "confidence": 0.962
+        },
+        {
+          "text": "a",
+          "start": 379.2,
+          "end": 379.22,
+          "confidence": 0.768
+        },
+        {
+          "text": "bit",
+          "start": 379.22,
+          "end": 379.24,
+          "confidence": 0.981
+        },
+        {
+          "text": "of",
+          "start": 379.24,
+          "end": 385.96,
+          "confidence": 0.962
+        },
+        {
+          "text": "a",
+          "start": 385.96,
+          "end": 385.98,
+          "confidence": 0.772
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "seek": 38600,
+      "start": 386.0,
+      "end": 406.82,
+      "text": " okay is there anything I should be doing now?",
+      "tokens": [
+        50364,
+        1392,
+        307,
+        456,
+        1340,
+        286,
+        820,
+        312,
+        884,
+        586,
+        30,
+        51464
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.5861956523014948,
+      "compression_ratio": 0.8823529411764706,
+      "no_speech_prob": 0.020118767395615578,
+      "confidence": 0.716,
+      "words": [
+        {
+          "text": "okay",
+          "start": 386.0,
+          "end": 396.36,
+          "confidence": 0.173
+        },
+        {
+          "text": "is",
+          "start": 396.36,
+          "end": 405.3,
+          "confidence": 0.466
+        },
+        {
+          "text": "there",
+          "start": 405.3,
+          "end": 405.5,
+          "confidence": 0.962
+        },
+        {
+          "text": "anything",
+          "start": 405.5,
+          "end": 405.78,
+          "confidence": 0.984
+        },
+        {
+          "text": "I",
+          "start": 405.78,
+          "end": 405.98,
+          "confidence": 0.781
+        },
+        {
+          "text": "should",
+          "start": 405.98,
+          "end": 406.14,
+          "confidence": 0.996
+        },
+        {
+          "text": "be",
+          "start": 406.14,
+          "end": 406.28,
+          "confidence": 0.997
+        },
+        {
+          "text": "doing",
+          "start": 406.28,
+          "end": 406.54,
+          "confidence": 0.997
+        },
+        {
+          "text": "now?",
+          "start": 406.54,
+          "end": 406.82,
+          "confidence": 0.843
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "seek": 41600,
+      "start": 418.68,
+      "end": 429.32,
+      "text": " okay I'm gonna go to the door thank you",
+      "tokens": [
+        50364,
+        1392,
+        286,
+        478,
+        799,
+        352,
+        281,
+        264,
+        2853,
+        1309,
+        291,
+        51064
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.4978806972503662,
+      "compression_ratio": 0.9069767441860465,
+      "no_speech_prob": 0.1958487182855606,
+      "confidence": 0.821,
+      "words": [
+        {
+          "text": "okay",
+          "start": 418.68,
+          "end": 419.0,
+          "confidence": 0.602
+        },
+        {
+          "text": "I'm",
+          "start": 419.0,
+          "end": 425.28,
+          "confidence": 0.814
+        },
+        {
+          "text": "gonna",
+          "start": 425.28,
+          "end": 425.46,
+          "confidence": 0.667
+        },
+        {
+          "text": "go",
+          "start": 425.46,
+          "end": 425.66,
+          "confidence": 0.998
+        },
+        {
+          "text": "to",
+          "start": 425.66,
+          "end": 425.82,
+          "confidence": 0.936
+        },
+        {
+          "text": "the",
+          "start": 425.82,
+          "end": 425.96,
+          "confidence": 0.989
+        },
+        {
+          "text": "door",
+          "start": 425.96,
+          "end": 426.98,
+          "confidence": 0.99
+        },
+        {
+          "text": "thank",
+          "start": 426.98,
+          "end": 429.16,
+          "confidence": 0.583
+        },
+        {
+          "text": "you",
+          "start": 429.16,
+          "end": 429.32,
+          "confidence": 0.977
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}
