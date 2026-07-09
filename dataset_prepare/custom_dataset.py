@@ -157,14 +157,28 @@ def pre_process_transcript(text, d_configs=None):
     return text
 
 
-def get_medical_term_stats(df, nlp, linker, source_column='label', column_prefix='', batch_size=4, score_threshold=0.70):
-    # Group TUIs into categories, final TBD.
-    GROUPS = {
-        "diseases": {"T033", "T047", "T184", "T191"},
-        "medications": {"T121", "T195", "T200"},
-        "procedures": {"T058", "T060", "T061"}
-    }
-    
+def get_medical_term_stats(
+    df,
+    nlp,
+    linker,
+    source_column="label",
+    column_prefix="",
+    batch_size=4,
+    score_threshold=0.70,
+    source_segments_column=None,
+    segment_aware=True,
+    d_configs=None,
+):
+    """Extract UMLS-linked medical terms from transcript rows.
+
+    When ``segment_aware`` is True (default) and ``source_segments_column`` is set,
+    NER runs per utterance/sentence with punctuation preserved instead of on one
+    flat BasicTextNormalizer string. Set ``segment_aware=False`` to reproduce the
+    original whole-transcript behaviour (for regression comparison).
+    """
+    from dataset_prepare import medical_ner as mner
+
+    GROUPS = mner.TUI_GROUPS
     term_storage = {cat: [] for cat in GROUPS}
     all_terms = []
 
@@ -178,56 +192,73 @@ def get_medical_term_stats(df, nlp, linker, source_column='label', column_prefix
     df[medications_col] = ""
     df[procedures_col] = ""
 
-    texts = df[source_column].astype(str).tolist()
+    use_segments = segment_aware and source_segments_column and source_segments_column in df.columns
+    mode = "segment-aware" if use_segments else ("flat" if segment_aware else "flat-legacy")
+    print(f"Checking medical terms ({mode})...")
 
-    print("Checking medical terms...")
-    for idx, doc in tqdm(zip(df.index, nlp.pipe(texts, batch_size=batch_size, n_process=1)), total=len(df)):
+    for idx, row in tqdm(df.iterrows(), total=len(df)):
         row_entities = {
-        "med_terms": [],
-        "diseases": [],
-        "medications": [],
-        "procedures": []
+            "med_terms": [],
+            "diseases": [],
+            "medications": [],
+            "procedures": [],
         }
-        for entity in doc.ents:
-            if not entity._.kb_ents:
-                continue
-            
-            best_match = entity._.kb_ents[0]
-            cui, score = best_match[0], best_match[1]
-            
-            if score > score_threshold:
-                umls_data = linker.kb.cui_to_entity[cui]
-                entity_types = umls_data.types
-                
-                term_text = entity.text.lower().strip()
-                
-                # Check each group
-                matched = False
-                for group_name, tui_set in GROUPS.items():
-                    if any(t in tui_set for t in entity_types):
-                        term_storage[group_name].append(term_text)
-                        row_entities[group_name].append(term_text)
-                        matched = True
-                
-                if matched:
-                    all_terms.append(term_text)
-                    row_entities["med_terms"].append(term_text)
+        if use_segments:
+            segments = row[source_segments_column]
+            if isinstance(segments, str):
+                segments = [s for s in segments.split("\n") if s.strip()]
+            med_terms, by_cat, _ = mner.collect_entities_from_segments(
+                nlp,
+                linker,
+                list(segments),
+                d_configs,
+                score_threshold=score_threshold,
+            )
+            row_entities["med_terms"] = med_terms
+            for cat in GROUPS:
+                row_entities[cat] = by_cat[cat]
+        elif segment_aware:
+            text = str(row[source_column])
+            segments = mner.split_sentences(text)
+            med_terms, by_cat, _ = mner.collect_entities_from_segments(
+                nlp,
+                linker,
+                segments,
+                d_configs,
+                score_threshold=score_threshold,
+            )
+            row_entities["med_terms"] = med_terms
+            for cat in GROUPS:
+                row_entities[cat] = by_cat[cat]
+        else:
+            text = str(row[source_column])
+            doc = nlp(text)
+            for entity in doc.ents:
+                matched = mner._entity_passes_filter(entity, linker, score_threshold)
+                if not matched:
+                    continue
+                term_text, group_name = matched
+                term_storage[group_name].append(term_text)
+                row_entities[group_name].append(term_text)
+                row_entities["med_terms"].append(term_text)
+
+        for term in row_entities["med_terms"]:
+            all_terms.append(term)
+        for cat in GROUPS:
+            term_storage[cat].extend(row_entities[cat])
+
         df.at[idx, med_terms_col] = ", ".join(row_entities["med_terms"])
         df.at[idx, diseases_col] = ", ".join(row_entities["diseases"])
         df.at[idx, medications_col] = ", ".join(row_entities["medications"])
         df.at[idx, procedures_col] = ", ".join(row_entities["procedures"])
-        
-    stats = {
-        "total_count": len(all_terms),
-        "unique_terms": list(set(all_terms)),
-        "by_category": {cat: Counter(terms) for cat, terms in term_storage.items()}
-    }
+
+    stats = mner.stats_from_terms(all_terms, term_storage)
     return stats, df
 
 
 class Audio_Processor():
     def __init__(self, csv, output_dir, dataset_name, DURATION_MIN=0.4, DURATION_MAX = None, text_file = [],
-                 target_SR=16000, medical_terms = True,batch_size=4):
+                 target_SR=16000, medical_terms = True,batch_size=4, d_configs=None):
         self.csv = csv
         self.output_dir = output_dir
         self.dataset_name = dataset_name
@@ -236,6 +267,7 @@ class Audio_Processor():
         self.target_SR = target_SR
         self.medical_terms = medical_terms
         self.batch_size = batch_size
+        self.d_configs = d_configs
         self.nlp = spacy.load("en_core_sci_lg")
         self.nlp.add_pipe("scispacy_linker", config={"resolve_abbreviations": False, "linker_name": "umls"})
         self.linker = self.nlp.get_pipe("scispacy_linker")
@@ -337,7 +369,15 @@ class Audio_Processor():
 
         # summary of medical concept terms
         if medical_terms:
-            stats, df = get_medical_term_stats(df.copy(), nlp=self.nlp, linker=self.linker, batch_size=batch_size)
+            seg_col = "label_segments" if "label_segments" in df.columns else None
+            stats, df = get_medical_term_stats(
+                df.copy(),
+                nlp=self.nlp,
+                linker=self.linker,
+                batch_size=batch_size,
+                source_segments_column=seg_col,
+                d_configs=self.d_configs,
+            )
             df.to_csv(os.path.join(self.output_dir, f"{self.dataset_name}.csv"), index=False)
             report_file.append(f"Total medical terms found: {stats['total_count']}")
             report_file.append(f"Unique medical terms: {len(stats['unique_terms'])}")

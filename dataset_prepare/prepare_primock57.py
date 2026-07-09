@@ -42,17 +42,26 @@ def check_primock57(primock_dir, output_dir):
         print(f"Primock57 dataset already exists at {primock_dir}. Skipping clone.")
 
 
-def clean_transcript_primock(file_path, d_configs):
+def primock_transcript_segments(file_path):
+    """Return Doctor/Patient turn lines before flattening (for segment-aware NER)."""
     if not os.path.exists(file_path):
-        return ""
-    with open(file_path, 'r') as f:
+        return []
+    with open(file_path, "r") as f:
         content = f.read()
-    # process transcript files: regex lfor"Word:" at the start of line, ^[A-Za-z]+:\s* matches 'Doctor: ' or 'Patient: ' in transcript files
-    text = re.sub(r'^[A-Za-z]+:\s*', '', content, flags=re.MULTILINE)
-    text = text.replace('\n', ' ')
-    # normalise labels as pre configs
-    text = ds.pre_process_transcript(text, d_configs)
-    return text
+    segments = []
+    for line in content.splitlines():
+        line = re.sub(r"^[A-Za-z]+:\s*", "", line).strip()
+        if line:
+            segments.append(line)
+    return segments
+
+
+def clean_transcript_primock(file_path, d_configs):
+    segments = primock_transcript_segments(file_path)
+    if not segments:
+        return ""
+    # Normalise each turn separately, then join for the flat label used by WER.
+    return " ".join(ds.pre_process_transcript(seg, d_configs) for seg in segments)
 
 
 
@@ -136,9 +145,17 @@ def main(dataset_dir, config_path, dict_path, output_dir):
     check_primock57(primock_dir, output_dir)
     df = mix_primock_audio(primock_dir, esl_dict)
     print('Pre-processing transcripts...')
-    # normalise labels as per configs
+    # Turn-bounded segments for segment-aware NER; flat label for WER (unchanged join).
+    df['label_segments'] = df['transcript_file'].progress_apply(primock_transcript_segments)
     df['label'] = df['transcript_file'].progress_apply(clean_transcript_primock, d_configs=d_configs)
-    Processor = ds.Audio_Processor(df, OUT, 'primock57', target_SR=configs['sampling_rate'], batch_size=d_configs['batch_size'])
+    Processor = ds.Audio_Processor(
+        df,
+        OUT,
+        'primock57',
+        target_SR=configs['sampling_rate'],
+        batch_size=d_configs['batch_size'],
+        d_configs=d_configs,
+    )
 
 
 

@@ -94,7 +94,7 @@ def calculate_metrics(df, res_col='norm_pred'):
     return wer_score, cer_score, mc_score
 
 
-def calc_dataset(df_o, dataset_name, res_col='norm_pred', target_cols=None):
+def calc_dataset(df_o, dataset_name, res_col='norm_pred', target_cols=None, d_configs=None):
     def make_wer_dict(df, res_col='norm_pred'):
         wer, cer, mc_res = calculate_metrics(df, res_col)
         wer_dict = {
@@ -109,7 +109,15 @@ def calc_dataset(df_o, dataset_name, res_col='norm_pred', target_cols=None):
         print('Medical concept tags already exist, skipping')
     else:
         # df_o.loc[:, 'norm_pred'] = [normalizer(str(text)) if pd.notnull(text) else "" for text in df_o[res_col]]
-        stats, df = ds.get_medical_term_stats(df_o.copy(), nlp=nlp, linker=linker, source_column='norm_pred', column_prefix='pred_', batch_size=4)
+        stats, df = ds.get_medical_term_stats(
+            df_o.copy(),
+            nlp=nlp,
+            linker=linker,
+            source_column='norm_pred',
+            column_prefix='pred_',
+            batch_size=4,
+            d_configs=d_configs,
+        )
     wer_dict = make_wer_dict(df, res_col='norm_pred')
     if target_cols:
         for target_col in target_cols:
@@ -162,6 +170,7 @@ linker = nlp.get_pipe("scispacy_linker")
 def main(dataset_dir, config_path, results_dir, output_dir):
     normalizer = BasicTextNormalizer()  
     configs = ds.load_yaml(config_path)   # load configs
+    d_configs = configs['dataset']
 
     folder_name = ds.get_results_dir(configs)  # get folder name from config keys
     if results_dir is not None:
@@ -184,7 +193,7 @@ def main(dataset_dir, config_path, results_dir, output_dir):
         dataset = tag.split('_')[0]
         model = tag.split('_')[-1]
 
-        wer_dict, df = calc_dataset(df, dataset, target_cols=DATASET_MAP[dataset])
+        wer_dict, df = calc_dataset(df, dataset, res_col='norm_pred', target_cols=DATASET_MAP[dataset], d_configs=d_configs)
         df.to_csv(csv, index=False)
         print(wer_dict)
         data.append({
