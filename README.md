@@ -8,7 +8,7 @@ This repository contains the code for an end-to-end automatic speech recognition
 
 ```bash
 # Install Torch with Cuda
-pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128
 
 # Install OLMoASR first if you are using it, to avoid datasets clash
 pip install -e git+https://github.com/allenai/OLMoASR.git@8e8032b6f78f7e3a726851b98e1689e91b5395b9#egg=olmoasr
@@ -50,8 +50,19 @@ cd ASR_Core20Plus5 # Move to the repo root
 
 ```
 
-DATASET_DIR is where the datasets are saved, and if it doesn't exist the datasets will downloaded and extracted here. OUTPUT_DIR is where the csv manifest, config, and results files will be saved. 
+DATASET_DIR is where the datasets are saved, and if it doesn't exist the datasets will downloaded and extracted here. OUTPUT_DIR is where the csv manifest, config, and results files will be saved.
 
+# Whisper MC-confidence case study (clean pipeline)
+
+For the NHS-oriented medical-concept confidence evaluation (Whisper + AUROC / calibration), use:
+
+```bash
+python run_case_study.py \
+  --consultations day1_consultation01,day4_consultation06,day2_consultation09,day5_consultation02 \
+  --mc_mode both --align_mode graded --device cuda
+```
+
+See [`PIPELINE.md`](PIPELINE.md) for stage modules, output artefacts (Level 1/2/3), and AWS run notes. Legacy smoke/audit scripts live under [`archive/`](archive/README.md).
 
 # dataset_prepare
 
