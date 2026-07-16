@@ -1,0 +1,1 @@
+medical_concept_words_in_UNIN_or_UNSURE_spans (day1_consultation14 + day2_consultation09): 5

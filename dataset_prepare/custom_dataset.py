@@ -100,6 +100,31 @@ itn = InverseNormalizer(lang='en')
 tn = Normalizer(lang='en', input_case='cased')
 normalizer = BasicTextNormalizer()  
 
+try:
+    from whisper_normalizer.english import EnglishSpellingNormalizer
+    _spelling_mapping = EnglishSpellingNormalizer().mapping  # british -> american
+except Exception:
+    _spelling_mapping = {}
+
+_WORD_RE = re.compile(r"[A-Za-z]+")
+
+def _normalise_english_spelling(text):
+    '''
+    Unify UK->US spelling word-by-word (whisper english.json mapping),
+    punctuation-robust so it also works on NER input that keeps punctuation.
+    '''
+    def _map(m):
+        word = m.group(0)
+        repl = _spelling_mapping.get(word.lower())
+        if repl is None:
+            return word
+        if word.isupper():
+            return repl.upper()
+        if word[0].isupper():
+            return repl.capitalize()
+        return repl
+    return _WORD_RE.sub(_map, text)
+
 def chunk_text(text, max_chars=800):
     """
     Split itn sentences into chunks for inverse text normalisation by max character length. Some predictions for some datasets 
@@ -135,6 +160,8 @@ def pre_process_transcript(text, d_configs=None):
     
     if d_configs.get('remove_dysfluencies'):
         text = _remove_dysfluencies(text)
+    if d_configs.get('english_spelling_normalisation'):
+        text = _normalise_english_spelling(text)  # UK -> US, symmetric ref/hyp
     if d_configs.get('nemo_text_normalisation', {}).get('enabled'):
         chunks = chunk_text(text, max_chars=800)
         if d_configs.get('nemo_text_normalisation', {}).get('inverse'):

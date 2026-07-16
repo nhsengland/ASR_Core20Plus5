@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "config_source": "/Users/ziyuan/Documents/ASR_Core20Plus5/configs.yaml",
+    "vad": {
+      "enabled": true,
+      "method": "Silero",
+      "mode": "filter",
+      "threshold": 0.3,
+      "chunk_length_sec": 20,
+      "min_chunk_sec": 0.3
+    },
+    "baseline": {
+      "path": "/Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/torch28/day1_consultation01_doctor_first60s.wav",
+      "sha256": "9ba8623369aa4a9605a6ee1319f2f420e54c5e18f857773bdd27888e2b7c8df0",
+      "duration_s": 60.0,
+      "librosa_duration_s": 60.0
+    },
+    "vad_filtered": {
+      "path": "/Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/stage5_silero_vad/day1_consultation01_doctor_first60s_vad_filtered.wav",
+      "sha256": "c8d212d7243bea887bde2c1783b16eabaa68cd1e63eb15105b76d7631ed0e4a5",
+      "duration_s": 25.038,
+      "n_speech_segments": 13,
+      "used_original_audio_fallback": false,
+      "vad_warning": ""
+    },
+    "duration_delta_s": -34.962,
+    "implementation_note": "Silero load + filter mirrors process_audio.AudioProcessor._init_models and _vad_silero_filter; denoise path not imported (speechbrain not required)."
+  },
+  "rows": [
+    {
+      "condition": "baseline_audio",
+      "audio_sha256": "9ba8623369aa4a9605a6ee1319f2f420e54c5e18f857773bdd27888e2b7c8df0",
+      "duration_s": 60.0,
+      "inference_time_s": 71.826391,
+      "prediction_sha256": "54608412e6eae962a22c67163cae4a821d90883d3a43147de00c3641355450aa",
+      "WER_Wing": 0.26548672566371684,
+      "CER_Wing": 0.2271062271062271,
+      "semantic_cosine": 0.945138692855835,
+      "BERTScore_precision": 0.8530749678611755,
+      "BERTScore_recall": 0.7018294334411621,
+      "BERTScore_F1": 0.7768115401268005,
+      "notes": "frozen torch28 slice; Whisper-medium chunk inference"
+    },
+    {
+      "condition": "silero_vad_filter",
+      "audio_sha256": "c8d212d7243bea887bde2c1783b16eabaa68cd1e63eb15105b76d7631ed0e4a5",
+      "duration_s": 25.038,
+      "inference_time_s": 51.090856,
+      "prediction_sha256": "d7f36f348081904a350ab9748d1252b7376bfec960a90c3b66bb6eedc3b7be45",
+      "WER_Wing": 0.3008849557522124,
+      "CER_Wing": 0.2893772893772894,
+      "semantic_cosine": 0.9056510925292969,
+      "BERTScore_precision": 0.8482254147529602,
+      "BERTScore_recall": 0.6244059205055237,
+      "BERTScore_F1": 0.7345348596572876,
+      "notes": "VAD filter output"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+=== Step 4 — AUROC + bootstrap 95% CI + Mann-Whitney U ===
+(scored over medical-concept rows that have a hypothesis confidence)
+
+  Arm        | AUROC  | 95% CI          | Mann-Whitney U p
+  -----------+--------+-----------------+-----------------
+  conf_mean  | n/a    | n/a             | n/a   (N=17, single-class or empty)
+  conf_last  | n/a    | n/a             | n/a   (N=17, single-class or empty)
+  conf_first | n/a    | n/a             | n/a   (N=17, single-class or empty)
+
+=== Step 5 — Mapping artefact rate (per medical concept) ===
+  match : 0 (0.0%)   <- correct alignment
+  sub   : 17 (100.0%)   <- substitution
+  del   : 0 (0.0%)   <- deletion (reference word missing in hypothesis)
+  ins   : 0 (0.0%)   <- insertion (spurious hypothesis word)
+  note: rows are keyed on reference medical concepts, so 'ins' (spurious hyp word with no reference) cannot occur here.
+
+=== Step 6 — Qualitative 2x2 (conf_mean threshold 0.8 / 0.4) ===
+
+  High confidence + correct   (conf_mean > 0.8, is_correct=True)
+    (no examples)
+
+  High confidence + incorrect (conf_mean > 0.8, is_correct=False)  <- dangerous
+    ref='diabetes.'        hyp='break.'           conf_mean=0.996  day1_consultation14
+    ref='blood'            hyp='break.'           conf_mean=0.996  day1_consultation14
+
+  Low confidence + correct    (conf_mean < 0.4, is_correct=True)
+    (no examples)
+
+  Low confidence + incorrect  (conf_mean < 0.4, is_correct=False)
+    (no examples)
+

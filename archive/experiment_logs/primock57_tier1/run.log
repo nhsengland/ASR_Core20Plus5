@@ -1,0 +1,60 @@
+=== Step 1 — Consultation selection (text only) ===
+  consultation_id        audio_duration_min  mc_count
+  day1_consultation14                 10.08        11
+  day2_consultation09                  7.20         6
+  day1_consultation07                 14.30         4
+  day3_consultation08                  5.74         4
+  day5_consultation07                  8.15         4
+
+=== Step 2 — Transcribe (reuse loaded model); running 2 of top 5 ===
+  loading large-v3 on cpu (cached at /Users/ziyuan/Documents/ASR_Core20Plus5/.whisper_cache) ...
+  model loaded in 16.1s
+  -> day1_consultation14 ...
+     skipped (mc_join_table.csv already exists)
+  -> day2_consultation09 ...
+  0%|          | 0/43224 [00:00<?, ?frames/s]  7%|▋         | 3000/43224 [00:10<02:17, 291.70frames/s] 14%|█▍        | 5998/43224 [00:19<02:02, 303.58frames/s] 14%|█▍        | 5998/43224 [00:30<02:02, 303.58frames/s] 21%|██        | 8998/43224 [00:32<02:05, 272.74frames/s] 28%|██▊       | 11998/43224 [00:42<01:50, 283.86frames/s] 28%|██▊       | 11998/43224 [01:00<01:50, 283.86frames/s] 33%|███▎      | 14096/43224 [01:14<03:21, 144.50frames/s] 40%|███▉      | 17096/43224 [01:22<02:20, 186.40frames/s] 46%|████▋     | 20096/43224 [01:31<01:44, 221.51frames/s] 53%|█████▎    | 23096/43224 [01:43<01:27, 228.90frames/s] 60%|██████    | 26096/43224 [01:54<01:10, 241.80frames/s] 67%|██████▋   | 29096/43224 [02:06<00:57, 247.18frames/s] 74%|███████▍  | 32096/43224 [02:17<00:44, 249.33frames/s] 81%|████████  | 35096/43224 [02:29<00:32, 250.94frames/s] 81%|████████  | 35096/43224 [02:40<00:32, 250.94frames/s] 88%|████████▊ | 38096/43224 [02:40<00:19, 257.74frames/s] 95%|█████████▍| 40996/43224 [02:52<00:08, 255.75frames/s]Got start time outside of audio boundary
+Got start time outside of audio boundary
+Got start time outside of audio boundary
+Got start time outside of audio boundary
+Got start time outside of audio boundary
+Got start time outside of audio boundary
+100%|██████████| 43224/43224 [03:03<00:00, 235.20frames/s]100%|██████████| 43224/43224 [03:03<00:00, 235.00frames/s]
+Got start time outside of audio boundary
+     done: tx=184.4s  hyp_words=397  multitoken=6  first!=last=6  med_rows=6
+  patch diag: round_confidence calls=700 captured_words=700
+
+=== Step 3 — Master join table ===
+  wrote /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_tier1/mc_join_master.csv (17 medical-concept rows)
+
+=== Step 4 — AUROC + bootstrap 95% CI + Mann-Whitney U ===
+(scored over medical-concept rows that have a hypothesis confidence)
+
+  Arm        | AUROC  | 95% CI          | Mann-Whitney U p
+  -----------+--------+-----------------+-----------------
+  conf_mean  | n/a    | n/a             | n/a   (N=17, single-class or empty)
+  conf_last  | n/a    | n/a             | n/a   (N=17, single-class or empty)
+  conf_first | n/a    | n/a             | n/a   (N=17, single-class or empty)
+
+=== Step 5 — Mapping artefact rate (per medical concept) ===
+  match : 0 (0.0%)   <- correct alignment
+  sub   : 17 (100.0%)   <- substitution
+  del   : 0 (0.0%)   <- deletion (reference word missing in hypothesis)
+  ins   : 0 (0.0%)   <- insertion (spurious hypothesis word)
+  note: rows are keyed on reference medical concepts, so 'ins' (spurious hyp word with no reference) cannot occur here.
+
+=== Step 6 — Qualitative 2x2 (conf_mean threshold 0.8 / 0.4) ===
+
+  High confidence + correct   (conf_mean > 0.8, is_correct=True)
+    (no examples)
+
+  High confidence + incorrect (conf_mean > 0.8, is_correct=False)  <- dangerous
+    ref='diabetes.'        hyp='break.'           conf_mean=0.996  day1_consultation14
+    ref='blood'            hyp='break.'           conf_mean=0.996  day1_consultation14
+
+  Low confidence + correct    (conf_mean < 0.4, is_correct=True)
+    (no examples)
+
+  Low confidence + incorrect  (conf_mean < 0.4, is_correct=False)
+    (no examples)
+
+[saved] /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_tier1/tier1_results.txt

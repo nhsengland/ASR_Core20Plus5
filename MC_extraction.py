@@ -2,7 +2,7 @@
 
 Modes:
   segment — NER per TextGrid / turn (Fix 3)
-  flat    — Wing-legacy whole-string NER
+  flat    — baseline flat (whole-string) NER
 
 Symmetric tagging on reference and hypothesis when requested.
 """
@@ -96,7 +96,7 @@ def tag_words_flat(
     *,
     score_threshold: float = LINKER_SCORE_THRESHOLD,
 ) -> list[dict]:
-    """Flat-string NER mapped onto Wing-normalised words."""
+    """Flat-string NER mapped onto baseline-normalised words."""
     from dataset_prepare.custom_dataset import pre_process_transcript
     from dataset_prepare.medical_ner import _find_word_span
 
@@ -108,7 +108,7 @@ def tag_words_flat(
     cui_hit = [""] * len(words)
     sem_hit = [""] * len(words)
 
-    # Flat legacy: NER on Wing-normalised string (punctuation already stripped).
+    # baseline flat: NER on baseline-normalised string (punctuation already stripped).
     ner_text = cleaned
     if not ner_text.strip():
         return _rows(words, norms, is_med, med_hit, cui_hit, sem_hit)
@@ -216,7 +216,13 @@ def tag_hypothesis_text(
     linker,
     d_configs: dict,
 ) -> list[dict]:
-    """Tag hypothesis transcript (sentence-split for segment mode)."""
+    """Tag hypothesis transcript (sentence-split for segment mode).
+
+    ``hyp_text`` must be the RAW punctuated ASR output (v2 U3): segment mode
+    sentence-splits on punctuation before NER, so passing already-normalised
+    text silently degenerates to flat whole-string NER. Flat mode normalises
+    internally either way (baseline flat behaviour, kept as comparison evidence).
+    """
     from dataset_prepare.medical_ner import split_sentences
 
     if mc_mode == "segment":

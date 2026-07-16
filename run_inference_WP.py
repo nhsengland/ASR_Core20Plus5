@@ -1,6 +1,6 @@
 """Whisper-timestamped inference with anti-hallucination decoder + logprob capture.
 
-Wing's run_inference.py does HF Whisper without per-token logprobs.
+The upstream run_inference.py does HF Whisper without per-token logprobs.
 This module is Whisper-specific for the MC-confidence case study.
 """
 from __future__ import annotations
@@ -12,7 +12,6 @@ import numpy as np
 import soundfile as sf
 import torch
 
-import silero_vad as vad
 import whisper_logprob as wlp
 
 MODEL_NAME = "large-v3"
@@ -66,18 +65,15 @@ def apply_vad(
     sr: int,
     *,
     enabled: bool = True,
+    processor=None,
     threshold: float = 0.3,
-    vad_model=None,
-    vad_utils=None,
 ) -> tuple[np.ndarray, bool, str | None]:
     if not enabled:
         return audio_np, False, None
-    if vad_model is None or vad_utils is None:
-        vad_model, vad_utils = vad.load_silero()
+    if processor is None:
+        raise ValueError("apply_vad requires process_audio.AudioProcessor when enabled")
     y = torch.from_numpy(audio_np.astype(np.float32))
-    filtered, _ts, note = vad.vad_filter_waveform(
-        y, vad_model, vad_utils, sr, {"threshold": threshold}
-    )
+    filtered, note = processor.vad_filter_waveform(y, {"threshold": threshold})
     if filtered is None:
         return audio_np, False, note
     return filtered.numpy().astype(np.float32), True, None
@@ -89,7 +85,7 @@ def transcribe_raw(model, whisper_ts, audio_np: np.ndarray) -> dict:
 
 
 def result_to_hyp_rows(result: dict) -> tuple[list[dict], list[str], str]:
-    """Extract raw hyp word rows (pre Wing-norm) and segment/full text."""
+    """Extract raw hyp word rows (pre baseline-norm) and segment/full text."""
     hyp_rows: list[dict] = []
     segment_lines: list[str] = []
     for seg in result.get("segments", []):

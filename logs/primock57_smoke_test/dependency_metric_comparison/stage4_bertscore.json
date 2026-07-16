@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "model_type": "roberta-large (bert_score default for lang='en')",
+  "rescale_with_baseline": true,
+  "text_basis": "Wing pre_process_transcript",
+  "torch26": {
+    "precision": 0.8530749678611755,
+    "recall": 0.7018294334411621,
+    "f1": 0.7768115401268005
+  },
+  "torch28": {
+    "precision": 0.8530749678611755,
+    "recall": 0.7018294334411621,
+    "f1": 0.7768115401268005
+  },
+  "delta_f1": 0.0
+}

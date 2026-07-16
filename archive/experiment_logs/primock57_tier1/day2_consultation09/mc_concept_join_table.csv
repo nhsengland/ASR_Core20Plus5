@@ -1,0 +1,6 @@
+consultation_id,concept_id,med_term,CUI,n_words,reference_words,hypothesis_words,is_correct,conf_mean,conf_min,conf_last,conf_first,alignment_types,n_deletions
+day2_consultation09,day2_consultation09::c1,diabetes,,1,diabetes,Yes.,false,0.955682,0.955682,0.955682,0.955682,sub,0
+day2_consultation09,day2_consultation09::c2,blood pressure,,2,blood pressure.,Yes. Yes.,false,0.963524,0.9611,0.963524,0.963524,sub|sub,0
+day2_consultation09,day2_consultation09::c3,metformin,,1,Metformin,Yes.,false,0.977871,0.977871,0.977871,0.977871,sub,0
+day2_consultation09,day2_consultation09::c4,losartan,,1,losartan,Yes.,false,0.973315,0.973315,0.973315,0.973315,sub,0
+day2_consultation09,day2_consultation09::c5,amlodipine,,1,Amlodipine.,Yes.,false,0.977649,0.977649,0.977649,0.977649,sub,0

@@ -1,0 +1,991 @@
+{
+  "text": " Hello. Hi. I'm sure you stop. Yeah, okay. Hello. The morning's a happily happy this morning. Okay. Yeah, sorry to hear you pass. And when you say, I wrote, what do you mean by Darya? Do you mean you're going to tell them more often or are your schools more loose? Right? Okay. And how many times a day are you going? Let's say, a lot of couple of days. Six and sometimes a day. And you mentioned this main watery, heavy notes in the other things like blood in your schools. Okay.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 2.92,
+      "end": 3.14,
+      "text": " Hello.",
+      "tokens": [
+        50364,
+        2425,
+        13,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6667813521165115,
+      "compression_ratio": 1.0952380952380953,
+      "no_speech_prob": 0.22325754165649414,
+      "confidence": 0.62,
+      "words": [
+        {
+          "text": "Hello.",
+          "start": 2.92,
+          "end": 3.14,
+          "confidence": 0.62
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 5.0,
+      "end": 5.32,
+      "text": " Hi.",
+      "tokens": [
+        50614,
+        2421,
+        13,
+        50714
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6667813521165115,
+      "compression_ratio": 1.0952380952380953,
+      "no_speech_prob": 0.22325754165649414,
+      "confidence": 0.729,
+      "words": [
+        {
+          "text": "Hi.",
+          "start": 5.0,
+          "end": 5.32,
+          "confidence": 0.729
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 6.84,
+      "end": 7.48,
+      "text": " I'm sure you stop.",
+      "tokens": [
+        50714,
+        286,
+        478,
+        988,
+        291,
+        1590,
+        13,
+        50764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6667813521165115,
+      "compression_ratio": 1.0952380952380953,
+      "no_speech_prob": 0.22325754165649414,
+      "confidence": 0.35,
+      "words": [
+        {
+          "text": "I'm",
+          "start": 6.84,
+          "end": 6.94,
+          "confidence": 0.35
+        },
+        {
+          "text": "sure",
+          "start": 6.94,
+          "end": 7.06,
+          "confidence": 0.128
+        },
+        {
+          "text": "you",
+          "start": 7.06,
+          "end": 7.16,
+          "confidence": 0.991
+        },
+        {
+          "text": "stop.",
+          "start": 7.16,
+          "end": 7.48,
+          "confidence": 0.337
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 7.72,
+      "end": 8.64,
+      "text": " Yeah, okay.",
+      "tokens": [
+        50764,
+        865,
+        11,
+        1392,
+        13,
+        50864
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6667813521165115,
+      "compression_ratio": 1.0952380952380953,
+      "no_speech_prob": 0.22325754165649414,
+      "confidence": 0.543,
+      "words": [
+        {
+          "text": "Yeah,",
+          "start": 7.72,
+          "end": 7.98,
+          "confidence": 0.542
+        },
+        {
+          "text": "okay.",
+          "start": 8.06,
+          "end": 8.64,
+          "confidence": 0.544
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 10.46,
+      "end": 10.55,
+      "text": " Hello.",
+      "tokens": [
+        50864,
+        2425,
+        13,
+        50914
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6667813521165115,
+      "compression_ratio": 1.0952380952380953,
+      "no_speech_prob": 0.22325754165649414,
+      "confidence": 0.502,
+      "words": [
+        {
+          "text": "Hello.",
+          "start": 10.46,
+          "end": 10.55,
+          "confidence": 0.502
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 10.55,
+      "end": 11.9,
+      "text": " The morning's a happily happy this morning.",
+      "tokens": [
+        50914,
+        440,
+        2446,
+        311,
+        257,
+        19909,
+        2055,
+        341,
+        2446,
+        13,
+        51114
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6667813521165115,
+      "compression_ratio": 1.0952380952380953,
+      "no_speech_prob": 0.22325754165649414,
+      "confidence": 0.52,
+      "words": [
+        {
+          "text": "The",
+          "start": 10.55,
+          "end": 10.58,
+          "confidence": 0.537
+        },
+        {
+          "text": "morning's",
+          "start": 10.58,
+          "end": 10.82,
+          "confidence": 0.423
+        },
+        {
+          "text": "a",
+          "start": 10.82,
+          "end": 10.88,
+          "confidence": 0.608
+        },
+        {
+          "text": "happily",
+          "start": 10.88,
+          "end": 11.06,
+          "confidence": 0.373
+        },
+        {
+          "text": "happy",
+          "start": 11.06,
+          "end": 11.42,
+          "confidence": 0.44
+        },
+        {
+          "text": "this",
+          "start": 11.42,
+          "end": 11.66,
+          "confidence": 0.561
+        },
+        {
+          "text": "morning.",
+          "start": 11.66,
+          "end": 11.9,
+          "confidence": 0.999
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "seek": 1500,
+      "start": 15.0,
+      "end": 18.58,
+      "text": " Okay.",
+      "tokens": [
+        50364,
+        1033,
+        13,
+        50864
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6496402986588017,
+      "compression_ratio": 1.326086956521739,
+      "no_speech_prob": 0.11740468442440033,
+      "confidence": 0.111,
+      "words": [
+        {
+          "text": "Okay.",
+          "start": 15.0,
+          "end": 18.58,
+          "confidence": 0.111
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "seek": 1500,
+      "start": 25.82,
+      "end": 27.36,
+      "text": " Yeah, sorry to hear you pass.",
+      "tokens": [
+        50864,
+        865,
+        11,
+        2597,
+        281,
+        1568,
+        291,
+        1320,
+        13,
+        51014
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6496402986588017,
+      "compression_ratio": 1.326086956521739,
+      "no_speech_prob": 0.11740468442440033,
+      "confidence": 0.378,
+      "words": [
+        {
+          "text": "Yeah,",
+          "start": 25.82,
+          "end": 26.24,
+          "confidence": 0.182
+        },
+        {
+          "text": "sorry",
+          "start": 26.56,
+          "end": 26.78,
+          "confidence": 0.472
+        },
+        {
+          "text": "to",
+          "start": 26.78,
+          "end": 26.88,
+          "confidence": 0.642
+        },
+        {
+          "text": "hear",
+          "start": 26.88,
+          "end": 27.02,
+          "confidence": 0.809
+        },
+        {
+          "text": "you",
+          "start": 27.02,
+          "end": 27.22,
+          "confidence": 0.439
+        },
+        {
+          "text": "pass.",
+          "start": 27.22,
+          "end": 27.36,
+          "confidence": 0.15
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "seek": 1500,
+      "start": 28.26,
+      "end": 31.5,
+      "text": " And when you say, I wrote, what do you mean by Darya? Do you mean you're going to tell them",
+      "tokens": [
+        51014,
+        400,
+        562,
+        291,
+        584,
+        11,
+        286,
+        4114,
+        11,
+        437,
+        360,
+        291,
+        914,
+        538,
+        413,
+        29313,
+        30,
+        1144,
+        291,
+        914,
+        291,
+        434,
+        516,
+        281,
+        980,
+        552,
+        51194
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6496402986588017,
+      "compression_ratio": 1.326086956521739,
+      "no_speech_prob": 0.11740468442440033,
+      "confidence": 0.522,
+      "words": [
+        {
+          "text": "And",
+          "start": 28.26,
+          "end": 28.52,
+          "confidence": 0.702
+        },
+        {
+          "text": "when",
+          "start": 28.52,
+          "end": 28.66,
+          "confidence": 0.659
+        },
+        {
+          "text": "you",
+          "start": 28.66,
+          "end": 28.74,
+          "confidence": 0.984
+        },
+        {
+          "text": "say,",
+          "start": 28.74,
+          "end": 28.94,
+          "confidence": 0.962
+        },
+        {
+          "text": "I",
+          "start": 29.1,
+          "end": 29.2,
+          "confidence": 0.049
+        },
+        {
+          "text": "wrote,",
+          "start": 29.2,
+          "end": 29.38,
+          "confidence": 0.198
+        },
+        {
+          "text": "what",
+          "start": 29.4,
+          "end": 29.6,
+          "confidence": 0.528
+        },
+        {
+          "text": "do",
+          "start": 29.6,
+          "end": 29.7,
+          "confidence": 0.716
+        },
+        {
+          "text": "you",
+          "start": 29.7,
+          "end": 29.74,
+          "confidence": 0.997
+        },
+        {
+          "text": "mean",
+          "start": 29.74,
+          "end": 29.88,
+          "confidence": 0.883
+        },
+        {
+          "text": "by",
+          "start": 29.88,
+          "end": 30.08,
+          "confidence": 0.936
+        },
+        {
+          "text": "Darya?",
+          "start": 30.08,
+          "end": 30.38,
+          "confidence": 0.128
+        },
+        {
+          "text": "Do",
+          "start": 30.54,
+          "end": 30.56,
+          "confidence": 0.438
+        },
+        {
+          "text": "you",
+          "start": 30.56,
+          "end": 30.6,
+          "confidence": 0.983
+        },
+        {
+          "text": "mean",
+          "start": 30.6,
+          "end": 30.76,
+          "confidence": 0.998
+        },
+        {
+          "text": "you're",
+          "start": 30.76,
+          "end": 30.98,
+          "confidence": 0.795
+        },
+        {
+          "text": "going",
+          "start": 30.98,
+          "end": 31.04,
+          "confidence": 0.925
+        },
+        {
+          "text": "to",
+          "start": 31.04,
+          "end": 31.22,
+          "confidence": 0.904
+        },
+        {
+          "text": "tell",
+          "start": 31.22,
+          "end": 31.36,
+          "confidence": 0.258
+        },
+        {
+          "text": "them",
+          "start": 31.36,
+          "end": 31.5,
+          "confidence": 0.473
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "seek": 1500,
+      "start": 31.5,
+      "end": 34.1,
+      "text": " more often or are your schools more loose?",
+      "tokens": [
+        51194,
+        544,
+        2049,
+        420,
+        366,
+        428,
+        4656,
+        544,
+        9612,
+        30,
+        51414
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6496402986588017,
+      "compression_ratio": 1.326086956521739,
+      "no_speech_prob": 0.11740468442440033,
+      "confidence": 0.681,
+      "words": [
+        {
+          "text": "more",
+          "start": 31.5,
+          "end": 31.72,
+          "confidence": 0.418
+        },
+        {
+          "text": "often",
+          "start": 31.72,
+          "end": 32.14,
+          "confidence": 0.993
+        },
+        {
+          "text": "or",
+          "start": 32.14,
+          "end": 32.7,
+          "confidence": 0.76
+        },
+        {
+          "text": "are",
+          "start": 32.7,
+          "end": 32.84,
+          "confidence": 0.811
+        },
+        {
+          "text": "your",
+          "start": 32.84,
+          "end": 33.06,
+          "confidence": 0.772
+        },
+        {
+          "text": "schools",
+          "start": 33.06,
+          "end": 33.36,
+          "confidence": 0.266
+        },
+        {
+          "text": "more",
+          "start": 33.36,
+          "end": 33.6,
+          "confidence": 0.992
+        },
+        {
+          "text": "loose?",
+          "start": 33.6,
+          "end": 34.1,
+          "confidence": 0.891
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "seek": 1500,
+      "start": 39.54,
+      "end": 39.7,
+      "text": " Right?",
+      "tokens": [
+        51414,
+        1779,
+        30,
+        51664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6496402986588017,
+      "compression_ratio": 1.326086956521739,
+      "no_speech_prob": 0.11740468442440033,
+      "confidence": 0.481,
+      "words": [
+        {
+          "text": "Right?",
+          "start": 39.54,
+          "end": 39.7,
+          "confidence": 0.481
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "seek": 1500,
+      "start": 43.94,
+      "end": 44.14,
+      "text": " Okay.",
+      "tokens": [
+        51664,
+        1033,
+        13,
+        51814
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.6496402986588017,
+      "compression_ratio": 1.326086956521739,
+      "no_speech_prob": 0.11740468442440033,
+      "confidence": 0.516,
+      "words": [
+        {
+          "text": "Okay.",
+          "start": 43.94,
+          "end": 44.14,
+          "confidence": 0.516
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "seek": 4400,
+      "start": 44.72,
+      "end": 47.74,
+      "text": " And how many times a day are you going? Let's say, a lot of couple of days.",
+      "tokens": [
+        50364,
+        400,
+        577,
+        867,
+        1413,
+        257,
+        786,
+        366,
+        291,
+        516,
+        30,
+        961,
+        311,
+        584,
+        11,
+        257,
+        688,
+        295,
+        1916,
+        295,
+        1708,
+        13,
+        50614
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3813908787096961,
+      "compression_ratio": 1.364864864864865,
+      "no_speech_prob": 0.013430674560368061,
+      "confidence": 0.798,
+      "words": [
+        {
+          "text": "And",
+          "start": 44.72,
+          "end": 44.82,
+          "confidence": 0.678
+        },
+        {
+          "text": "how",
+          "start": 44.82,
+          "end": 45.0,
+          "confidence": 0.743
+        },
+        {
+          "text": "many",
+          "start": 45.0,
+          "end": 45.14,
+          "confidence": 0.975
+        },
+        {
+          "text": "times",
+          "start": 45.14,
+          "end": 45.38,
+          "confidence": 0.994
+        },
+        {
+          "text": "a",
+          "start": 45.38,
+          "end": 45.5,
+          "confidence": 0.979
+        },
+        {
+          "text": "day",
+          "start": 45.5,
+          "end": 45.66,
+          "confidence": 1.0
+        },
+        {
+          "text": "are",
+          "start": 45.66,
+          "end": 45.78,
+          "confidence": 0.952
+        },
+        {
+          "text": "you",
+          "start": 45.78,
+          "end": 45.92,
+          "confidence": 0.999
+        },
+        {
+          "text": "going?",
+          "start": 45.92,
+          "end": 46.12,
+          "confidence": 0.992
+        },
+        {
+          "text": "Let's",
+          "start": 46.12,
+          "end": 46.38,
+          "confidence": 0.91
+        },
+        {
+          "text": "say,",
+          "start": 46.38,
+          "end": 46.68,
+          "confidence": 0.894
+        },
+        {
+          "text": "a",
+          "start": 46.72,
+          "end": 46.82,
+          "confidence": 0.365
+        },
+        {
+          "text": "lot",
+          "start": 46.82,
+          "end": 47.02,
+          "confidence": 0.536
+        },
+        {
+          "text": "of",
+          "start": 47.02,
+          "end": 47.26,
+          "confidence": 0.716
+        },
+        {
+          "text": "couple",
+          "start": 47.26,
+          "end": 47.34,
+          "confidence": 0.452
+        },
+        {
+          "text": "of",
+          "start": 47.34,
+          "end": 47.52,
+          "confidence": 0.829
+        },
+        {
+          "text": "days.",
+          "start": 47.52,
+          "end": 47.74,
+          "confidence": 0.996
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "seek": 4400,
+      "start": 50.66,
+      "end": 51.7,
+      "text": " Six and sometimes a day.",
+      "tokens": [
+        50614,
+        11678,
+        293,
+        2171,
+        257,
+        786,
+        13,
+        50764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3813908787096961,
+      "compression_ratio": 1.364864864864865,
+      "no_speech_prob": 0.013430674560368061,
+      "confidence": 0.56,
+      "words": [
+        {
+          "text": "Six",
+          "start": 50.66,
+          "end": 50.84,
+          "confidence": 0.343
+        },
+        {
+          "text": "and",
+          "start": 50.84,
+          "end": 50.94,
+          "confidence": 0.478
+        },
+        {
+          "text": "sometimes",
+          "start": 50.94,
+          "end": 51.18,
+          "confidence": 0.35
+        },
+        {
+          "text": "a",
+          "start": 51.18,
+          "end": 51.42,
+          "confidence": 0.964
+        },
+        {
+          "text": "day.",
+          "start": 51.42,
+          "end": 51.7,
+          "confidence": 0.998
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "seek": 4400,
+      "start": 51.84,
+      "end": 55.65,
+      "text": " And you mentioned this main watery, heavy notes in the other things like blood in your",
+      "tokens": [
+        50764,
+        400,
+        291,
+        2835,
+        341,
+        2135,
+        43015,
+        11,
+        4676,
+        5570,
+        294,
+        264,
+        661,
+        721,
+        411,
+        3390,
+        294,
+        428,
+        50954
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3813908787096961,
+      "compression_ratio": 1.364864864864865,
+      "no_speech_prob": 0.013430674560368061,
+      "confidence": 0.676,
+      "words": [
+        {
+          "text": "And",
+          "start": 51.84,
+          "end": 52.04,
+          "confidence": 0.956
+        },
+        {
+          "text": "you",
+          "start": 52.04,
+          "end": 52.34,
+          "confidence": 0.678
+        },
+        {
+          "text": "mentioned",
+          "start": 52.34,
+          "end": 52.6,
+          "confidence": 0.558
+        },
+        {
+          "text": "this",
+          "start": 52.6,
+          "end": 52.84,
+          "confidence": 0.582
+        },
+        {
+          "text": "main",
+          "start": 52.84,
+          "end": 53.1,
+          "confidence": 0.719
+        },
+        {
+          "text": "watery,",
+          "start": 53.1,
+          "end": 53.7,
+          "confidence": 0.526
+        },
+        {
+          "text": "heavy",
+          "start": 53.84,
+          "end": 54.06,
+          "confidence": 0.849
+        },
+        {
+          "text": "notes",
+          "start": 54.06,
+          "end": 54.26,
+          "confidence": 0.191
+        },
+        {
+          "text": "in",
+          "start": 54.26,
+          "end": 54.38,
+          "confidence": 0.731
+        },
+        {
+          "text": "the",
+          "start": 54.38,
+          "end": 54.5,
+          "confidence": 0.797
+        },
+        {
+          "text": "other",
+          "start": 54.5,
+          "end": 54.66,
+          "confidence": 0.994
+        },
+        {
+          "text": "things",
+          "start": 54.66,
+          "end": 54.9,
+          "confidence": 0.85
+        },
+        {
+          "text": "like",
+          "start": 54.9,
+          "end": 55.14,
+          "confidence": 0.463
+        },
+        {
+          "text": "blood",
+          "start": 55.14,
+          "end": 55.46,
+          "confidence": 0.72
+        },
+        {
+          "text": "in",
+          "start": 55.46,
+          "end": 55.56,
+          "confidence": 0.939
+        },
+        {
+          "text": "your",
+          "start": 55.56,
+          "end": 55.65,
+          "confidence": 0.955
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "seek": 4400,
+      "start": 55.65,
+      "end": 56.12,
+      "text": " schools.",
+      "tokens": [
+        50954,
+        4656,
+        13,
+        51114
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3813908787096961,
+      "compression_ratio": 1.364864864864865,
+      "no_speech_prob": 0.013430674560368061,
+      "confidence": 0.639,
+      "words": [
+        {
+          "text": "schools.",
+          "start": 55.65,
+          "end": 56.12,
+          "confidence": 0.639
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "seek": 4400,
+      "start": 59.62,
+      "end": 59.86,
+      "text": " Okay.",
+      "tokens": [
+        51114,
+        1033,
+        13,
+        51164
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3813908787096961,
+      "compression_ratio": 1.364864864864865,
+      "no_speech_prob": 0.013430674560368061,
+      "confidence": 0.923,
+      "words": [
+        {
+          "text": "Okay.",
+          "start": 59.62,
+          "end": 59.86,
+          "confidence": 0.923
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

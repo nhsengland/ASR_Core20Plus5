@@ -1,0 +1,45 @@
+{
+  "run_dir": "logs/primock57_tier1",
+  "n_consultations": 2,
+  "op_counts_legacy": {
+    "match": 0,
+    "sub": 17,
+    "del": 0
+  },
+  "op_counts_simcost": {
+    "match": 0,
+    "sub": 0,
+    "del": 17
+  },
+  "legacy_subs_resolved_to_match": 0,
+  "legacy_subs_resolved_to_del": 17,
+  "legacy_matches_regressed": 0,
+  "per_consultation": [
+    {
+      "consultation_id": "day1_consultation14",
+      "old": {
+        "match": 0,
+        "sub": 11,
+        "del": 0
+      },
+      "new": {
+        "match": 0,
+        "sub": 0,
+        "del": 11
+      }
+    },
+    {
+      "consultation_id": "day2_consultation09",
+      "old": {
+        "match": 0,
+        "sub": 6,
+        "del": 0
+      },
+      "new": {
+        "match": 0,
+        "sub": 0,
+        "del": 6
+      }
+    }
+  ]
+}

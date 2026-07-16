@@ -1,0 +1,10 @@
+torch 2.8.0
+transformers 5.8.0
+librosa 0.11.0
+soundfile 0.13.1
+pandas 2.3.3
+jiwer OK True
+textgrid OK True
+whisper_normalizer OK False
+cuda: False
+mps: False

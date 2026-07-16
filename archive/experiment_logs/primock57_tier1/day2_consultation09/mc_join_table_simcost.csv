@@ -1,0 +1,8 @@
+# aligner=similarity-graded substitution cost (fix 2); threshold=0.34, unrelated_cost=2.2
+consultation_id,reference_word,hypothesis_word,is_correct,conf_mean,conf_last,conf_first,alignment_type,med_term
+day2_consultation09,diabetes,,false,,,,del,diabetes
+day2_consultation09,blood,,false,,,,del,blood pressure
+day2_consultation09,pressure.,,false,,,,del,blood pressure
+day2_consultation09,Metformin,,false,,,,del,metformin
+day2_consultation09,losartan,,false,,,,del,losartan
+day2_consultation09,Amlodipine.,,false,,,,del,amlodipine

@@ -44,14 +44,21 @@ def arms_from_raw_rows(raw_rows: list[dict]) -> list[dict]:
     return out
 
 
-def apply_wing_norm_keep_conf(rows: list[dict], d_configs: dict) -> list[dict]:
-    """Apply Wing pre_process_transcript per word; keep source confidence on tokens."""
+def apply_baseline_norm_keep_conf(rows: list[dict], d_configs: dict) -> list[dict]:
+    """Apply baseline transcript normalisation per word; keep source confidence on tokens.
+
+    "baseline" = the upstream ``pre_process_transcript`` from
+    ``dataset_prepare/custom_dataset.py`` (upstream repo
+    ``nhsengland/ASR_Core20Plus5``). Applied per word so the hypothesis is
+    normalised the same way as the reference before alignment, while the
+    token-level confidence arms captured at inference are preserved.
+    """
     from dataset_prepare.custom_dataset import pre_process_transcript
 
     out: list[dict] = []
     for row in rows:
-        wing_piece = pre_process_transcript(str(row["word"]), d_configs)
-        for tok in wing_piece.split():
+        norm_piece = pre_process_transcript(str(row["word"]), d_configs)
+        for tok in norm_piece.split():
             if not tok:
                 continue
             out.append(
@@ -90,9 +97,9 @@ def build_word_confidence(
     raw_rows: list[dict],
     d_configs: dict,
     *,
-    apply_wing_norm: bool = True,
+    apply_baseline_norm: bool = True,
 ) -> list[dict]:
     rows = arms_from_raw_rows(raw_rows)
-    if apply_wing_norm:
-        rows = apply_wing_norm_keep_conf(rows, d_configs)
+    if apply_baseline_norm:
+        rows = apply_baseline_norm_keep_conf(rows, d_configs)
     return rows

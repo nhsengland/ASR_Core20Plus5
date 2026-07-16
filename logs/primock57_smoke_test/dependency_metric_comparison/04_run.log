@@ -1,0 +1,50 @@
+==============================================================================
+Stage 4 — Extended torch26 vs torch28 metric comparison
+==============================================================================
+Python   : 3.10.20
+OUT      : /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/dependency_metric_comparison
+Same-input SHA-256 confirmation
+------------------------------------------------------------------------------
+  audio       torch26=9ba8623369aa4a96...   torch28=9ba8623369aa4a96...   match=True
+  raw ref     torch26=e18fde9bf9c4fd15...   torch28=e18fde9bf9c4fd15...   match=True
+  raw pred    torch26=72833ac64110f424...   torch28=72833ac64110f424...   match=True
+
+Imported /Users/ziyuan/Documents/ASR_Core20Plus5/dataset_prepare/custom_dataset.py
+d_configs (Wing pre_process_transcript toggles): {"basictextnormalizer": true, "batch_size": 4, "lowercase": false, "nemo_text_normalisation": {"enabled": true, "inverse": false}, "remove_dysfluencies": true, "remove_hyphen": false, "remove_punctuation": false}
+
+Applying Wing `pre_process_transcript` to ref+pred for both runs...
+torch26  ref-wing  hash=8dad8688e62bb9e4
+torch26  pred-wing hash=b60dc0fcad7a5fd7
+torch28  ref-wing  hash=8dad8688e62bb9e4
+torch28  pred-wing hash=b60dc0fcad7a5fd7
+
+=== Semantic similarity (Wing embedding_distance, all-roberta-large-v1) ===
+Loading SentenceTransformer('all-roberta-large-v1') on cpu...
+Loaded in 906.6s
+torch26 cosine sim = 0.945139, distance = 0.054861
+torch28 cosine sim = 0.945139, distance = 0.054861
+delta similarity   = 0.000000e+00
+
+=== BERTScore (Wing get_bertscore, rescale_with_baseline=True) ===
+Computing BERTScore for torch26 (lang=en, rescale_with_baseline=True)...
+  done in 967.6s
+Computing BERTScore for torch28 (lang=en, rescale_with_baseline=True)...
+  done in 1.4s
+torch26 P/R/F1 = 0.853075 / 0.701829 / 0.776812
+torch28 P/R/F1 = 0.853075 / 0.701829 / 0.776812
+delta F1       = 0.000000e+00
+
+=== MC-WER (Wing calc_mc_wer + scispacy/UMLS) ===
+Attempting Wing MC-WER path (requires scispacy + en_core_sci_lg + UMLS linker)...
+  blocked: ModuleNotFoundError: scispacy is the stubbed module (not the real PyPI package)
+  blocker doc -> /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/dependency_metric_comparison/stage4_mcwer_blocker.md
+
+=== Stage 1 metric anchors (RTF, inference time) from torch26/28 metrics.json ===
+  torch26 inference_time_s=36.46347999572754
+  torch28 inference_time_s=36.48827624320984
+
+Wrote /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/dependency_metric_comparison/dependency_before_after_metrics.csv
+Wrote /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/dependency_metric_comparison/dependency_before_after_metrics.md
+Wrote /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/dependency_metric_comparison/stage4_semantic.json
+Wrote /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/dependency_metric_comparison/stage4_bertscore.json
+Wrote /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/dependency_metric_comparison/stage4_mcwer_blocker.md

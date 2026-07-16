@@ -62,7 +62,25 @@ python run_case_study.py \
   --mc_mode both --align_mode graded --device cuda
 ```
 
-See [`PIPELINE.md`](PIPELINE.md) for stage modules, output artefacts (Level 1/2/3), and AWS run notes. Legacy smoke/audit scripts live under [`archive/`](archive/README.md).
+Optional flags: `--headline_arm {conf_mean,conf_last,conf_first,conf_min}` (arm used
+for the calibration curve + quadrants) and `--calibration_bins {equalwidth,quantile}`
+(equal-count quantile bins reduce per-bin noise at small N).
+
+### Naming: "baseline" and "upstream"
+
+Throughout this pipeline, **"baseline"** refers to functionality reused unchanged
+from the upstream repo
+[`nhsengland/ASR_Core20Plus5`](https://github.com/nhsengland/ASR_Core20Plus5):
+
+- **`apply_baseline_norm`** (in `confidence_extraction_WP.py`) — applies the upstream
+  **`pre_process_transcript`** (`dataset_prepare/custom_dataset.py`) to each hypothesis
+  word so the hypothesis is normalised the same way as the reference before alignment,
+  while preserving the token-level confidence captured at inference.
+- **`mc_wer`** column — the upstream **`calc_mc_wer`** ("baseline MC-WER").
+- **"baseline flat NER"** — the upstream whole-string scispaCy NER (`--mc_mode flat`),
+  kept as comparison evidence against the segment-aware mode.
+
+See [`PIPELINE.md`](PIPELINE.md) for stage modules, full PriMock57 upstream workflow (`prepare_datasets` → `process_audio` → `--manifest`), per-channel selection (`--channel patient|doctor|both`), and output artefacts. Legacy smoke/audit scripts live under [`archive/`](archive/README.md).
 
 # dataset_prepare
 

@@ -1,0 +1,12 @@
+Timing Probe — whisper-timestamped large-v3 on CPU
+Audio source: /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/primock57/audio/day2_consultation09_patient.wav
+Audio duration transcribed: 5.0 min
+Model load time: 1810.4 s
+Transcription time: 109.7 s
+Total wall-clock time: 1920.1 s
+Real-time factor (RTF): 0.37x  (transcription_time / 300s)
+Extrapolated — 45-min consultation: 0.27 h
+Extrapolated — full PriMock57 (~520 min total): 3.17 h
+Extrapolated — 10-consultation subset (~90 min): 0.55 h
+Local ceiling (4h run window): 656.5 min of audio
+README line: "large-v3 CPU ≈ 0.37× real-time; local ceiling ≈ 656.5 min audio per 4h window"

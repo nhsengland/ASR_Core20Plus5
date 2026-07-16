@@ -1,0 +1,3999 @@
+{
+  "reconstructed_from": "/Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_tier1/day2_consultation09/word_confidence.csv",
+  "consultation_id": "day2_consultation09",
+  "text": "Hello there, good afternoon, this is Jack. Hi there. Yes, my name is Jack Armani, and my date of birth is 12 August 1958. Yes, I am. Hi, so I woke up this morning and... Hello? Yes. So I'm a bit worried because I woke up this morning about an hour ago. Yes. Yes. And I couldn't move my left arm anymore. Well, like, I feel no pain, but just can't move it. Yes. No. No, it's really the first time. No, everything as usual. No. No. No, really. The arm feels fine, apart from me not being able to move it. No. No, but I feel a bit of tingling on the left side of my face. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes.",
+  "segments": [
+    {
+      "id": 0,
+      "text": "Hello there, good afternoon, this is Jack. Hi there. Yes, my name is Jack Armani, and my date of birth is 12 August 1958. Yes, I am. Hi, so I woke up this morning and... Hello? Yes. So I'm a bit worried because I woke up this morning about an hour ago. Yes. Yes. And I couldn't move my left arm anymore. Well, like, I feel no pain, but just can't move it. Yes. No. No, it's really the first time. No, everything as usual. No. No. No, really. The arm feels fine, apart from me not being able to move it. No. No, but I feel a bit of tingling on the left side of my face. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes. Yes.",
+      "confidence_fields": [
+        "confidence",
+        "conf_mean",
+        "conf_last",
+        "conf_first"
+      ],
+      "words": [
+        {
+          "hyp_idx": 0,
+          "text": "Hello",
+          "norm": "hello",
+          "n_subtokens": 1,
+          "confidence": 0.432,
+          "conf_mean": 0.43187,
+          "conf_last": 0.43187,
+          "conf_first": 0.43187
+        },
+        {
+          "hyp_idx": 1,
+          "text": "there,",
+          "norm": "there",
+          "n_subtokens": 1,
+          "confidence": 0.917,
+          "conf_mean": 0.916929,
+          "conf_last": 0.916929,
+          "conf_first": 0.916929
+        },
+        {
+          "hyp_idx": 2,
+          "text": "good",
+          "norm": "good",
+          "n_subtokens": 1,
+          "confidence": 0.603,
+          "conf_mean": 0.603372,
+          "conf_last": 0.603372,
+          "conf_first": 0.603372
+        },
+        {
+          "hyp_idx": 3,
+          "text": "afternoon,",
+          "norm": "afternoon",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.998097,
+          "conf_last": 0.998097,
+          "conf_first": 0.998097
+        },
+        {
+          "hyp_idx": 4,
+          "text": "this",
+          "norm": "this",
+          "n_subtokens": 1,
+          "confidence": 0.903,
+          "conf_mean": 0.903132,
+          "conf_last": 0.903132,
+          "conf_first": 0.903132
+        },
+        {
+          "hyp_idx": 5,
+          "text": "is",
+          "norm": "is",
+          "n_subtokens": 1,
+          "confidence": 0.988,
+          "conf_mean": 0.987669,
+          "conf_last": 0.987669,
+          "conf_first": 0.987669
+        },
+        {
+          "hyp_idx": 6,
+          "text": "Jack.",
+          "norm": "jack",
+          "n_subtokens": 1,
+          "confidence": 0.94,
+          "conf_mean": 0.940043,
+          "conf_last": 0.940043,
+          "conf_first": 0.940043
+        },
+        {
+          "hyp_idx": 7,
+          "text": "Hi",
+          "norm": "hi",
+          "n_subtokens": 1,
+          "confidence": 0.992,
+          "conf_mean": 0.991595,
+          "conf_last": 0.991595,
+          "conf_first": 0.991595
+        },
+        {
+          "hyp_idx": 8,
+          "text": "there.",
+          "norm": "there",
+          "n_subtokens": 1,
+          "confidence": 0.999,
+          "conf_mean": 0.99892,
+          "conf_last": 0.99892,
+          "conf_first": 0.99892
+        },
+        {
+          "hyp_idx": 9,
+          "text": "Yes,",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.837,
+          "conf_mean": 0.836841,
+          "conf_last": 0.836841,
+          "conf_first": 0.836841
+        },
+        {
+          "hyp_idx": 10,
+          "text": "my",
+          "norm": "my",
+          "n_subtokens": 1,
+          "confidence": 0.993,
+          "conf_mean": 0.993343,
+          "conf_last": 0.993343,
+          "conf_first": 0.993343
+        },
+        {
+          "hyp_idx": 11,
+          "text": "name",
+          "norm": "name",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.99974,
+          "conf_last": 0.99974,
+          "conf_first": 0.99974
+        },
+        {
+          "hyp_idx": 12,
+          "text": "is",
+          "norm": "is",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.998191,
+          "conf_last": 0.998191,
+          "conf_first": 0.998191
+        },
+        {
+          "hyp_idx": 13,
+          "text": "Jack",
+          "norm": "jack",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.998054,
+          "conf_last": 0.998054,
+          "conf_first": 0.998054
+        },
+        {
+          "hyp_idx": 14,
+          "text": "Armani,",
+          "norm": "armani",
+          "n_subtokens": 2,
+          "confidence": 0.999,
+          "conf_mean": 0.998842,
+          "conf_last": 0.999884,
+          "conf_first": 0.9978
+        },
+        {
+          "hyp_idx": 15,
+          "text": "and",
+          "norm": "and",
+          "n_subtokens": 1,
+          "confidence": 0.941,
+          "conf_mean": 0.941072,
+          "conf_last": 0.941072,
+          "conf_first": 0.941072
+        },
+        {
+          "hyp_idx": 16,
+          "text": "my",
+          "norm": "my",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.99992,
+          "conf_last": 0.99992,
+          "conf_first": 0.99992
+        },
+        {
+          "hyp_idx": 17,
+          "text": "date",
+          "norm": "date",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.999769,
+          "conf_last": 0.999769,
+          "conf_first": 0.999769
+        },
+        {
+          "hyp_idx": 18,
+          "text": "of",
+          "norm": "of",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.999994,
+          "conf_last": 0.999994,
+          "conf_first": 0.999994
+        },
+        {
+          "hyp_idx": 19,
+          "text": "birth",
+          "norm": "birth",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.99996,
+          "conf_last": 0.99996,
+          "conf_first": 0.99996
+        },
+        {
+          "hyp_idx": 20,
+          "text": "is",
+          "norm": "is",
+          "n_subtokens": 1,
+          "confidence": 0.999,
+          "conf_mean": 0.998669,
+          "conf_last": 0.998669,
+          "conf_first": 0.998669
+        },
+        {
+          "hyp_idx": 21,
+          "text": "12",
+          "norm": "12",
+          "n_subtokens": 1,
+          "confidence": 0.989,
+          "conf_mean": 0.989115,
+          "conf_last": 0.989115,
+          "conf_first": 0.989115
+        },
+        {
+          "hyp_idx": 22,
+          "text": "August",
+          "norm": "august",
+          "n_subtokens": 1,
+          "confidence": 0.992,
+          "conf_mean": 0.991504,
+          "conf_last": 0.991504,
+          "conf_first": 0.991504
+        },
+        {
+          "hyp_idx": 23,
+          "text": "1958.",
+          "norm": "1958",
+          "n_subtokens": 1,
+          "confidence": 0.958,
+          "conf_mean": 0.958363,
+          "conf_last": 0.958363,
+          "conf_first": 0.958363
+        },
+        {
+          "hyp_idx": 24,
+          "text": "Yes,",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.424,
+          "conf_mean": 0.42402,
+          "conf_last": 0.42402,
+          "conf_first": 0.42402
+        },
+        {
+          "hyp_idx": 25,
+          "text": "I",
+          "norm": "i",
+          "n_subtokens": 1,
+          "confidence": 0.955,
+          "conf_mean": 0.95535,
+          "conf_last": 0.95535,
+          "conf_first": 0.95535
+        },
+        {
+          "hyp_idx": 26,
+          "text": "am.",
+          "norm": "am",
+          "n_subtokens": 1,
+          "confidence": 0.983,
+          "conf_mean": 0.98284,
+          "conf_last": 0.98284,
+          "conf_first": 0.98284
+        },
+        {
+          "hyp_idx": 27,
+          "text": "Hi,",
+          "norm": "hi",
+          "n_subtokens": 1,
+          "confidence": 0.666,
+          "conf_mean": 0.665598,
+          "conf_last": 0.665598,
+          "conf_first": 0.665598
+        },
+        {
+          "hyp_idx": 28,
+          "text": "so",
+          "norm": "so",
+          "n_subtokens": 1,
+          "confidence": 0.79,
+          "conf_mean": 0.790281,
+          "conf_last": 0.790281,
+          "conf_first": 0.790281
+        },
+        {
+          "hyp_idx": 29,
+          "text": "I",
+          "norm": "i",
+          "n_subtokens": 1,
+          "confidence": 0.73,
+          "conf_mean": 0.729897,
+          "conf_last": 0.729897,
+          "conf_first": 0.729897
+        },
+        {
+          "hyp_idx": 30,
+          "text": "woke",
+          "norm": "woke",
+          "n_subtokens": 1,
+          "confidence": 0.988,
+          "conf_mean": 0.987847,
+          "conf_last": 0.987847,
+          "conf_first": 0.987847
+        },
+        {
+          "hyp_idx": 31,
+          "text": "up",
+          "norm": "up",
+          "n_subtokens": 1,
+          "confidence": 0.992,
+          "conf_mean": 0.991559,
+          "conf_last": 0.991559,
+          "conf_first": 0.991559
+        },
+        {
+          "hyp_idx": 32,
+          "text": "this",
+          "norm": "this",
+          "n_subtokens": 1,
+          "confidence": 0.968,
+          "conf_mean": 0.96802,
+          "conf_last": 0.96802,
+          "conf_first": 0.96802
+        },
+        {
+          "hyp_idx": 33,
+          "text": "morning",
+          "norm": "morning",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.997634,
+          "conf_last": 0.997634,
+          "conf_first": 0.997634
+        },
+        {
+          "hyp_idx": 34,
+          "text": "and...",
+          "norm": "and",
+          "n_subtokens": 1,
+          "confidence": 0.463,
+          "conf_mean": 0.462521,
+          "conf_last": 0.462521,
+          "conf_first": 0.462521
+        },
+        {
+          "hyp_idx": 35,
+          "text": "Hello?",
+          "norm": "hello",
+          "n_subtokens": 1,
+          "confidence": 0.928,
+          "conf_mean": 0.928441,
+          "conf_last": 0.928441,
+          "conf_first": 0.928441
+        },
+        {
+          "hyp_idx": 36,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.337,
+          "conf_mean": 0.33721,
+          "conf_last": 0.33721,
+          "conf_first": 0.33721
+        },
+        {
+          "hyp_idx": 37,
+          "text": "So",
+          "norm": "so",
+          "n_subtokens": 1,
+          "confidence": 0.688,
+          "conf_mean": 0.688207,
+          "conf_last": 0.688207,
+          "conf_first": 0.688207
+        },
+        {
+          "hyp_idx": 38,
+          "text": "I'm",
+          "norm": "i'm",
+          "n_subtokens": 2,
+          "confidence": 0.746,
+          "conf_mean": 0.746281,
+          "conf_last": 0.928638,
+          "conf_first": 0.599733
+        },
+        {
+          "hyp_idx": 39,
+          "text": "a",
+          "norm": "a",
+          "n_subtokens": 1,
+          "confidence": 0.989,
+          "conf_mean": 0.9895,
+          "conf_last": 0.9895,
+          "conf_first": 0.9895
+        },
+        {
+          "hyp_idx": 40,
+          "text": "bit",
+          "norm": "bit",
+          "n_subtokens": 1,
+          "confidence": 0.98,
+          "conf_mean": 0.979654,
+          "conf_last": 0.979654,
+          "conf_first": 0.979654
+        },
+        {
+          "hyp_idx": 41,
+          "text": "worried",
+          "norm": "worried",
+          "n_subtokens": 1,
+          "confidence": 0.997,
+          "conf_mean": 0.99653,
+          "conf_last": 0.99653,
+          "conf_first": 0.99653
+        },
+        {
+          "hyp_idx": 42,
+          "text": "because",
+          "norm": "because",
+          "n_subtokens": 1,
+          "confidence": 0.609,
+          "conf_mean": 0.608852,
+          "conf_last": 0.608852,
+          "conf_first": 0.608852
+        },
+        {
+          "hyp_idx": 43,
+          "text": "I",
+          "norm": "i",
+          "n_subtokens": 1,
+          "confidence": 0.959,
+          "conf_mean": 0.958596,
+          "conf_last": 0.958596,
+          "conf_first": 0.958596
+        },
+        {
+          "hyp_idx": 44,
+          "text": "woke",
+          "norm": "woke",
+          "n_subtokens": 1,
+          "confidence": 0.987,
+          "conf_mean": 0.987256,
+          "conf_last": 0.987256,
+          "conf_first": 0.987256
+        },
+        {
+          "hyp_idx": 45,
+          "text": "up",
+          "norm": "up",
+          "n_subtokens": 1,
+          "confidence": 0.96,
+          "conf_mean": 0.960441,
+          "conf_last": 0.960441,
+          "conf_first": 0.960441
+        },
+        {
+          "hyp_idx": 46,
+          "text": "this",
+          "norm": "this",
+          "n_subtokens": 1,
+          "confidence": 0.945,
+          "conf_mean": 0.944765,
+          "conf_last": 0.944765,
+          "conf_first": 0.944765
+        },
+        {
+          "hyp_idx": 47,
+          "text": "morning",
+          "norm": "morning",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.976423,
+          "conf_last": 0.976423,
+          "conf_first": 0.976423
+        },
+        {
+          "hyp_idx": 48,
+          "text": "about",
+          "norm": "about",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.997636,
+          "conf_last": 0.997636,
+          "conf_first": 0.997636
+        },
+        {
+          "hyp_idx": 49,
+          "text": "an",
+          "norm": "an",
+          "n_subtokens": 1,
+          "confidence": 0.995,
+          "conf_mean": 0.994519,
+          "conf_last": 0.994519,
+          "conf_first": 0.994519
+        },
+        {
+          "hyp_idx": 50,
+          "text": "hour",
+          "norm": "hour",
+          "n_subtokens": 1,
+          "confidence": 0.999,
+          "conf_mean": 0.998671,
+          "conf_last": 0.998671,
+          "conf_first": 0.998671
+        },
+        {
+          "hyp_idx": 51,
+          "text": "ago.",
+          "norm": "ago",
+          "n_subtokens": 1,
+          "confidence": 0.999,
+          "conf_mean": 0.998559,
+          "conf_last": 0.998559,
+          "conf_first": 0.998559
+        },
+        {
+          "hyp_idx": 52,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.202,
+          "conf_mean": 0.202053,
+          "conf_last": 0.202053,
+          "conf_first": 0.202053
+        },
+        {
+          "hyp_idx": 53,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.213,
+          "conf_mean": 0.213369,
+          "conf_last": 0.213369,
+          "conf_first": 0.213369
+        },
+        {
+          "hyp_idx": 54,
+          "text": "And",
+          "norm": "and",
+          "n_subtokens": 1,
+          "confidence": 0.718,
+          "conf_mean": 0.717526,
+          "conf_last": 0.717526,
+          "conf_first": 0.717526
+        },
+        {
+          "hyp_idx": 55,
+          "text": "I",
+          "norm": "i",
+          "n_subtokens": 1,
+          "confidence": 0.992,
+          "conf_mean": 0.991619,
+          "conf_last": 0.991619,
+          "conf_first": 0.991619
+        },
+        {
+          "hyp_idx": 56,
+          "text": "couldn't",
+          "norm": "couldn't",
+          "n_subtokens": 2,
+          "confidence": 0.996,
+          "conf_mean": 0.995508,
+          "conf_last": 0.999894,
+          "conf_first": 0.991141
+        },
+        {
+          "hyp_idx": 57,
+          "text": "move",
+          "norm": "move",
+          "n_subtokens": 1,
+          "confidence": 0.999,
+          "conf_mean": 0.998915,
+          "conf_last": 0.998915,
+          "conf_first": 0.998915
+        },
+        {
+          "hyp_idx": 58,
+          "text": "my",
+          "norm": "my",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.998292,
+          "conf_last": 0.998292,
+          "conf_first": 0.998292
+        },
+        {
+          "hyp_idx": 59,
+          "text": "left",
+          "norm": "left",
+          "n_subtokens": 1,
+          "confidence": 0.999,
+          "conf_mean": 0.999163,
+          "conf_last": 0.999163,
+          "conf_first": 0.999163
+        },
+        {
+          "hyp_idx": 60,
+          "text": "arm",
+          "norm": "arm",
+          "n_subtokens": 1,
+          "confidence": 0.999,
+          "conf_mean": 0.999181,
+          "conf_last": 0.999181,
+          "conf_first": 0.999181
+        },
+        {
+          "hyp_idx": 61,
+          "text": "anymore.",
+          "norm": "anymore",
+          "n_subtokens": 1,
+          "confidence": 0.983,
+          "conf_mean": 0.982745,
+          "conf_last": 0.982745,
+          "conf_first": 0.982745
+        },
+        {
+          "hyp_idx": 62,
+          "text": "Well,",
+          "norm": "well",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.998279,
+          "conf_last": 0.998279,
+          "conf_first": 0.998279
+        },
+        {
+          "hyp_idx": 63,
+          "text": "like,",
+          "norm": "like",
+          "n_subtokens": 1,
+          "confidence": 0.891,
+          "conf_mean": 0.89067,
+          "conf_last": 0.89067,
+          "conf_first": 0.89067
+        },
+        {
+          "hyp_idx": 64,
+          "text": "I",
+          "norm": "i",
+          "n_subtokens": 1,
+          "confidence": 0.981,
+          "conf_mean": 0.980745,
+          "conf_last": 0.980745,
+          "conf_first": 0.980745
+        },
+        {
+          "hyp_idx": 65,
+          "text": "feel",
+          "norm": "feel",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.999931,
+          "conf_last": 0.999931,
+          "conf_first": 0.999931
+        },
+        {
+          "hyp_idx": 66,
+          "text": "no",
+          "norm": "no",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.999859,
+          "conf_last": 0.999859,
+          "conf_first": 0.999859
+        },
+        {
+          "hyp_idx": 67,
+          "text": "pain,",
+          "norm": "pain",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.999991,
+          "conf_last": 0.999991,
+          "conf_first": 0.999991
+        },
+        {
+          "hyp_idx": 68,
+          "text": "but",
+          "norm": "but",
+          "n_subtokens": 1,
+          "confidence": 0.886,
+          "conf_mean": 0.885783,
+          "conf_last": 0.885783,
+          "conf_first": 0.885783
+        },
+        {
+          "hyp_idx": 69,
+          "text": "just",
+          "norm": "just",
+          "n_subtokens": 1,
+          "confidence": 0.694,
+          "conf_mean": 0.693844,
+          "conf_last": 0.693844,
+          "conf_first": 0.693844
+        },
+        {
+          "hyp_idx": 70,
+          "text": "can't",
+          "norm": "can't",
+          "n_subtokens": 2,
+          "confidence": 1.0,
+          "conf_mean": 0.999721,
+          "conf_last": 1.0,
+          "conf_first": 0.999442
+        },
+        {
+          "hyp_idx": 71,
+          "text": "move",
+          "norm": "move",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.999961,
+          "conf_last": 0.999961,
+          "conf_first": 0.999961
+        },
+        {
+          "hyp_idx": 72,
+          "text": "it.",
+          "norm": "it",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.99998,
+          "conf_last": 0.99998,
+          "conf_first": 0.99998
+        },
+        {
+          "hyp_idx": 73,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.999943,
+          "conf_last": 0.999943,
+          "conf_first": 0.999943
+        },
+        {
+          "hyp_idx": 74,
+          "text": "No.",
+          "norm": "no",
+          "n_subtokens": 1,
+          "confidence": 0.627,
+          "conf_mean": 0.626668,
+          "conf_last": 0.626668,
+          "conf_first": 0.626668
+        },
+        {
+          "hyp_idx": 75,
+          "text": "No,",
+          "norm": "no",
+          "n_subtokens": 1,
+          "confidence": 0.997,
+          "conf_mean": 0.996514,
+          "conf_last": 0.996514,
+          "conf_first": 0.996514
+        },
+        {
+          "hyp_idx": 76,
+          "text": "it's",
+          "norm": "it's",
+          "n_subtokens": 2,
+          "confidence": 0.993,
+          "conf_mean": 0.993377,
+          "conf_last": 0.999442,
+          "conf_first": 0.987349
+        },
+        {
+          "hyp_idx": 77,
+          "text": "really",
+          "norm": "really",
+          "n_subtokens": 1,
+          "confidence": 0.999,
+          "conf_mean": 0.999278,
+          "conf_last": 0.999278,
+          "conf_first": 0.999278
+        },
+        {
+          "hyp_idx": 78,
+          "text": "the",
+          "norm": "the",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.997763,
+          "conf_last": 0.997763,
+          "conf_first": 0.997763
+        },
+        {
+          "hyp_idx": 79,
+          "text": "first",
+          "norm": "first",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.999917,
+          "conf_last": 0.999917,
+          "conf_first": 0.999917
+        },
+        {
+          "hyp_idx": 80,
+          "text": "time.",
+          "norm": "time",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.999935,
+          "conf_last": 0.999935,
+          "conf_first": 0.999935
+        },
+        {
+          "hyp_idx": 81,
+          "text": "No,",
+          "norm": "no",
+          "n_subtokens": 1,
+          "confidence": 0.989,
+          "conf_mean": 0.989413,
+          "conf_last": 0.989413,
+          "conf_first": 0.989413
+        },
+        {
+          "hyp_idx": 82,
+          "text": "everything",
+          "norm": "everything",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.998131,
+          "conf_last": 0.998131,
+          "conf_first": 0.998131
+        },
+        {
+          "hyp_idx": 83,
+          "text": "as",
+          "norm": "as",
+          "n_subtokens": 1,
+          "confidence": 0.966,
+          "conf_mean": 0.966366,
+          "conf_last": 0.966366,
+          "conf_first": 0.966366
+        },
+        {
+          "hyp_idx": 84,
+          "text": "usual.",
+          "norm": "usual",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.999802,
+          "conf_last": 0.999802,
+          "conf_first": 0.999802
+        },
+        {
+          "hyp_idx": 85,
+          "text": "No.",
+          "norm": "no",
+          "n_subtokens": 1,
+          "confidence": 0.997,
+          "conf_mean": 0.996576,
+          "conf_last": 0.996576,
+          "conf_first": 0.996576
+        },
+        {
+          "hyp_idx": 86,
+          "text": "No.",
+          "norm": "no",
+          "n_subtokens": 1,
+          "confidence": 0.992,
+          "conf_mean": 0.992471,
+          "conf_last": 0.992471,
+          "conf_first": 0.992471
+        },
+        {
+          "hyp_idx": 87,
+          "text": "No,",
+          "norm": "no",
+          "n_subtokens": 1,
+          "confidence": 0.897,
+          "conf_mean": 0.896754,
+          "conf_last": 0.896754,
+          "conf_first": 0.896754
+        },
+        {
+          "hyp_idx": 88,
+          "text": "really.",
+          "norm": "really",
+          "n_subtokens": 1,
+          "confidence": 0.996,
+          "conf_mean": 0.996172,
+          "conf_last": 0.996172,
+          "conf_first": 0.996172
+        },
+        {
+          "hyp_idx": 89,
+          "text": "The",
+          "norm": "the",
+          "n_subtokens": 1,
+          "confidence": 0.638,
+          "conf_mean": 0.638092,
+          "conf_last": 0.638092,
+          "conf_first": 0.638092
+        },
+        {
+          "hyp_idx": 90,
+          "text": "arm",
+          "norm": "arm",
+          "n_subtokens": 1,
+          "confidence": 0.953,
+          "conf_mean": 0.952509,
+          "conf_last": 0.952509,
+          "conf_first": 0.952509
+        },
+        {
+          "hyp_idx": 91,
+          "text": "feels",
+          "norm": "feels",
+          "n_subtokens": 1,
+          "confidence": 0.987,
+          "conf_mean": 0.98671,
+          "conf_last": 0.98671,
+          "conf_first": 0.98671
+        },
+        {
+          "hyp_idx": 92,
+          "text": "fine,",
+          "norm": "fine",
+          "n_subtokens": 1,
+          "confidence": 0.999,
+          "conf_mean": 0.998898,
+          "conf_last": 0.998898,
+          "conf_first": 0.998898
+        },
+        {
+          "hyp_idx": 93,
+          "text": "apart",
+          "norm": "apart",
+          "n_subtokens": 1,
+          "confidence": 0.764,
+          "conf_mean": 0.763954,
+          "conf_last": 0.763954,
+          "conf_first": 0.763954
+        },
+        {
+          "hyp_idx": 94,
+          "text": "from",
+          "norm": "from",
+          "n_subtokens": 1,
+          "confidence": 0.996,
+          "conf_mean": 0.996462,
+          "conf_last": 0.996462,
+          "conf_first": 0.996462
+        },
+        {
+          "hyp_idx": 95,
+          "text": "me",
+          "norm": "me",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.976298,
+          "conf_last": 0.976298,
+          "conf_first": 0.976298
+        },
+        {
+          "hyp_idx": 96,
+          "text": "not",
+          "norm": "not",
+          "n_subtokens": 1,
+          "confidence": 0.993,
+          "conf_mean": 0.993499,
+          "conf_last": 0.993499,
+          "conf_first": 0.993499
+        },
+        {
+          "hyp_idx": 97,
+          "text": "being",
+          "norm": "being",
+          "n_subtokens": 1,
+          "confidence": 0.702,
+          "conf_mean": 0.702061,
+          "conf_last": 0.702061,
+          "conf_first": 0.702061
+        },
+        {
+          "hyp_idx": 98,
+          "text": "able",
+          "norm": "able",
+          "n_subtokens": 1,
+          "confidence": 0.988,
+          "conf_mean": 0.988186,
+          "conf_last": 0.988186,
+          "conf_first": 0.988186
+        },
+        {
+          "hyp_idx": 99,
+          "text": "to",
+          "norm": "to",
+          "n_subtokens": 1,
+          "confidence": 0.977,
+          "conf_mean": 0.977079,
+          "conf_last": 0.977079,
+          "conf_first": 0.977079
+        },
+        {
+          "hyp_idx": 100,
+          "text": "move",
+          "norm": "move",
+          "n_subtokens": 1,
+          "confidence": 0.996,
+          "conf_mean": 0.996342,
+          "conf_last": 0.996342,
+          "conf_first": 0.996342
+        },
+        {
+          "hyp_idx": 101,
+          "text": "it.",
+          "norm": "it",
+          "n_subtokens": 1,
+          "confidence": 0.996,
+          "conf_mean": 0.995837,
+          "conf_last": 0.995837,
+          "conf_first": 0.995837
+        },
+        {
+          "hyp_idx": 102,
+          "text": "No.",
+          "norm": "no",
+          "n_subtokens": 1,
+          "confidence": 0.297,
+          "conf_mean": 0.297305,
+          "conf_last": 0.297305,
+          "conf_first": 0.297305
+        },
+        {
+          "hyp_idx": 103,
+          "text": "No,",
+          "norm": "no",
+          "n_subtokens": 1,
+          "confidence": 0.497,
+          "conf_mean": 0.497483,
+          "conf_last": 0.497483,
+          "conf_first": 0.497483
+        },
+        {
+          "hyp_idx": 104,
+          "text": "but",
+          "norm": "but",
+          "n_subtokens": 1,
+          "confidence": 0.973,
+          "conf_mean": 0.973061,
+          "conf_last": 0.973061,
+          "conf_first": 0.973061
+        },
+        {
+          "hyp_idx": 105,
+          "text": "I",
+          "norm": "i",
+          "n_subtokens": 1,
+          "confidence": 0.949,
+          "conf_mean": 0.949404,
+          "conf_last": 0.949404,
+          "conf_first": 0.949404
+        },
+        {
+          "hyp_idx": 106,
+          "text": "feel",
+          "norm": "feel",
+          "n_subtokens": 1,
+          "confidence": 0.996,
+          "conf_mean": 0.996275,
+          "conf_last": 0.996275,
+          "conf_first": 0.996275
+        },
+        {
+          "hyp_idx": 107,
+          "text": "a",
+          "norm": "a",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.998209,
+          "conf_last": 0.998209,
+          "conf_first": 0.998209
+        },
+        {
+          "hyp_idx": 108,
+          "text": "bit",
+          "norm": "bit",
+          "n_subtokens": 1,
+          "confidence": 0.99,
+          "conf_mean": 0.989852,
+          "conf_last": 0.989852,
+          "conf_first": 0.989852
+        },
+        {
+          "hyp_idx": 109,
+          "text": "of",
+          "norm": "of",
+          "n_subtokens": 1,
+          "confidence": 0.994,
+          "conf_mean": 0.993859,
+          "conf_last": 0.993859,
+          "conf_first": 0.993859
+        },
+        {
+          "hyp_idx": 110,
+          "text": "tingling",
+          "norm": "tingling",
+          "n_subtokens": 2,
+          "confidence": 0.999,
+          "conf_mean": 0.998801,
+          "conf_last": 0.999808,
+          "conf_first": 0.997796
+        },
+        {
+          "hyp_idx": 111,
+          "text": "on",
+          "norm": "on",
+          "n_subtokens": 1,
+          "confidence": 0.98,
+          "conf_mean": 0.980023,
+          "conf_last": 0.980023,
+          "conf_first": 0.980023
+        },
+        {
+          "hyp_idx": 112,
+          "text": "the",
+          "norm": "the",
+          "n_subtokens": 1,
+          "confidence": 0.996,
+          "conf_mean": 0.996126,
+          "conf_last": 0.996126,
+          "conf_first": 0.996126
+        },
+        {
+          "hyp_idx": 113,
+          "text": "left",
+          "norm": "left",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.9982,
+          "conf_last": 0.9982,
+          "conf_first": 0.9982
+        },
+        {
+          "hyp_idx": 114,
+          "text": "side",
+          "norm": "side",
+          "n_subtokens": 1,
+          "confidence": 0.998,
+          "conf_mean": 0.998114,
+          "conf_last": 0.998114,
+          "conf_first": 0.998114
+        },
+        {
+          "hyp_idx": 115,
+          "text": "of",
+          "norm": "of",
+          "n_subtokens": 1,
+          "confidence": 0.988,
+          "conf_mean": 0.988487,
+          "conf_last": 0.988487,
+          "conf_first": 0.988487
+        },
+        {
+          "hyp_idx": 116,
+          "text": "my",
+          "norm": "my",
+          "n_subtokens": 1,
+          "confidence": 1.0,
+          "conf_mean": 0.999595,
+          "conf_last": 0.999595,
+          "conf_first": 0.999595
+        },
+        {
+          "hyp_idx": 117,
+          "text": "face.",
+          "norm": "face",
+          "n_subtokens": 1,
+          "confidence": 0.999,
+          "conf_mean": 0.998878,
+          "conf_last": 0.998878,
+          "conf_first": 0.998878
+        },
+        {
+          "hyp_idx": 118,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.517,
+          "conf_mean": 0.516986,
+          "conf_last": 0.516986,
+          "conf_first": 0.516986
+        },
+        {
+          "hyp_idx": 119,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.848,
+          "conf_mean": 0.848131,
+          "conf_last": 0.848131,
+          "conf_first": 0.848131
+        },
+        {
+          "hyp_idx": 120,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.945,
+          "conf_mean": 0.944541,
+          "conf_last": 0.944541,
+          "conf_first": 0.944541
+        },
+        {
+          "hyp_idx": 121,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.979,
+          "conf_mean": 0.978787,
+          "conf_last": 0.978787,
+          "conf_first": 0.978787
+        },
+        {
+          "hyp_idx": 122,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.99,
+          "conf_mean": 0.99012,
+          "conf_last": 0.99012,
+          "conf_first": 0.99012
+        },
+        {
+          "hyp_idx": 123,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.993,
+          "conf_mean": 0.992917,
+          "conf_last": 0.992917,
+          "conf_first": 0.992917
+        },
+        {
+          "hyp_idx": 124,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.994,
+          "conf_mean": 0.994413,
+          "conf_last": 0.994413,
+          "conf_first": 0.994413
+        },
+        {
+          "hyp_idx": 125,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.994,
+          "conf_mean": 0.994488,
+          "conf_last": 0.994488,
+          "conf_first": 0.994488
+        },
+        {
+          "hyp_idx": 126,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.995,
+          "conf_mean": 0.995007,
+          "conf_last": 0.995007,
+          "conf_first": 0.995007
+        },
+        {
+          "hyp_idx": 127,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.994,
+          "conf_mean": 0.993831,
+          "conf_last": 0.993831,
+          "conf_first": 0.993831
+        },
+        {
+          "hyp_idx": 128,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.993,
+          "conf_mean": 0.992828,
+          "conf_last": 0.992828,
+          "conf_first": 0.992828
+        },
+        {
+          "hyp_idx": 129,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.992,
+          "conf_mean": 0.991906,
+          "conf_last": 0.991906,
+          "conf_first": 0.991906
+        },
+        {
+          "hyp_idx": 130,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.991,
+          "conf_mean": 0.991303,
+          "conf_last": 0.991303,
+          "conf_first": 0.991303
+        },
+        {
+          "hyp_idx": 131,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.989,
+          "conf_mean": 0.989386,
+          "conf_last": 0.989386,
+          "conf_first": 0.989386
+        },
+        {
+          "hyp_idx": 132,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.987,
+          "conf_mean": 0.986851,
+          "conf_last": 0.986851,
+          "conf_first": 0.986851
+        },
+        {
+          "hyp_idx": 133,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.986,
+          "conf_mean": 0.985606,
+          "conf_last": 0.985606,
+          "conf_first": 0.985606
+        },
+        {
+          "hyp_idx": 134,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.983,
+          "conf_mean": 0.982655,
+          "conf_last": 0.982655,
+          "conf_first": 0.982655
+        },
+        {
+          "hyp_idx": 135,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.979,
+          "conf_mean": 0.97944,
+          "conf_last": 0.97944,
+          "conf_first": 0.97944
+        },
+        {
+          "hyp_idx": 136,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.981,
+          "conf_mean": 0.981123,
+          "conf_last": 0.981123,
+          "conf_first": 0.981123
+        },
+        {
+          "hyp_idx": 137,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.981,
+          "conf_mean": 0.980643,
+          "conf_last": 0.980643,
+          "conf_first": 0.980643
+        },
+        {
+          "hyp_idx": 138,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.975871,
+          "conf_last": 0.975871,
+          "conf_first": 0.975871
+        },
+        {
+          "hyp_idx": 139,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.979,
+          "conf_mean": 0.979025,
+          "conf_last": 0.979025,
+          "conf_first": 0.979025
+        },
+        {
+          "hyp_idx": 140,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.976175,
+          "conf_last": 0.976175,
+          "conf_first": 0.976175
+        },
+        {
+          "hyp_idx": 141,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.975,
+          "conf_mean": 0.974552,
+          "conf_last": 0.974552,
+          "conf_first": 0.974552
+        },
+        {
+          "hyp_idx": 142,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.977,
+          "conf_mean": 0.977495,
+          "conf_last": 0.977495,
+          "conf_first": 0.977495
+        },
+        {
+          "hyp_idx": 143,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.98,
+          "conf_mean": 0.980244,
+          "conf_last": 0.980244,
+          "conf_first": 0.980244
+        },
+        {
+          "hyp_idx": 144,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.976315,
+          "conf_last": 0.976315,
+          "conf_first": 0.976315
+        },
+        {
+          "hyp_idx": 145,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.972,
+          "conf_mean": 0.972164,
+          "conf_last": 0.972164,
+          "conf_first": 0.972164
+        },
+        {
+          "hyp_idx": 146,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.976386,
+          "conf_last": 0.976386,
+          "conf_first": 0.976386
+        },
+        {
+          "hyp_idx": 147,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.977,
+          "conf_mean": 0.976759,
+          "conf_last": 0.976759,
+          "conf_first": 0.976759
+        },
+        {
+          "hyp_idx": 148,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.974,
+          "conf_mean": 0.973752,
+          "conf_last": 0.973752,
+          "conf_first": 0.973752
+        },
+        {
+          "hyp_idx": 149,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.971,
+          "conf_mean": 0.971229,
+          "conf_last": 0.971229,
+          "conf_first": 0.971229
+        },
+        {
+          "hyp_idx": 150,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.971,
+          "conf_mean": 0.971115,
+          "conf_last": 0.971115,
+          "conf_first": 0.971115
+        },
+        {
+          "hyp_idx": 151,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.971,
+          "conf_mean": 0.971291,
+          "conf_last": 0.971291,
+          "conf_first": 0.971291
+        },
+        {
+          "hyp_idx": 152,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.974,
+          "conf_mean": 0.974244,
+          "conf_last": 0.974244,
+          "conf_first": 0.974244
+        },
+        {
+          "hyp_idx": 153,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.975,
+          "conf_mean": 0.974562,
+          "conf_last": 0.974562,
+          "conf_first": 0.974562
+        },
+        {
+          "hyp_idx": 154,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.971,
+          "conf_mean": 0.970911,
+          "conf_last": 0.970911,
+          "conf_first": 0.970911
+        },
+        {
+          "hyp_idx": 155,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.967,
+          "conf_mean": 0.967472,
+          "conf_last": 0.967472,
+          "conf_first": 0.967472
+        },
+        {
+          "hyp_idx": 156,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.966,
+          "conf_mean": 0.966448,
+          "conf_last": 0.966448,
+          "conf_first": 0.966448
+        },
+        {
+          "hyp_idx": 157,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.962,
+          "conf_mean": 0.962288,
+          "conf_last": 0.962288,
+          "conf_first": 0.962288
+        },
+        {
+          "hyp_idx": 158,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.964,
+          "conf_mean": 0.963654,
+          "conf_last": 0.963654,
+          "conf_first": 0.963654
+        },
+        {
+          "hyp_idx": 159,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.967,
+          "conf_mean": 0.966823,
+          "conf_last": 0.966823,
+          "conf_first": 0.966823
+        },
+        {
+          "hyp_idx": 160,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.964668,
+          "conf_last": 0.964668,
+          "conf_first": 0.964668
+        },
+        {
+          "hyp_idx": 161,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.96,
+          "conf_mean": 0.960167,
+          "conf_last": 0.960167,
+          "conf_first": 0.960167
+        },
+        {
+          "hyp_idx": 162,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.931,
+          "conf_mean": 0.931089,
+          "conf_last": 0.931089,
+          "conf_first": 0.931089
+        },
+        {
+          "hyp_idx": 163,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.712,
+          "conf_mean": 0.712307,
+          "conf_last": 0.712307,
+          "conf_first": 0.712307
+        },
+        {
+          "hyp_idx": 164,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.727,
+          "conf_mean": 0.726752,
+          "conf_last": 0.726752,
+          "conf_first": 0.726752
+        },
+        {
+          "hyp_idx": 165,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.851,
+          "conf_mean": 0.851275,
+          "conf_last": 0.851275,
+          "conf_first": 0.851275
+        },
+        {
+          "hyp_idx": 166,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.954,
+          "conf_mean": 0.954335,
+          "conf_last": 0.954335,
+          "conf_first": 0.954335
+        },
+        {
+          "hyp_idx": 167,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.959,
+          "conf_mean": 0.958503,
+          "conf_last": 0.958503,
+          "conf_first": 0.958503
+        },
+        {
+          "hyp_idx": 168,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.949,
+          "conf_mean": 0.94907,
+          "conf_last": 0.94907,
+          "conf_first": 0.94907
+        },
+        {
+          "hyp_idx": 169,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.958,
+          "conf_mean": 0.957761,
+          "conf_last": 0.957761,
+          "conf_first": 0.957761
+        },
+        {
+          "hyp_idx": 170,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.955,
+          "conf_mean": 0.954776,
+          "conf_last": 0.954776,
+          "conf_first": 0.954776
+        },
+        {
+          "hyp_idx": 171,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.942,
+          "conf_mean": 0.941925,
+          "conf_last": 0.941925,
+          "conf_first": 0.941925
+        },
+        {
+          "hyp_idx": 172,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.919,
+          "conf_mean": 0.918983,
+          "conf_last": 0.918983,
+          "conf_first": 0.918983
+        },
+        {
+          "hyp_idx": 173,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.912,
+          "conf_mean": 0.912407,
+          "conf_last": 0.912407,
+          "conf_first": 0.912407
+        },
+        {
+          "hyp_idx": 174,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.887,
+          "conf_mean": 0.887355,
+          "conf_last": 0.887355,
+          "conf_first": 0.887355
+        },
+        {
+          "hyp_idx": 175,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.854,
+          "conf_mean": 0.853723,
+          "conf_last": 0.853723,
+          "conf_first": 0.853723
+        },
+        {
+          "hyp_idx": 176,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.817,
+          "conf_mean": 0.816507,
+          "conf_last": 0.816507,
+          "conf_first": 0.816507
+        },
+        {
+          "hyp_idx": 177,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.92,
+          "conf_mean": 0.919537,
+          "conf_last": 0.919537,
+          "conf_first": 0.919537
+        },
+        {
+          "hyp_idx": 178,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.893,
+          "conf_mean": 0.892665,
+          "conf_last": 0.892665,
+          "conf_first": 0.892665
+        },
+        {
+          "hyp_idx": 179,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.92,
+          "conf_mean": 0.919809,
+          "conf_last": 0.919809,
+          "conf_first": 0.919809
+        },
+        {
+          "hyp_idx": 180,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.932,
+          "conf_mean": 0.931533,
+          "conf_last": 0.931533,
+          "conf_first": 0.931533
+        },
+        {
+          "hyp_idx": 181,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.955,
+          "conf_mean": 0.955266,
+          "conf_last": 0.955266,
+          "conf_first": 0.955266
+        },
+        {
+          "hyp_idx": 182,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.927,
+          "conf_mean": 0.927343,
+          "conf_last": 0.927343,
+          "conf_first": 0.927343
+        },
+        {
+          "hyp_idx": 183,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.956,
+          "conf_mean": 0.955706,
+          "conf_last": 0.955706,
+          "conf_first": 0.955706
+        },
+        {
+          "hyp_idx": 184,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.966,
+          "conf_mean": 0.965651,
+          "conf_last": 0.965651,
+          "conf_first": 0.965651
+        },
+        {
+          "hyp_idx": 185,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.967,
+          "conf_mean": 0.967116,
+          "conf_last": 0.967116,
+          "conf_first": 0.967116
+        },
+        {
+          "hyp_idx": 186,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.961,
+          "conf_mean": 0.961096,
+          "conf_last": 0.961096,
+          "conf_first": 0.961096
+        },
+        {
+          "hyp_idx": 187,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.967,
+          "conf_mean": 0.966656,
+          "conf_last": 0.966656,
+          "conf_first": 0.966656
+        },
+        {
+          "hyp_idx": 188,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.975,
+          "conf_mean": 0.975349,
+          "conf_last": 0.975349,
+          "conf_first": 0.975349
+        },
+        {
+          "hyp_idx": 189,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.959,
+          "conf_mean": 0.958693,
+          "conf_last": 0.958693,
+          "conf_first": 0.958693
+        },
+        {
+          "hyp_idx": 190,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.945,
+          "conf_mean": 0.945239,
+          "conf_last": 0.945239,
+          "conf_first": 0.945239
+        },
+        {
+          "hyp_idx": 191,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.936,
+          "conf_mean": 0.935826,
+          "conf_last": 0.935826,
+          "conf_first": 0.935826
+        },
+        {
+          "hyp_idx": 192,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.947,
+          "conf_mean": 0.94694,
+          "conf_last": 0.94694,
+          "conf_first": 0.94694
+        },
+        {
+          "hyp_idx": 193,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.965031,
+          "conf_last": 0.965031,
+          "conf_first": 0.965031
+        },
+        {
+          "hyp_idx": 194,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.969,
+          "conf_mean": 0.969289,
+          "conf_last": 0.969289,
+          "conf_first": 0.969289
+        },
+        {
+          "hyp_idx": 195,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.924,
+          "conf_mean": 0.924337,
+          "conf_last": 0.924337,
+          "conf_first": 0.924337
+        },
+        {
+          "hyp_idx": 196,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.941,
+          "conf_mean": 0.94101,
+          "conf_last": 0.94101,
+          "conf_first": 0.94101
+        },
+        {
+          "hyp_idx": 197,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.949,
+          "conf_mean": 0.94948,
+          "conf_last": 0.94948,
+          "conf_first": 0.94948
+        },
+        {
+          "hyp_idx": 198,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.943,
+          "conf_mean": 0.943491,
+          "conf_last": 0.943491,
+          "conf_first": 0.943491
+        },
+        {
+          "hyp_idx": 199,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.96,
+          "conf_mean": 0.960395,
+          "conf_last": 0.960395,
+          "conf_first": 0.960395
+        },
+        {
+          "hyp_idx": 200,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.963,
+          "conf_mean": 0.962867,
+          "conf_last": 0.962867,
+          "conf_first": 0.962867
+        },
+        {
+          "hyp_idx": 201,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.96,
+          "conf_mean": 0.95995,
+          "conf_last": 0.95995,
+          "conf_first": 0.95995
+        },
+        {
+          "hyp_idx": 202,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.915,
+          "conf_mean": 0.915077,
+          "conf_last": 0.915077,
+          "conf_first": 0.915077
+        },
+        {
+          "hyp_idx": 203,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.96,
+          "conf_mean": 0.959755,
+          "conf_last": 0.959755,
+          "conf_first": 0.959755
+        },
+        {
+          "hyp_idx": 204,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.983,
+          "conf_mean": 0.982722,
+          "conf_last": 0.982722,
+          "conf_first": 0.982722
+        },
+        {
+          "hyp_idx": 205,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.971,
+          "conf_mean": 0.970597,
+          "conf_last": 0.970597,
+          "conf_first": 0.970597
+        },
+        {
+          "hyp_idx": 206,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.966,
+          "conf_mean": 0.966184,
+          "conf_last": 0.966184,
+          "conf_first": 0.966184
+        },
+        {
+          "hyp_idx": 207,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.978,
+          "conf_mean": 0.978384,
+          "conf_last": 0.978384,
+          "conf_first": 0.978384
+        },
+        {
+          "hyp_idx": 208,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.975,
+          "conf_mean": 0.974732,
+          "conf_last": 0.974732,
+          "conf_first": 0.974732
+        },
+        {
+          "hyp_idx": 209,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.974,
+          "conf_mean": 0.974031,
+          "conf_last": 0.974031,
+          "conf_first": 0.974031
+        },
+        {
+          "hyp_idx": 210,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.967,
+          "conf_mean": 0.967395,
+          "conf_last": 0.967395,
+          "conf_first": 0.967395
+        },
+        {
+          "hyp_idx": 211,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.977,
+          "conf_mean": 0.977466,
+          "conf_last": 0.977466,
+          "conf_first": 0.977466
+        },
+        {
+          "hyp_idx": 212,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.964,
+          "conf_mean": 0.964199,
+          "conf_last": 0.964199,
+          "conf_first": 0.964199
+        },
+        {
+          "hyp_idx": 213,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.987,
+          "conf_mean": 0.986559,
+          "conf_last": 0.986559,
+          "conf_first": 0.986559
+        },
+        {
+          "hyp_idx": 214,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.976215,
+          "conf_last": 0.976215,
+          "conf_first": 0.976215
+        },
+        {
+          "hyp_idx": 215,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.984,
+          "conf_mean": 0.983822,
+          "conf_last": 0.983822,
+          "conf_first": 0.983822
+        },
+        {
+          "hyp_idx": 216,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.982,
+          "conf_mean": 0.982333,
+          "conf_last": 0.982333,
+          "conf_first": 0.982333
+        },
+        {
+          "hyp_idx": 217,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.986,
+          "conf_mean": 0.985798,
+          "conf_last": 0.985798,
+          "conf_first": 0.985798
+        },
+        {
+          "hyp_idx": 218,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.986,
+          "conf_mean": 0.986134,
+          "conf_last": 0.986134,
+          "conf_first": 0.986134
+        },
+        {
+          "hyp_idx": 219,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.981,
+          "conf_mean": 0.981197,
+          "conf_last": 0.981197,
+          "conf_first": 0.981197
+        },
+        {
+          "hyp_idx": 220,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.972,
+          "conf_mean": 0.972488,
+          "conf_last": 0.972488,
+          "conf_first": 0.972488
+        },
+        {
+          "hyp_idx": 221,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.972,
+          "conf_mean": 0.971878,
+          "conf_last": 0.971878,
+          "conf_first": 0.971878
+        },
+        {
+          "hyp_idx": 222,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.976138,
+          "conf_last": 0.976138,
+          "conf_first": 0.976138
+        },
+        {
+          "hyp_idx": 223,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.973,
+          "conf_mean": 0.97299,
+          "conf_last": 0.97299,
+          "conf_first": 0.97299
+        },
+        {
+          "hyp_idx": 224,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.963,
+          "conf_mean": 0.962576,
+          "conf_last": 0.962576,
+          "conf_first": 0.962576
+        },
+        {
+          "hyp_idx": 225,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.952,
+          "conf_mean": 0.95231,
+          "conf_last": 0.95231,
+          "conf_first": 0.95231
+        },
+        {
+          "hyp_idx": 226,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.952,
+          "conf_mean": 0.952013,
+          "conf_last": 0.952013,
+          "conf_first": 0.952013
+        },
+        {
+          "hyp_idx": 227,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.952,
+          "conf_mean": 0.952252,
+          "conf_last": 0.952252,
+          "conf_first": 0.952252
+        },
+        {
+          "hyp_idx": 228,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.953,
+          "conf_mean": 0.952925,
+          "conf_last": 0.952925,
+          "conf_first": 0.952925
+        },
+        {
+          "hyp_idx": 229,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.935,
+          "conf_mean": 0.934743,
+          "conf_last": 0.934743,
+          "conf_first": 0.934743
+        },
+        {
+          "hyp_idx": 230,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.955,
+          "conf_mean": 0.954885,
+          "conf_last": 0.954885,
+          "conf_first": 0.954885
+        },
+        {
+          "hyp_idx": 231,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.971,
+          "conf_mean": 0.970522,
+          "conf_last": 0.970522,
+          "conf_first": 0.970522
+        },
+        {
+          "hyp_idx": 232,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.966,
+          "conf_mean": 0.965609,
+          "conf_last": 0.965609,
+          "conf_first": 0.965609
+        },
+        {
+          "hyp_idx": 233,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.964721,
+          "conf_last": 0.964721,
+          "conf_first": 0.964721
+        },
+        {
+          "hyp_idx": 234,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.976158,
+          "conf_last": 0.976158,
+          "conf_first": 0.976158
+        },
+        {
+          "hyp_idx": 235,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.975,
+          "conf_mean": 0.974982,
+          "conf_last": 0.974982,
+          "conf_first": 0.974982
+        },
+        {
+          "hyp_idx": 236,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.976304,
+          "conf_last": 0.976304,
+          "conf_first": 0.976304
+        },
+        {
+          "hyp_idx": 237,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.972,
+          "conf_mean": 0.972432,
+          "conf_last": 0.972432,
+          "conf_first": 0.972432
+        },
+        {
+          "hyp_idx": 238,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.98,
+          "conf_mean": 0.979606,
+          "conf_last": 0.979606,
+          "conf_first": 0.979606
+        },
+        {
+          "hyp_idx": 239,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.981,
+          "conf_mean": 0.981072,
+          "conf_last": 0.981072,
+          "conf_first": 0.981072
+        },
+        {
+          "hyp_idx": 240,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.983,
+          "conf_mean": 0.983108,
+          "conf_last": 0.983108,
+          "conf_first": 0.983108
+        },
+        {
+          "hyp_idx": 241,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.983,
+          "conf_mean": 0.983127,
+          "conf_last": 0.983127,
+          "conf_first": 0.983127
+        },
+        {
+          "hyp_idx": 242,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.98,
+          "conf_mean": 0.979993,
+          "conf_last": 0.979993,
+          "conf_first": 0.979993
+        },
+        {
+          "hyp_idx": 243,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.982,
+          "conf_mean": 0.981994,
+          "conf_last": 0.981994,
+          "conf_first": 0.981994
+        },
+        {
+          "hyp_idx": 244,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.977,
+          "conf_mean": 0.977096,
+          "conf_last": 0.977096,
+          "conf_first": 0.977096
+        },
+        {
+          "hyp_idx": 245,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.98,
+          "conf_mean": 0.980029,
+          "conf_last": 0.980029,
+          "conf_first": 0.980029
+        },
+        {
+          "hyp_idx": 246,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.969,
+          "conf_mean": 0.969114,
+          "conf_last": 0.969114,
+          "conf_first": 0.969114
+        },
+        {
+          "hyp_idx": 247,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.967,
+          "conf_mean": 0.96668,
+          "conf_last": 0.96668,
+          "conf_first": 0.96668
+        },
+        {
+          "hyp_idx": 248,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.964,
+          "conf_mean": 0.964187,
+          "conf_last": 0.964187,
+          "conf_first": 0.964187
+        },
+        {
+          "hyp_idx": 249,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.979,
+          "conf_mean": 0.978751,
+          "conf_last": 0.978751,
+          "conf_first": 0.978751
+        },
+        {
+          "hyp_idx": 250,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.979,
+          "conf_mean": 0.978778,
+          "conf_last": 0.978778,
+          "conf_first": 0.978778
+        },
+        {
+          "hyp_idx": 251,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.973,
+          "conf_mean": 0.973357,
+          "conf_last": 0.973357,
+          "conf_first": 0.973357
+        },
+        {
+          "hyp_idx": 252,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.966,
+          "conf_mean": 0.965647,
+          "conf_last": 0.965647,
+          "conf_first": 0.965647
+        },
+        {
+          "hyp_idx": 253,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.948,
+          "conf_mean": 0.948294,
+          "conf_last": 0.948294,
+          "conf_first": 0.948294
+        },
+        {
+          "hyp_idx": 254,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.933,
+          "conf_mean": 0.933069,
+          "conf_last": 0.933069,
+          "conf_first": 0.933069
+        },
+        {
+          "hyp_idx": 255,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.94,
+          "conf_mean": 0.940418,
+          "conf_last": 0.940418,
+          "conf_first": 0.940418
+        },
+        {
+          "hyp_idx": 256,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.954,
+          "conf_mean": 0.954399,
+          "conf_last": 0.954399,
+          "conf_first": 0.954399
+        },
+        {
+          "hyp_idx": 257,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.962,
+          "conf_mean": 0.961559,
+          "conf_last": 0.961559,
+          "conf_first": 0.961559
+        },
+        {
+          "hyp_idx": 258,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.964824,
+          "conf_last": 0.964824,
+          "conf_first": 0.964824
+        },
+        {
+          "hyp_idx": 259,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.975,
+          "conf_mean": 0.975424,
+          "conf_last": 0.975424,
+          "conf_first": 0.975424
+        },
+        {
+          "hyp_idx": 260,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.98,
+          "conf_mean": 0.980297,
+          "conf_last": 0.980297,
+          "conf_first": 0.980297
+        },
+        {
+          "hyp_idx": 261,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.985,
+          "conf_mean": 0.98476,
+          "conf_last": 0.98476,
+          "conf_first": 0.98476
+        },
+        {
+          "hyp_idx": 262,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.986,
+          "conf_mean": 0.985981,
+          "conf_last": 0.985981,
+          "conf_first": 0.985981
+        },
+        {
+          "hyp_idx": 263,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.991,
+          "conf_mean": 0.991209,
+          "conf_last": 0.991209,
+          "conf_first": 0.991209
+        },
+        {
+          "hyp_idx": 264,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.989,
+          "conf_mean": 0.988958,
+          "conf_last": 0.988958,
+          "conf_first": 0.988958
+        },
+        {
+          "hyp_idx": 265,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.99,
+          "conf_mean": 0.990028,
+          "conf_last": 0.990028,
+          "conf_first": 0.990028
+        },
+        {
+          "hyp_idx": 266,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.988,
+          "conf_mean": 0.988294,
+          "conf_last": 0.988294,
+          "conf_first": 0.988294
+        },
+        {
+          "hyp_idx": 267,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.988,
+          "conf_mean": 0.988109,
+          "conf_last": 0.988109,
+          "conf_first": 0.988109
+        },
+        {
+          "hyp_idx": 268,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.985,
+          "conf_mean": 0.985072,
+          "conf_last": 0.985072,
+          "conf_first": 0.985072
+        },
+        {
+          "hyp_idx": 269,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.988,
+          "conf_mean": 0.988103,
+          "conf_last": 0.988103,
+          "conf_first": 0.988103
+        },
+        {
+          "hyp_idx": 270,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.99,
+          "conf_mean": 0.99029,
+          "conf_last": 0.99029,
+          "conf_first": 0.99029
+        },
+        {
+          "hyp_idx": 271,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.992,
+          "conf_mean": 0.991531,
+          "conf_last": 0.991531,
+          "conf_first": 0.991531
+        },
+        {
+          "hyp_idx": 272,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.993,
+          "conf_mean": 0.992594,
+          "conf_last": 0.992594,
+          "conf_first": 0.992594
+        },
+        {
+          "hyp_idx": 273,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.993,
+          "conf_mean": 0.993231,
+          "conf_last": 0.993231,
+          "conf_first": 0.993231
+        },
+        {
+          "hyp_idx": 274,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.993,
+          "conf_mean": 0.993486,
+          "conf_last": 0.993486,
+          "conf_first": 0.993486
+        },
+        {
+          "hyp_idx": 275,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.991,
+          "conf_mean": 0.990775,
+          "conf_last": 0.990775,
+          "conf_first": 0.990775
+        },
+        {
+          "hyp_idx": 276,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.986,
+          "conf_mean": 0.98574,
+          "conf_last": 0.98574,
+          "conf_first": 0.98574
+        },
+        {
+          "hyp_idx": 277,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.985,
+          "conf_mean": 0.985112,
+          "conf_last": 0.985112,
+          "conf_first": 0.985112
+        },
+        {
+          "hyp_idx": 278,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.985,
+          "conf_mean": 0.985461,
+          "conf_last": 0.985461,
+          "conf_first": 0.985461
+        },
+        {
+          "hyp_idx": 279,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.986,
+          "conf_mean": 0.986264,
+          "conf_last": 0.986264,
+          "conf_first": 0.986264
+        },
+        {
+          "hyp_idx": 280,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.972,
+          "conf_mean": 0.971891,
+          "conf_last": 0.971891,
+          "conf_first": 0.971891
+        },
+        {
+          "hyp_idx": 281,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.96,
+          "conf_mean": 0.960269,
+          "conf_last": 0.960269,
+          "conf_first": 0.960269
+        },
+        {
+          "hyp_idx": 282,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.945,
+          "conf_mean": 0.944532,
+          "conf_last": 0.944532,
+          "conf_first": 0.944532
+        },
+        {
+          "hyp_idx": 283,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.934,
+          "conf_mean": 0.933703,
+          "conf_last": 0.933703,
+          "conf_first": 0.933703
+        },
+        {
+          "hyp_idx": 284,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.921,
+          "conf_mean": 0.920976,
+          "conf_last": 0.920976,
+          "conf_first": 0.920976
+        },
+        {
+          "hyp_idx": 285,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.93,
+          "conf_mean": 0.930252,
+          "conf_last": 0.930252,
+          "conf_first": 0.930252
+        },
+        {
+          "hyp_idx": 286,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.936,
+          "conf_mean": 0.936188,
+          "conf_last": 0.936188,
+          "conf_first": 0.936188
+        },
+        {
+          "hyp_idx": 287,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.941,
+          "conf_mean": 0.940893,
+          "conf_last": 0.940893,
+          "conf_first": 0.940893
+        },
+        {
+          "hyp_idx": 288,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.94,
+          "conf_mean": 0.93999,
+          "conf_last": 0.93999,
+          "conf_first": 0.93999
+        },
+        {
+          "hyp_idx": 289,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.961,
+          "conf_mean": 0.960588,
+          "conf_last": 0.960588,
+          "conf_first": 0.960588
+        },
+        {
+          "hyp_idx": 290,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.971,
+          "conf_mean": 0.970706,
+          "conf_last": 0.970706,
+          "conf_first": 0.970706
+        },
+        {
+          "hyp_idx": 291,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.956,
+          "conf_mean": 0.955682,
+          "conf_last": 0.955682,
+          "conf_first": 0.955682
+        },
+        {
+          "hyp_idx": 292,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.949,
+          "conf_mean": 0.948817,
+          "conf_last": 0.948817,
+          "conf_first": 0.948817
+        },
+        {
+          "hyp_idx": 293,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.953,
+          "conf_mean": 0.952558,
+          "conf_last": 0.952558,
+          "conf_first": 0.952558
+        },
+        {
+          "hyp_idx": 294,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.961,
+          "conf_mean": 0.961497,
+          "conf_last": 0.961497,
+          "conf_first": 0.961497
+        },
+        {
+          "hyp_idx": 295,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.966,
+          "conf_mean": 0.965955,
+          "conf_last": 0.965955,
+          "conf_first": 0.965955
+        },
+        {
+          "hyp_idx": 296,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.961,
+          "conf_mean": 0.9611,
+          "conf_last": 0.9611,
+          "conf_first": 0.9611
+        },
+        {
+          "hyp_idx": 297,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.952,
+          "conf_mean": 0.952392,
+          "conf_last": 0.952392,
+          "conf_first": 0.952392
+        },
+        {
+          "hyp_idx": 298,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.964955,
+          "conf_last": 0.964955,
+          "conf_first": 0.964955
+        },
+        {
+          "hyp_idx": 299,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.976167,
+          "conf_last": 0.976167,
+          "conf_first": 0.976167
+        },
+        {
+          "hyp_idx": 300,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.978,
+          "conf_mean": 0.977871,
+          "conf_last": 0.977871,
+          "conf_first": 0.977871
+        },
+        {
+          "hyp_idx": 301,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.973,
+          "conf_mean": 0.973315,
+          "conf_last": 0.973315,
+          "conf_first": 0.973315
+        },
+        {
+          "hyp_idx": 302,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.975,
+          "conf_mean": 0.974995,
+          "conf_last": 0.974995,
+          "conf_first": 0.974995
+        },
+        {
+          "hyp_idx": 303,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.978,
+          "conf_mean": 0.977649,
+          "conf_last": 0.977649,
+          "conf_first": 0.977649
+        },
+        {
+          "hyp_idx": 304,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.97,
+          "conf_mean": 0.969899,
+          "conf_last": 0.969899,
+          "conf_first": 0.969899
+        },
+        {
+          "hyp_idx": 305,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.955,
+          "conf_mean": 0.954807,
+          "conf_last": 0.954807,
+          "conf_first": 0.954807
+        },
+        {
+          "hyp_idx": 306,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.946,
+          "conf_mean": 0.945921,
+          "conf_last": 0.945921,
+          "conf_first": 0.945921
+        },
+        {
+          "hyp_idx": 307,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.959,
+          "conf_mean": 0.958585,
+          "conf_last": 0.958585,
+          "conf_first": 0.958585
+        },
+        {
+          "hyp_idx": 308,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.941,
+          "conf_mean": 0.940565,
+          "conf_last": 0.940565,
+          "conf_first": 0.940565
+        },
+        {
+          "hyp_idx": 309,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.948,
+          "conf_mean": 0.94817,
+          "conf_last": 0.94817,
+          "conf_first": 0.94817
+        },
+        {
+          "hyp_idx": 310,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.818,
+          "conf_mean": 0.818331,
+          "conf_last": 0.818331,
+          "conf_first": 0.818331
+        },
+        {
+          "hyp_idx": 311,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.978,
+          "conf_mean": 0.977678,
+          "conf_last": 0.977678,
+          "conf_first": 0.977678
+        },
+        {
+          "hyp_idx": 312,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.973,
+          "conf_mean": 0.973419,
+          "conf_last": 0.973419,
+          "conf_first": 0.973419
+        },
+        {
+          "hyp_idx": 313,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.958,
+          "conf_mean": 0.958178,
+          "conf_last": 0.958178,
+          "conf_first": 0.958178
+        },
+        {
+          "hyp_idx": 314,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.938,
+          "conf_mean": 0.938401,
+          "conf_last": 0.938401,
+          "conf_first": 0.938401
+        },
+        {
+          "hyp_idx": 315,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.932,
+          "conf_mean": 0.931851,
+          "conf_last": 0.931851,
+          "conf_first": 0.931851
+        },
+        {
+          "hyp_idx": 316,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.945,
+          "conf_mean": 0.9452,
+          "conf_last": 0.9452,
+          "conf_first": 0.9452
+        },
+        {
+          "hyp_idx": 317,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.95,
+          "conf_mean": 0.949611,
+          "conf_last": 0.949611,
+          "conf_first": 0.949611
+        },
+        {
+          "hyp_idx": 318,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.955,
+          "conf_mean": 0.955287,
+          "conf_last": 0.955287,
+          "conf_first": 0.955287
+        },
+        {
+          "hyp_idx": 319,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.973,
+          "conf_mean": 0.972565,
+          "conf_last": 0.972565,
+          "conf_first": 0.972565
+        },
+        {
+          "hyp_idx": 320,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.982,
+          "conf_mean": 0.981553,
+          "conf_last": 0.981553,
+          "conf_first": 0.981553
+        },
+        {
+          "hyp_idx": 321,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.975,
+          "conf_mean": 0.975117,
+          "conf_last": 0.975117,
+          "conf_first": 0.975117
+        },
+        {
+          "hyp_idx": 322,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.976145,
+          "conf_last": 0.976145,
+          "conf_first": 0.976145
+        },
+        {
+          "hyp_idx": 323,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.986,
+          "conf_mean": 0.985835,
+          "conf_last": 0.985835,
+          "conf_first": 0.985835
+        },
+        {
+          "hyp_idx": 324,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.981,
+          "conf_mean": 0.980756,
+          "conf_last": 0.980756,
+          "conf_first": 0.980756
+        },
+        {
+          "hyp_idx": 325,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.978,
+          "conf_mean": 0.978069,
+          "conf_last": 0.978069,
+          "conf_first": 0.978069
+        },
+        {
+          "hyp_idx": 326,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.969,
+          "conf_mean": 0.968723,
+          "conf_last": 0.968723,
+          "conf_first": 0.968723
+        },
+        {
+          "hyp_idx": 327,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.973,
+          "conf_mean": 0.972902,
+          "conf_last": 0.972902,
+          "conf_first": 0.972902
+        },
+        {
+          "hyp_idx": 328,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.959,
+          "conf_mean": 0.958892,
+          "conf_last": 0.958892,
+          "conf_first": 0.958892
+        },
+        {
+          "hyp_idx": 329,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.967,
+          "conf_mean": 0.966756,
+          "conf_last": 0.966756,
+          "conf_first": 0.966756
+        },
+        {
+          "hyp_idx": 330,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.965011,
+          "conf_last": 0.965011,
+          "conf_first": 0.965011
+        },
+        {
+          "hyp_idx": 331,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.952,
+          "conf_mean": 0.951555,
+          "conf_last": 0.951555,
+          "conf_first": 0.951555
+        },
+        {
+          "hyp_idx": 332,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.965111,
+          "conf_last": 0.965111,
+          "conf_first": 0.965111
+        },
+        {
+          "hyp_idx": 333,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.961,
+          "conf_mean": 0.961021,
+          "conf_last": 0.961021,
+          "conf_first": 0.961021
+        },
+        {
+          "hyp_idx": 334,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.97,
+          "conf_mean": 0.970067,
+          "conf_last": 0.970067,
+          "conf_first": 0.970067
+        },
+        {
+          "hyp_idx": 335,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.964561,
+          "conf_last": 0.964561,
+          "conf_first": 0.964561
+        },
+        {
+          "hyp_idx": 336,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.97,
+          "conf_mean": 0.969511,
+          "conf_last": 0.969511,
+          "conf_first": 0.969511
+        },
+        {
+          "hyp_idx": 337,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.977,
+          "conf_mean": 0.976968,
+          "conf_last": 0.976968,
+          "conf_first": 0.976968
+        },
+        {
+          "hyp_idx": 338,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.958,
+          "conf_mean": 0.958186,
+          "conf_last": 0.958186,
+          "conf_first": 0.958186
+        },
+        {
+          "hyp_idx": 339,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.958,
+          "conf_mean": 0.958157,
+          "conf_last": 0.958157,
+          "conf_first": 0.958157
+        },
+        {
+          "hyp_idx": 340,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.944,
+          "conf_mean": 0.944155,
+          "conf_last": 0.944155,
+          "conf_first": 0.944155
+        },
+        {
+          "hyp_idx": 341,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.936,
+          "conf_mean": 0.935794,
+          "conf_last": 0.935794,
+          "conf_first": 0.935794
+        },
+        {
+          "hyp_idx": 342,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.936,
+          "conf_mean": 0.936397,
+          "conf_last": 0.936397,
+          "conf_first": 0.936397
+        },
+        {
+          "hyp_idx": 343,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.943,
+          "conf_mean": 0.942944,
+          "conf_last": 0.942944,
+          "conf_first": 0.942944
+        },
+        {
+          "hyp_idx": 344,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.947,
+          "conf_mean": 0.946782,
+          "conf_last": 0.946782,
+          "conf_first": 0.946782
+        },
+        {
+          "hyp_idx": 345,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.941,
+          "conf_mean": 0.940813,
+          "conf_last": 0.940813,
+          "conf_first": 0.940813
+        },
+        {
+          "hyp_idx": 346,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.953,
+          "conf_mean": 0.9532,
+          "conf_last": 0.9532,
+          "conf_first": 0.9532
+        },
+        {
+          "hyp_idx": 347,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.964996,
+          "conf_last": 0.964996,
+          "conf_first": 0.964996
+        },
+        {
+          "hyp_idx": 348,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.959,
+          "conf_mean": 0.959281,
+          "conf_last": 0.959281,
+          "conf_first": 0.959281
+        },
+        {
+          "hyp_idx": 349,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.955,
+          "conf_mean": 0.95486,
+          "conf_last": 0.95486,
+          "conf_first": 0.95486
+        },
+        {
+          "hyp_idx": 350,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.966,
+          "conf_mean": 0.96611,
+          "conf_last": 0.96611,
+          "conf_first": 0.96611
+        },
+        {
+          "hyp_idx": 351,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.961,
+          "conf_mean": 0.961437,
+          "conf_last": 0.961437,
+          "conf_first": 0.961437
+        },
+        {
+          "hyp_idx": 352,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.96,
+          "conf_mean": 0.959642,
+          "conf_last": 0.959642,
+          "conf_first": 0.959642
+        },
+        {
+          "hyp_idx": 353,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.936,
+          "conf_mean": 0.936223,
+          "conf_last": 0.936223,
+          "conf_first": 0.936223
+        },
+        {
+          "hyp_idx": 354,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.962,
+          "conf_mean": 0.962352,
+          "conf_last": 0.962352,
+          "conf_first": 0.962352
+        },
+        {
+          "hyp_idx": 355,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.965003,
+          "conf_last": 0.965003,
+          "conf_first": 0.965003
+        },
+        {
+          "hyp_idx": 356,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.97,
+          "conf_mean": 0.970066,
+          "conf_last": 0.970066,
+          "conf_first": 0.970066
+        },
+        {
+          "hyp_idx": 357,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.972,
+          "conf_mean": 0.972088,
+          "conf_last": 0.972088,
+          "conf_first": 0.972088
+        },
+        {
+          "hyp_idx": 358,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.97,
+          "conf_mean": 0.969534,
+          "conf_last": 0.969534,
+          "conf_first": 0.969534
+        },
+        {
+          "hyp_idx": 359,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.97,
+          "conf_mean": 0.970232,
+          "conf_last": 0.970232,
+          "conf_first": 0.970232
+        },
+        {
+          "hyp_idx": 360,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.967,
+          "conf_mean": 0.966883,
+          "conf_last": 0.966883,
+          "conf_first": 0.966883
+        },
+        {
+          "hyp_idx": 361,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.964934,
+          "conf_last": 0.964934,
+          "conf_first": 0.964934
+        },
+        {
+          "hyp_idx": 362,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.937,
+          "conf_mean": 0.936775,
+          "conf_last": 0.936775,
+          "conf_first": 0.936775
+        },
+        {
+          "hyp_idx": 363,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.926,
+          "conf_mean": 0.926254,
+          "conf_last": 0.926254,
+          "conf_first": 0.926254
+        },
+        {
+          "hyp_idx": 364,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.943,
+          "conf_mean": 0.942934,
+          "conf_last": 0.942934,
+          "conf_first": 0.942934
+        },
+        {
+          "hyp_idx": 365,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.956,
+          "conf_mean": 0.956348,
+          "conf_last": 0.956348,
+          "conf_first": 0.956348
+        },
+        {
+          "hyp_idx": 366,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.955,
+          "conf_mean": 0.954887,
+          "conf_last": 0.954887,
+          "conf_first": 0.954887
+        },
+        {
+          "hyp_idx": 367,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.962,
+          "conf_mean": 0.962316,
+          "conf_last": 0.962316,
+          "conf_first": 0.962316
+        },
+        {
+          "hyp_idx": 368,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.959,
+          "conf_mean": 0.958668,
+          "conf_last": 0.958668,
+          "conf_first": 0.958668
+        },
+        {
+          "hyp_idx": 369,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.95,
+          "conf_mean": 0.949875,
+          "conf_last": 0.949875,
+          "conf_first": 0.949875
+        },
+        {
+          "hyp_idx": 370,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.95,
+          "conf_mean": 0.950309,
+          "conf_last": 0.950309,
+          "conf_first": 0.950309
+        },
+        {
+          "hyp_idx": 371,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.95,
+          "conf_mean": 0.950119,
+          "conf_last": 0.950119,
+          "conf_first": 0.950119
+        },
+        {
+          "hyp_idx": 372,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.954,
+          "conf_mean": 0.954252,
+          "conf_last": 0.954252,
+          "conf_first": 0.954252
+        },
+        {
+          "hyp_idx": 373,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.955,
+          "conf_mean": 0.955123,
+          "conf_last": 0.955123,
+          "conf_first": 0.955123
+        },
+        {
+          "hyp_idx": 374,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.956,
+          "conf_mean": 0.956465,
+          "conf_last": 0.956465,
+          "conf_first": 0.956465
+        },
+        {
+          "hyp_idx": 375,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.956,
+          "conf_mean": 0.95619,
+          "conf_last": 0.95619,
+          "conf_first": 0.95619
+        },
+        {
+          "hyp_idx": 376,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.963,
+          "conf_mean": 0.963326,
+          "conf_last": 0.963326,
+          "conf_first": 0.963326
+        },
+        {
+          "hyp_idx": 377,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.967,
+          "conf_mean": 0.966796,
+          "conf_last": 0.966796,
+          "conf_first": 0.966796
+        },
+        {
+          "hyp_idx": 378,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.966,
+          "conf_mean": 0.966187,
+          "conf_last": 0.966187,
+          "conf_first": 0.966187
+        },
+        {
+          "hyp_idx": 379,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.974,
+          "conf_mean": 0.974221,
+          "conf_last": 0.974221,
+          "conf_first": 0.974221
+        },
+        {
+          "hyp_idx": 380,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.968,
+          "conf_mean": 0.968487,
+          "conf_last": 0.968487,
+          "conf_first": 0.968487
+        },
+        {
+          "hyp_idx": 381,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.967,
+          "conf_mean": 0.966762,
+          "conf_last": 0.966762,
+          "conf_first": 0.966762
+        },
+        {
+          "hyp_idx": 382,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.959,
+          "conf_mean": 0.959134,
+          "conf_last": 0.959134,
+          "conf_first": 0.959134
+        },
+        {
+          "hyp_idx": 383,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.968,
+          "conf_mean": 0.968279,
+          "conf_last": 0.968279,
+          "conf_first": 0.968279
+        },
+        {
+          "hyp_idx": 384,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.971,
+          "conf_mean": 0.970607,
+          "conf_last": 0.970607,
+          "conf_first": 0.970607
+        },
+        {
+          "hyp_idx": 385,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.973,
+          "conf_mean": 0.972737,
+          "conf_last": 0.972737,
+          "conf_first": 0.972737
+        },
+        {
+          "hyp_idx": 386,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.968,
+          "conf_mean": 0.967564,
+          "conf_last": 0.967564,
+          "conf_first": 0.967564
+        },
+        {
+          "hyp_idx": 387,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.974,
+          "conf_mean": 0.974485,
+          "conf_last": 0.974485,
+          "conf_first": 0.974485
+        },
+        {
+          "hyp_idx": 388,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.967,
+          "conf_mean": 0.967342,
+          "conf_last": 0.967342,
+          "conf_first": 0.967342
+        },
+        {
+          "hyp_idx": 389,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.976,
+          "conf_mean": 0.975991,
+          "conf_last": 0.975991,
+          "conf_first": 0.975991
+        },
+        {
+          "hyp_idx": 390,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.974,
+          "conf_mean": 0.974197,
+          "conf_last": 0.974197,
+          "conf_first": 0.974197
+        },
+        {
+          "hyp_idx": 391,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.965,
+          "conf_mean": 0.965375,
+          "conf_last": 0.965375,
+          "conf_first": 0.965375
+        },
+        {
+          "hyp_idx": 392,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.96,
+          "conf_mean": 0.959617,
+          "conf_last": 0.959617,
+          "conf_first": 0.959617
+        },
+        {
+          "hyp_idx": 393,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.966,
+          "conf_mean": 0.966352,
+          "conf_last": 0.966352,
+          "conf_first": 0.966352
+        },
+        {
+          "hyp_idx": 394,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.966,
+          "conf_mean": 0.965883,
+          "conf_last": 0.965883,
+          "conf_first": 0.965883
+        },
+        {
+          "hyp_idx": 395,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.959,
+          "conf_mean": 0.958608,
+          "conf_last": 0.958608,
+          "conf_first": 0.958608
+        },
+        {
+          "hyp_idx": 396,
+          "text": "Yes.",
+          "norm": "yes",
+          "n_subtokens": 1,
+          "confidence": 0.929,
+          "conf_mean": 0.929428,
+          "conf_last": 0.929428,
+          "conf_first": 0.929428
+        }
+      ]
+    }
+  ],
+  "notes": {
+    "type": "reconstructed",
+    "missing_fields": [
+      "segment timestamps",
+      "word timestamps",
+      "token ids",
+      "token-level logprob arrays"
+    ],
+    "purpose": "text-level and word-level confidence comparison against reference TextGrid"
+  }
+}

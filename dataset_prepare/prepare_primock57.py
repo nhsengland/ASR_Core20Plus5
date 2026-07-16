@@ -85,6 +85,68 @@ def get_clinician_sessions(primock_dir):
     clinician_2_checklist = [format_to_tag(x) for x in c2_raw]
     return clinician_1_checklist, clinician_2_checklist
 
+def clean_transcript_from_textgrid(tg_path, d_configs):
+    """Channel-specific reference label from a single TextGrid."""
+    from MC_extraction import reference_segments_from_textgrid
+
+    segments = reference_segments_from_textgrid(Path(tg_path))
+    if not segments:
+        return ""
+    return " ".join(ds.pre_process_transcript(seg, d_configs) for seg in segments)
+
+
+def segments_from_textgrid(tg_path):
+    from MC_extraction import reference_segments_from_textgrid
+
+    return reference_segments_from_textgrid(Path(tg_path))
+
+
+def build_channel_manifest(primock_dir, esl_dict, channel: str):
+    """Per-channel WAV + TextGrid rows (no SoX mixed audio)."""
+    audio_dir = os.path.join(primock_dir, "audio")
+    tg_dir = os.path.join(primock_dir, "transcripts")
+    tags = sorted(
+        {
+            p.replace("_patient.TextGrid", "").replace("_doctor.TextGrid", "")
+            for p in os.listdir(tg_dir)
+            if p.endswith(".TextGrid")
+        }
+    )
+    clinician_1_checklist, clinician_2_checklist = get_clinician_sessions(primock_dir)
+    ch_list = ["patient", "doctor"] if channel == "both" else [channel]
+    data = []
+    for tag in tags:
+        if tag not in esl_dict:
+            print(f"Warning: {tag} missing from primock_esl.yaml — skipping")
+            continue
+        for ch in ch_list:
+            wav = os.path.join(audio_dir, f"{tag}_{ch}.wav")
+            tg = os.path.join(tg_dir, f"{tag}_{ch}.TextGrid")
+            if not os.path.exists(wav) or not os.path.exists(tg):
+                print(f"Incomplete channel row for: {tag}/{ch}")
+                continue
+            if tag in clinician_1_checklist:
+                clinician = "clinician_1"
+            elif tag in clinician_2_checklist:
+                clinician = "clinician_2"
+            else:
+                clinician = "not found"
+            esl_num = esl_dict[tag][-1]
+            esl = "esl" if esl_num == 1 else "en"
+            row = {
+                "consultation_id": tag,
+                "channel": ch,
+                "audio": wav,
+                "textgrid": tg,
+                "doctor_textgrid": os.path.join(tg_dir, f"{tag}_doctor.TextGrid"),
+                "patient_textgrid": os.path.join(tg_dir, f"{tag}_patient.TextGrid"),
+                "clinician": clinician,
+                "accent": esl,
+            }
+            data.append(row)
+    return pd.DataFrame(data)
+
+
 def mix_primock_audio(primock_dir, esl_dict):
     data = []
     new_wd = os.path.join(primock_dir, 'scripts')
@@ -134,7 +196,7 @@ def mix_primock_audio(primock_dir, esl_dict):
 	# patient_textgrid
 
 
-def main(dataset_dir, config_path, dict_path, output_dir):
+def main(dataset_dir, config_path, dict_path, output_dir, channel="both"):
     # files were annotated as esl or en as this metadata does not exist in the dataset, these labels are included in the below dict and added to  the manifest metadata
     esl_dict = ds.load_yaml(dict_path)
     configs = ds.load_yaml(config_path)
@@ -143,11 +205,23 @@ def main(dataset_dir, config_path, dict_path, output_dir):
     os.makedirs(OUT, exist_ok=True)
     primock_dir = os.path.join(dataset_dir,'PriMock57')
     check_primock57(primock_dir, output_dir)
-    df = mix_primock_audio(primock_dir, esl_dict)
+    channel = (channel or "both").lower()
+    if channel == "mixed":
+        df = mix_primock_audio(primock_dir, esl_dict)
+    else:
+        if channel not in {"patient", "doctor", "both"}:
+            raise SystemExit(f"invalid --channel {channel!r}; use patient|doctor|both|mixed")
+        df = build_channel_manifest(primock_dir, esl_dict, channel)
     print('Pre-processing transcripts...')
     # Turn-bounded segments for segment-aware NER; flat label for WER (unchanged join).
-    df['label_segments'] = df['transcript_file'].progress_apply(primock_transcript_segments)
-    df['label'] = df['transcript_file'].progress_apply(clean_transcript_primock, d_configs=d_configs)
+    if "textgrid" in df.columns:
+        df['label_segments'] = df['textgrid'].progress_apply(segments_from_textgrid)
+        df['label'] = df['textgrid'].progress_apply(
+            clean_transcript_from_textgrid, d_configs=d_configs
+        )
+    else:
+        df['label_segments'] = df['transcript_file'].progress_apply(primock_transcript_segments)
+        df['label'] = df['transcript_file'].progress_apply(clean_transcript_primock, d_configs=d_configs)
     Processor = ds.Audio_Processor(
         df,
         OUT,
@@ -165,8 +239,15 @@ if __name__ == "__main__":
     parser.add_argument("--config_path", type=str, default="./configs.yaml", help="where the config.yaml is saved") 
     parser.add_argument("--dict_path", type=str, default="./primock_esl.yaml", help="where the esl .json is saved") 
     parser.add_argument("--output_dir", type=str, help="output directory") 
+    parser.add_argument(
+        "--channel",
+        type=str,
+        default="both",
+        choices=["patient", "doctor", "both", "mixed"],
+        help="patient|doctor|both = per-channel WAVs; mixed = Wing SoX doctor+patient mix",
+    )
 
 
     args = parser.parse_args()
 
-    main(args.dataset_dir, args.config_path, args.dict_path, args.output_dir)
+    main(args.dataset_dir, args.config_path, args.dict_path, args.output_dir, channel=args.channel)

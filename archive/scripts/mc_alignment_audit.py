@@ -2,13 +2,11 @@
 """
 Audit MC-token alignment errors for a doctor-channel Q1 run.
 
-The MC token sequence construction mirrors run_q1_pipeline.compute_wer_summary:
-  - reference MC tokens come from each reference row where is_medical is true,
-    using (med_term or norm), lowercased, with spaces inside terms replaced by
-    underscores after comma splitting;
-  - hypothesis MC tokens come from the full-reference/full-hypothesis alignment:
-    for each medical reference row with an aligned hypothesis word, append that
-    hypothesis row's norm.
+The MC token sequence construction mirrors the *pre-fix-1* asymmetric path in
+run_q1_pipeline.compute_wer_summary (alignment-based hypothesis tokens vs entity
+terms on the reference). After Fix 1, wer_summary.csv MC-WER uses symmetric
+flat extraction on both sides; this audit still diagnoses alignment-level
+substitution/deletion patterns under the old token pairing.
 
 The script reads existing per-consultation CSVs only. It writes the audit CSV to
 stdout by default, or to a new file when --out-csv is provided.

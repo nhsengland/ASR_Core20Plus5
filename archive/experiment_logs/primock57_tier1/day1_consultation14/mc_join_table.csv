@@ -1,0 +1,12 @@
+consultation_id,reference_word,hypothesis_word,CUI,is_correct,conf_mean,conf_last,conf_first,alignment_type,med_term,concept_id
+day1_consultation14,diabetes.,break.,,false,0.996267,0.996267,0.996267,sub,diabetes,day1_consultation14::c1
+day1_consultation14,blood,break.,,false,0.996111,0.996111,0.996111,sub,blood pressure,day1_consultation14::c2
+day1_consultation14,pressure.,I'm,,false,0.949871,0.980867,0.919854,sub,blood pressure,day1_consultation14::c2
+day1_consultation14,Metformin,take,,false,0.993416,0.993416,0.993416,sub,metformin,day1_consultation14::c3
+day1_consultation14,diabetes.,I'm,,false,0.937473,0.979751,0.897019,sub,diabetes,day1_consultation14::c4
+day1_consultation14,blood,break.,,false,0.996028,0.996028,0.996028,sub,blood pressure,day1_consultation14::c5
+day1_consultation14,pressure.,I'm,,false,0.944148,0.982072,0.907688,sub,blood pressure,day1_consultation14::c5
+day1_consultation14,diabetes.,break.,,false,0.996017,0.996017,0.996017,sub,diabetes,day1_consultation14::c6
+day1_consultation14,blood,break.,,false,0.997631,0.997631,0.997631,sub,blood pressure,day1_consultation14::c7
+day1_consultation14,pressure.,I'm,,false,0.934483,0.98296,0.888397,sub,blood pressure,day1_consultation14::c7
+day1_consultation14,"medication,",to,,false,0.998927,0.998927,0.998927,sub,medication,day1_consultation14::c8

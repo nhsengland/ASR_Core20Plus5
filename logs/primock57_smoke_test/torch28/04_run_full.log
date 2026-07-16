@@ -1,0 +1,33 @@
+=== PriMock57 smoke test (single consultation, single channel) ===
+Consultation: day1_consultation01
+Audio source: /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/primock57/audio/day1_consultation01_doctor.wav
+TextGrid source: /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/primock57/transcripts/day1_consultation01_doctor.TextGrid
+Slice: first 60 seconds
+Model: openai/whisper-medium
+Trimmed audio: /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/day1_consultation01_doctor_first60s.wav (60.00s of 457.92s, sr=16000)
+Reference transcript written: /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/day1_consultation01_doctor_first60s_reference.txt (632 chars, 6 intervals)
+Loading openai/whisper-medium on device=cpu, dtype=torch.float32
+Loading weights:   0%|          | 0/947 [00:00<?, ?it/s]Loading weights: 100%|██████████| 947/947 [00:00<00:00, 11157.73it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Using `chunk_length_s` is very experimental with seq2seq models. The results will not necessarily be entirely accurate and will have caveats. More information: https://github.com/huggingface/transformers/pull/20104. Ignore this warning with pipeline(..., ignore_warning=True). To use Whisper for long-form transcription, use rather the model's `generate` method directly as the model relies on it's own chunking mechanism (cf. Whisper original paper, section 3.8. Long-form Transcription).
+[transformers] A custom logits processor of type <class 'transformers.generation.logits_process.SuppressTokensLogitsProcessor'> has been passed to `.generate()`, but it was also created in `.generate()`, given its parameterization. The custom <class 'transformers.generation.logits_process.SuppressTokensLogitsProcessor'> will take precedence. Please check the docstring of <class 'transformers.generation.logits_process.SuppressTokensLogitsProcessor'> to see related `.generate()` flags.
+[transformers] A custom logits processor of type <class 'transformers.generation.logits_process.SuppressTokensAtBeginLogitsProcessor'> has been passed to `.generate()`, but it was also created in `.generate()`, given its parameterization. The custom <class 'transformers.generation.logits_process.SuppressTokensAtBeginLogitsProcessor'> will take precedence. Please check the docstring of <class 'transformers.generation.logits_process.SuppressTokensAtBeginLogitsProcessor'> to see related `.generate()` flags.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+Whisper-medium prediction written: /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/day1_consultation01_doctor_first60s_prediction.txt (455 chars; inference 36.5s)
+Manifest written: /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/manifest.csv
+Metrics written: /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/metrics.json
+{
+  "model": "openai/whisper-medium",
+  "slice_seconds": 60.0,
+  "duration_trimmed_s": 60.0,
+  "inference_time_s": 36.48827624320984,
+  "rtf": 0.6081379373868306,
+  "wer_raw": 0.45217391304347826,
+  "cer_raw": 0.3212025316455696,
+  "wer_normalised": 0.25892857142857145,
+  "cer_normalised": 0.2354014598540146,
+  "ref_word_count_raw": 115,
+  "pred_word_count_raw": 89,
+  "ref_word_count_normalised": 112,
+  "pred_word_count_normalised": 89
+}

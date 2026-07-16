@@ -1,0 +1,22 @@
+ NeMo-text-processing :: INFO     :: Creating ClassifyFst grammars.
+ NeMo-text-processing :: INFO     :: Creating ClassifyFst grammars.
+======================================================================
+Stage 2 NeMo / pynini local restoration test
+======================================================================
+Python: 3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 17:06:34) [Clang 19.1.7 ]
+pynini       : OK (2.1.6.post1)
+nemo_text_processing : OK (unknown)
+
+--- Building Normalizer / InverseNormalizer (Wing's pair) ---
+Imported InverseNormalizer + Normalizer in 1.54s
+Built in 11.16s
+
+--- Forward normalisation (text -> spoken form) via Normalizer ---
+input  reference : 'Patient takes 5 mg aspirin.'
+output            : 'Patient takes five milligrams aspirin.'  (0.01s)
+
+--- Inverse text normalisation (spoken -> written) via InverseNormalizer ---
+input  hypothesis: 'patient takes five milligram aspirin'
+output            : 'patient takes 5 mg aspirin'  (0.01s)
+
+All steps completed successfully.

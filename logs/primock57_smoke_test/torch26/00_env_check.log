@@ -1,0 +1,4 @@
+torch 2.6.0 | audio 2.6.0 | vision 0.21.0
+transformers 5.8.0
+librosa 0.11.0 | pandas 2.3.3 | jiwer OK True
+cuda False | mps True

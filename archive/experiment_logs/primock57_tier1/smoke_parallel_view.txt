@@ -1,0 +1,71 @@
+Parallel View — medical concept smoke rows
+Source: /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_tier1/mc_join_master.csv
+
+Row 01 | diabetes. -> break. | is_correct=false | conf_mean=0.996267 | consultation=day1_consultation14
+REF CONTEXT: "arms, my legs, like just everywhere basically. Yeah, pretty much. Am I normally what? Uh, well I have type two diabetes. And I have quite high blood pressure. Um I take Metformin for the diabetes. And I take Lisinopril for the"
+HYP CONTEXT: "thought everything would be fine. But then the cough just stopped going. Yeah, I think I'm going to take a break. With my what? Oh, no, no, no, that's fine. Yeah, I drank loads of water when I started having the"
+
+Row 02 | blood -> break. | is_correct=false | conf_mean=0.996111 | consultation=day1_consultation14
+REF CONTEXT: "basically. Yeah, pretty much. Am I normally what? Uh, well I have type two diabetes. And I have quite high blood pressure. Um I take Metformin for the diabetes. And I take Lisinopril for the high blood pressure. No. No allergies."
+HYP CONTEXT: "having the diarrhea. Now that it stopped, I just went back to normal. Okay. So, I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going"
+
+Row 03 | pressure. -> I'm | is_correct=false | conf_mean=0.949871 | consultation=day1_consultation14
+REF CONTEXT: "Yeah, pretty much. Am I normally what? Uh, well I have type two diabetes. And I have quite high blood pressure. Um I take Metformin for the diabetes. And I take Lisinopril for the high blood pressure. No. No allergies. Uh"
+HYP CONTEXT: "Hello? Yeah, my name is April and I'm 50. Well I've just been having this like cough for quite a few days and my nose is running. It's"
+
+Row 04 | Metformin -> take | is_correct=false | conf_mean=0.993416 | consultation=day1_consultation14
+REF CONTEXT: "I normally what? Uh, well I have type two diabetes. And I have quite high blood pressure. Um I take Metformin for the diabetes. And I take Lisinopril for the high blood pressure. No. No allergies. Uh my dad also has"
+HYP CONTEXT: "So I thought everything would be fine. But then the cough just stopped going. Yeah, I think I'm going to take a break. With my what? Oh, no, no, no, that's fine. Yeah, I drank loads of water when I started"
+
+Row 05 | diabetes. -> I'm | is_correct=false | conf_mean=0.937473 | consultation=day1_consultation14
+REF CONTEXT: "Uh, well I have type two diabetes. And I have quite high blood pressure. Um I take Metformin for the diabetes. And I take Lisinopril for the high blood pressure. No. No allergies. Uh my dad also has type two diabetes."
+HYP CONTEXT: "Not really. Not pain, not pain on the ears. I don't think so. Like, I guess like it's labored when I'm coughing. And I can't breathe, but like not, yeah, I don't think so. Not really. I don't feel breathless. No,"
+
+Row 06 | blood -> break. | is_correct=false | conf_mean=0.996028 | consultation=day1_consultation14
+REF CONTEXT: "I have quite high blood pressure. Um I take Metformin for the diabetes. And I take Lisinopril for the high blood pressure. No. No allergies. Uh my dad also has type two diabetes. But I think that's it. I just regularly"
+HYP CONTEXT: "stopped, I just went back to normal. Okay. So, I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going"
+
+Row 07 | pressure. -> I'm | is_correct=false | conf_mean=0.944148 | consultation=day1_consultation14
+REF CONTEXT: "have quite high blood pressure. Um I take Metformin for the diabetes. And I take Lisinopril for the high blood pressure. No. No allergies. Uh my dad also has type two diabetes. But I think that's it. I just regularly go"
+HYP CONTEXT: "but not, not anything special with my chest. No, not that either. I've been having like, like shivers, even when I'm in, when I'm in bed. You know, like when you, when you go to sleep and you feel like I"
+
+Row 08 | diabetes. -> break. | is_correct=false | conf_mean=0.996017 | consultation=day1_consultation14
+REF CONTEXT: "diabetes. And I take Lisinopril for the high blood pressure. No. No allergies. Uh my dad also has type two diabetes. But I think that's it. I just regularly go see a doctor. Um, that just checks up on it. Same"
+HYP CONTEXT: "normal. Okay. So, I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going"
+
+Row 09 | blood -> break. | is_correct=false | conf_mean=0.997631 | consultation=day1_consultation14
+REF CONTEXT: "that's it. I just regularly go see a doctor. Um, that just checks up on it. Same with the high blood pressure. Like I, I have it under control. And since I've started taking this medication, I've just been like regularly"
+HYP CONTEXT: "take a break. I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going to take a break. I'm going"
+
+Row 10 | pressure. -> I'm | is_correct=false | conf_mean=0.934483 | consultation=day1_consultation14
+REF CONTEXT: "it. I just regularly go see a doctor. Um, that just checks up on it. Same with the high blood pressure. Like I, I have it under control. And since I've started taking this medication, I've just been like regularly checking"
+HYP CONTEXT: "anything special with my chest. No, not that either. I've been having like, like shivers, even when I'm in, when I'm in bed. You know, like when you, when you go to sleep and you feel like I should be warm,"
+
+Row 11 | medication, -> to | is_correct=false | conf_mean=0.998927 | consultation=day1_consultation14
+REF CONTEXT: "it. Same with the high blood pressure. Like I, I have it under control. And since I've started taking this medication, I've just been like regularly checking that it, it's under control. Uh just, it's just me and my partner. Yeah"
+HYP CONTEXT: "having like, like shivers, even when I'm in, when I'm in bed. You know, like when you, when you go to sleep and you feel like I should be warm, but I'm still, still, you know, shivering a little bit. But"
+
+Row 12 | diabetes -> Yes. | is_correct=false | conf_mean=0.955682 | consultation=day2_consultation09
+REF CONTEXT: "be able to call the ambulance for me? OK. OK. OK. Thank you. . Um. I have, uh, type two diabetes and, uh, high blood pressure. Um, I'm taking Metformin losartan and Amlodipine. Um, only penicillin, I believe. Uh, my dad"
+HYP CONTEXT: "Hello there, good afternoon, this is Jack. Hi there. Yes, my name is Jack Armani, and my date of birth is 12 August 1958. Yes, I am. Hi, so I"
+
+Row 13 | blood -> Yes. | is_correct=false | conf_mean=0.965955 | consultation=day2_consultation09
+REF CONTEXT: "the ambulance for me? OK. OK. OK. Thank you. . Um. I have, uh, type two diabetes and, uh, high blood pressure. Um, I'm taking Metformin losartan and Amlodipine. Um, only penicillin, I believe. Uh, my dad has got, um, heart"
+HYP CONTEXT: "this is Jack. Hi there. Yes, my name is Jack Armani, and my date of birth is 12 August 1958. Yes, I am. Hi, so I woke up this morning and... Hello? Yes. So I'm a bit worried because I woke"
+
+Row 14 | pressure. -> Yes. | is_correct=false | conf_mean=0.9611 | consultation=day2_consultation09
+REF CONTEXT: "ambulance for me? OK. OK. OK. Thank you. . Um. I have, uh, type two diabetes and, uh, high blood pressure. Um, I'm taking Metformin losartan and Amlodipine. Um, only penicillin, I believe. Uh, my dad has got, um, heart disease."
+HYP CONTEXT: "my date of birth is 12 August 1958. Yes, I am. Hi, so I woke up this morning and... Hello? Yes. So I'm a bit worried because I woke up this morning about an hour ago. Yes. Yes. And I couldn't"
+
+Row 15 | Metformin -> Yes. | is_correct=false | conf_mean=0.977871 | consultation=day2_consultation09
+REF CONTEXT: "OK. OK. Thank you. . Um. I have, uh, type two diabetes and, uh, high blood pressure. Um, I'm taking Metformin losartan and Amlodipine. Um, only penicillin, I believe. Uh, my dad has got, um, heart disease. But, uh, but don't,"
+HYP CONTEXT: "this morning and... Hello? Yes. So I'm a bit worried because I woke up this morning about an hour ago. Yes. Yes. And I couldn't move my left arm anymore. Well, like, I feel no pain, but just can't move it."
+
+Row 16 | losartan -> Yes. | is_correct=false | conf_mean=0.973315 | consultation=day2_consultation09
+REF CONTEXT: "OK. Thank you. . Um. I have, uh, type two diabetes and, uh, high blood pressure. Um, I'm taking Metformin losartan and Amlodipine. Um, only penicillin, I believe. Uh, my dad has got, um, heart disease. But, uh, but don't, I"
+HYP CONTEXT: "morning and... Hello? Yes. So I'm a bit worried because I woke up this morning about an hour ago. Yes. Yes. And I couldn't move my left arm anymore. Well, like, I feel no pain, but just can't move it. Yes."
+
+Row 17 | Amlodipine. -> Yes. | is_correct=false | conf_mean=0.977649 | consultation=day2_consultation09
+REF CONTEXT: "you. . Um. I have, uh, type two diabetes and, uh, high blood pressure. Um, I'm taking Metformin losartan and Amlodipine. Um, only penicillin, I believe. Uh, my dad has got, um, heart disease. But, uh, but don't, I don't know"
+HYP CONTEXT: "Yes. And I couldn't move my left arm anymore. Well, like, I feel no pain, but just can't move it. Yes. No. No, it's really the first time. No, everything as usual. No. No. No, really. The arm feels fine, apart"
+

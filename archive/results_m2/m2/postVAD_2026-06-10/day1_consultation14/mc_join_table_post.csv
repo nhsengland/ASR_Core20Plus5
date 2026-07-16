@@ -1,0 +1,14 @@
+# combo=VAD(filter,threshold=0.3)+whisper(condition_on_previous_text=False,no_speech_threshold=0.6,compression_ratio_threshold=2.4,logprob_threshold=-1.0,temperature=0)
+# NOTE: word start timestamps are relative to VAD-filtered concatenated audio, not original wall-clock timeline.
+consultation_id,reference_word,hypothesis_word,is_correct,conf_mean,conf_last,conf_first,alignment_type,med_term
+day1_consultation14,diabetes.,diabetes,true,0.991054,0.991054,0.991054,match,diabetes
+day1_consultation14,blood,blood,true,0.998939,0.998939,0.998939,match,blood pressure
+day1_consultation14,pressure.,pressure.,true,0.998417,0.998417,0.998417,match,blood pressure
+day1_consultation14,Metformin,Metformin,true,0.835435,0.998115,0.585386,match,metformin
+day1_consultation14,diabetes.,diabetes,true,0.999279,0.999279,0.999279,match,diabetes
+day1_consultation14,blood,blood,true,0.997193,0.997193,0.997193,match,blood pressure
+day1_consultation14,pressure.,pressure.,true,0.996142,0.996142,0.996142,match,blood pressure
+day1_consultation14,diabetes.,"diabetes,",true,0.999447,0.999447,0.999447,match,diabetes
+day1_consultation14,blood,blood,true,0.999939,0.999939,0.999939,match,blood pressure
+day1_consultation14,pressure.,pressure.,true,0.999955,0.999955,0.999955,match,blood pressure
+day1_consultation14,"medication,","medication,",true,0.999918,0.999918,0.999918,match,medication

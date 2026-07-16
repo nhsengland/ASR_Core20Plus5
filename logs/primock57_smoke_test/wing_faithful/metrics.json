@@ -1,0 +1,34 @@
+{
+  "consultation": "day1_consultation01",
+  "channel": "doctor",
+  "model": "openai/whisper-medium",
+  "slice_seconds": 60.0,
+  "duration_trimmed_s": 60.0,
+  "inference_time_s": 51.570698976516724,
+  "rtf": 0.859511649608612,
+  "wing_normalisation_time_s": 0.15480899810791016,
+  "d_configs": {
+    "batch_size": 4,
+    "remove_dysfluencies": true,
+    "nemo_text_normalisation": {
+      "enabled": true,
+      "inverse": false
+    },
+    "remove_hyphen": false,
+    "lowercase": false,
+    "remove_punctuation": false,
+    "basictextnormalizer": true
+  },
+  "wer_raw": 0.45217391304347826,
+  "cer_raw": 0.3212025316455696,
+  "wer_wing": 0.26548672566371684,
+  "cer_wing": 0.2271062271062271,
+  "ref_word_count_raw": 115,
+  "pred_word_count_raw": 89,
+  "ref_word_count_wing": 113,
+  "pred_word_count_wing": 90,
+  "reference_raw": "Hello? Hi. Um, should we start? Yeah, okay. <UNSURE>Hello how</UNSURE> um. Good morning sir, how can I help you this morning? <UNIN/> Sorry to hear that. Um, and and when you say diarrhea, what'd you mean by diarrhea? Do you mean you're going to the toilet more often? Or are your stools more loose? <UNIN/> Okay. And how many times a day are you going, let's say, in the last couple of days? Six, seven times a day. And you <UNIN/> mention it's mainly watery. Have you noticed any other things, like blood in your stools? Okay. And you mentioned you've had some pain in your tummy as well. <UNIN/> Whereabouts is the pain, exactly?",
+  "reference_wing": "hello hi should we start yeah okay hello how good morning sir how can i help you this morning sorry to hear that and and when you say diarrhea what d you mean by diarrhea do you mean you re going to the toilet more often or are your stools more loose okay and how many times a day are you going let s say in the last couple of days six seven times a day and you mention it s mainly watery have you noticed any other things like blood in your stools okay and you mentioned you ve had some pain in your tummy as well whereabouts is the pain exactly ",
+  "prediction_raw": "Hello. Hi. Can we stop? Yeah, okay. Hello. Good morning, sir. How can I help you this morning? Sorry to hear that. And when you say diarrhea, what do you mean by diarrhea? Do you mean you go into the toilet more often or are your stools more loose? Okay and how many times a day are you going? Let's say the last couple of days, six, seven times a day. And you mentioned is mainly watery. Have you noticed any other things like blood in your stools? Okay.",
+  "prediction_wing": "hello hi can we stop yeah okay hello good morning sir how can i help you this morning sorry to hear that and when you say diarrhea what do you mean by diarrhea do you mean you go into the toilet more often or are your stools more loose okay and how many times a day are you going let s say the last couple of days six seven times a day and you mentioned is mainly watery have you noticed any other things like blood in your stools okay "
+}

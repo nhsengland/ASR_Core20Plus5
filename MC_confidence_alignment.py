@@ -75,7 +75,15 @@ def build_word_join(
     hyp_rows: list[dict],
     *,
     align_mode: str = "graded",
+    medical_only: bool = True,
 ) -> tuple[list[dict], dict[int, tuple[str, int | None]]]:
+    """Word-level MC-confidence join.
+
+    medical_only=True  — only medical reference words enter the join (MC path).
+    medical_only=False — every reference word enters (general all-word
+    confidence baseline, so MC-confidence AUROC can be compared against
+    confidence validity over the whole transcript).
+    """
     graded = align_mode != "flat"
     ref_norms = [r["norm"] for r in ref_rows]
     hyp_norms = [h["norm"] for h in hyp_rows]
@@ -86,7 +94,7 @@ def build_word_join(
     prev_key: tuple[str, str] | None = None
 
     for r in ref_rows:
-        if not _is_medical(r):
+        if medical_only and not _is_medical(r):
             continue
         term = (r.get("med_term") or "").strip().lower()
         cui = (r.get("CUI") or r.get("cui") or "").strip()
@@ -252,6 +260,93 @@ def write_csv(path: Path, fieldnames: list[str], rows: list[dict], headers: list
         w.writeheader()
         for r in rows:
             w.writerow({k: r.get(k, "") for k in fieldnames})
+
+
+ALIGN_DIFF_FIELDS = [
+    "consultation_id",
+    "concept_id",
+    "med_term",
+    "CUI",
+    "ref_word",
+    "ref_context",
+    "hyp_graded",
+    "conf_graded",
+    "hyp_graded_context",
+    "hyp_flat",
+    "conf_flat",
+    "hyp_flat_context",
+    "conf_delta",
+]
+
+
+def build_align_diff(
+    consultation_id: str,
+    ref_rows: list[dict],
+    hyp_rows: list[dict],
+    *,
+    window: int = 8,
+) -> list[dict]:
+    """Per-MC-word graded-vs-flat alignment diff (v2 amendment).
+
+    Runs the join once graded and once flat on the same ref/hyp, then emits a
+    row for each medical reference word whose aligned hypothesis word or its
+    confidence differs between the two aligners. ``window`` = ±N word context
+    (default 8). This turns the "severe→very" attribution issue into a table.
+    """
+    graded_join, _ = build_word_join(
+        consultation_id, ref_rows, hyp_rows, align_mode="graded"
+    )
+    flat_join, _ = build_word_join(
+        consultation_id, ref_rows, hyp_rows, align_mode="flat"
+    )
+    flat_by_ref = {m.get("_ref_idx"): m for m in flat_join}
+    ref_words = [r["word"] for r in ref_rows]
+    hyp_words = [h["word"] for h in hyp_rows]
+
+    def _conf(row: dict) -> float | None:
+        v = row.get("conf_mean", "")
+        if v in ("", None):
+            return None
+        try:
+            return float(v)
+        except (TypeError, ValueError):
+            return None
+
+    out: list[dict] = []
+    for g in graded_join:
+        ridx = g.get("_ref_idx")
+        f = flat_by_ref.get(ridx)
+        if f is None:
+            continue
+        g_hyp = g.get("hypothesis_word", "")
+        f_hyp = f.get("hypothesis_word", "")
+        g_conf = _conf(g)
+        f_conf = _conf(f)
+        if g_hyp == f_hyp and g_conf == f_conf:
+            continue
+        delta = (
+            round(f_conf - g_conf, 6)
+            if (g_conf is not None and f_conf is not None)
+            else ""
+        )
+        out.append(
+            {
+                "consultation_id": consultation_id,
+                "concept_id": g.get("concept_id", ""),
+                "med_term": g.get("med_term", ""),
+                "CUI": g.get("CUI", ""),
+                "ref_word": g.get("reference_word", ""),
+                "ref_context": _context(ref_words, ridx if isinstance(ridx, int) else None, window),
+                "hyp_graded": g_hyp,
+                "conf_graded": g.get("conf_mean", ""),
+                "hyp_graded_context": _context(hyp_words, g.get("_hyp_idx"), window),
+                "hyp_flat": f_hyp,
+                "conf_flat": f.get("conf_mean", ""),
+                "hyp_flat_context": _context(hyp_words, f.get("_hyp_idx"), window),
+                "conf_delta": delta,
+            }
+        )
+    return out
 
 
 def run_alignment_stack(

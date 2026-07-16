@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "model": "all-roberta-large-v1",
+  "text_basis": "Wing pre_process_transcript",
+  "torch26": {
+    "similarity": 0.945138692855835,
+    "distance": 0.05486130714416504
+  },
+  "torch28": {
+    "similarity": 0.945138692855835,
+    "distance": 0.05486130714416504
+  },
+  "delta_similarity": 0.0
+}

@@ -1,0 +1,7 @@
+{
+  "ok": false,
+  "stage": "import_scispacy_spacy",
+  "error_type": "ModuleNotFoundError",
+  "error_message": "No module named 'spacy'",
+  "traceback_tail": "Traceback (most recent call last):\n  File \"/Users/ziyuan/Documents/ASR_Core20Plus5/scripts/run_mc_wer_standalone.py\", line 96, in main\n    import spacy  # noqa: F401\nModuleNotFoundError: No module named 'spacy'\n"
+}

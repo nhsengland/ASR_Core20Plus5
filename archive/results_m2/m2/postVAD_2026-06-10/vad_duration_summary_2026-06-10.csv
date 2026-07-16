@@ -1,0 +1,3 @@
+consultation_id,pre_vad_sec,post_vad_sec,removed_sec,retained_frac,warning
+day2_consultation09,432.240,138.376,293.864,0.320,WARNING: VAD may be over-aggressive (<50% retained)
+day1_consultation14,604.680,249.812,354.868,0.413,WARNING: VAD may be over-aggressive (<50% retained)

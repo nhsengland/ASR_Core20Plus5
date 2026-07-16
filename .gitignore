@@ -4,3 +4,9 @@ pretrained_models/
 **/__pycache__/
 *.py[cod]
 *.class
+
+.venv310/
+.venv310-torch26/
+.conda_envs/
+.micromamba/
+.whisper_cache/

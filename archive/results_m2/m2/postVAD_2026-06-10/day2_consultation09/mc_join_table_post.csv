@@ -1,0 +1,9 @@
+# combo=VAD(filter,threshold=0.3)+whisper(condition_on_previous_text=False,no_speech_threshold=0.6,compression_ratio_threshold=2.4,logprob_threshold=-1.0,temperature=0)
+# NOTE: word start timestamps are relative to VAD-filtered concatenated audio, not original wall-clock timeline.
+consultation_id,reference_word,hypothesis_word,is_correct,conf_mean,conf_last,conf_first,alignment_type,med_term
+day2_consultation09,diabetes,diabetes,true,0.999843,0.999843,0.999843,match,diabetes
+day2_consultation09,blood,blood,true,0.99994,0.99994,0.99994,match,blood pressure
+day2_consultation09,pressure.,pressure,true,0.999891,0.999891,0.999891,match,blood pressure
+day2_consultation09,Metformin,melformin,false,0.635567,0.946671,0.366334,sub,metformin
+day2_consultation09,losartan,losartan,true,0.55934,0.995382,0.197969,match,losartan
+day2_consultation09,Amlodipine.,amlodipine,true,0.853381,0.991895,0.503691,match,amlodipine

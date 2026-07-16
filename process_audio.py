@@ -11,7 +11,6 @@ from tqdm import tqdm
 import pyloudnorm as pyln
 import huggingface_hub
 from inspect import signature
-from speechbrain.inference.enhancement import SpectralMaskEnhancement
 
 import dataset_prepare.custom_dataset as ds
 
@@ -54,6 +53,8 @@ class AudioProcessor:
         # Denoising
         denoise_cfg = self.audio_cfg.get('denoise', {})
         if denoise_cfg.get('enabled') and denoise_cfg.get('method') == "MetricGAN+":
+            from speechbrain.inference.enhancement import SpectralMaskEnhancement
+
             print("Loading MetricGAN+...")
             self.models['enhance_gpu'] = SpectralMaskEnhancement.from_hparams(
             source="speechbrain/metricgan-plus-voicebank",
@@ -129,7 +130,21 @@ class AudioProcessor:
             threshold=vad_cfg.get('threshold', 0.5)
         )
         return collect_chunks(timestamps, y) if timestamps else None
-    
+
+    def vad_filter_waveform(
+        self, y: torch.Tensor, vad_cfg: dict | None = None
+    ) -> tuple[torch.Tensor | None, str | None]:
+        """Public Silero filter API (same logic as _vad_silero_filter)."""
+        if "vad_utils" not in self.models:
+            raise RuntimeError(
+                "Silero VAD not loaded — set audio_processing.vad.enabled=True in configs.yaml"
+            )
+        cfg = vad_cfg if vad_cfg is not None else self.audio_cfg.get("vad", {})
+        result = self._vad_silero_filter(y, cfg)
+        if result is None:
+            return None, "VAD (filter): no speech detected"
+        return result, None
+
     def _segment_vad_silero(self, y, vad_cfg):
         """
         Silero VAD segmentation. Returns a list of tensors (chunks).

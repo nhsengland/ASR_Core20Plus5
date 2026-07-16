@@ -1,0 +1,31 @@
+======================================================================
+Smoke-test comparison: torch 2.6 vs torch 2.8
+======================================================================
+Audio:        day1_consultation01 (channel=doctor)
+Slice:        60s
+Model:        openai/whisper-medium
+
+metric                         torch 2.6      torch 2.8          delta
+----------------------------------------------------------------------
+wer_raw                         0.452174       0.452174       0.000000
+wer_normalised                  0.258929       0.258929       0.000000
+cer_raw                         0.321203       0.321203       0.000000
+cer_normalised                  0.235401       0.235401       0.000000
+rtf                             0.607725       0.608138      -0.000413
+inference_time_s               36.463480      36.488276      -0.024796
+ref_word_count_raw            115.000000     115.000000       0.000000
+pred_word_count_raw            89.000000      89.000000       0.000000
+
+File-level SHA-256 comparison
+----------------------------------------------------------------------
+day1_consultation01_doctor_first60s.wav                 IDENTICAL
+day1_consultation01_doctor_first60s_reference.txt       IDENTICAL
+day1_consultation01_doctor_first60s_prediction.txt      IDENTICAL
+
+Reference transcript diff (torch26 -> torch28)
+----------------------------------------------------------------------
+(no diff)
+
+Prediction transcript diff (torch26 -> torch28)
+----------------------------------------------------------------------
+(no diff)

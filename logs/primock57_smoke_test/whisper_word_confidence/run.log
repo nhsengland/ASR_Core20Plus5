@@ -1,0 +1,68 @@
+Name: whisper-timestamped
+Version: 1.15.9
+Location: /Users/ziyuan/Documents/ASR_Core20Plus5/.venv310/lib/python3.10/site-packages
+Requires: Cython, dtw-python, openai-whisper
+Name: openai-whisper
+Version: 20250625
+Location: /Users/ziyuan/Documents/ASR_Core20Plus5/.venv310/lib/python3.10/site-packages
+Requires: more-itertools, numba, numpy, tiktoken, torch, tqdm
+Name: torch
+Version: 2.8.0
+Location: /Users/ziyuan/Documents/ASR_Core20Plus5/.venv310/lib/python3.10/site-packages
+Requires: filelock, fsspec, jinja2, networkx, sympy, typing-extensions
+Name: tiktoken
+Version: 0.13.0
+Location: /Users/ziyuan/Documents/ASR_Core20Plus5/.venv310/lib/python3.10/site-packages
+Requires: regex, requests
+Name: dtw-python
+Version: 1.7.4
+Location: /Users/ziyuan/Documents/ASR_Core20Plus5/.venv310/lib/python3.10/site-packages
+Requires: numpy, scipy
+--- pip show end ---
+=== env ===
+python                : 3.10.14
+torch                 : 2.8.0
+openai-whisper        : 20250625
+whisper-timestamped   : 1.15.9
+device                : cpu
+model                 : tiny
+language              : en
+audio                 : /Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/torch28/day1_consultation01_doctor_first60s.wav
+audio sha256          : 9ba8623369aa4a9605a6ee1319f2f420e54c5e18f857773bdd27888e2b7c8df0
+
+=== load model ===
+download_root         : /Users/ziyuan/Documents/ASR_Core20Plus5/.whisper_cache
+loaded in 0.21s  is_multilingual=True
+
+=== load audio (soundfile, bypass ffmpeg) ===
+sample rate           : 16000
+shape                 : (960000,)  dtype=float32
+
+=== transcribe ===
+  0%|          | 0/6000 [00:00<?, ?frames/s] 25%|██▌       | 1500/6000 [00:00<00:00, 5912.47frames/s] 73%|███████▎  | 4400/6000 [00:00<00:00, 7168.44frames/s]100%|██████████| 6000/6000 [00:00<00:00, 5912.94frames/s]100%|██████████| 6000/6000 [00:00<00:00, 6122.71frames/s]
+transcribe took 1.08s  segments=17
+wrote logs/primock57_smoke_test/whisper_word_confidence/raw_output.json  (20707 bytes)
+
+=== layer c: per-word csv ===
+wrote logs/primock57_smoke_test/whisper_word_confidence/word_confidence.csv  rows=93
+
+=== layer b: worked example ===
+chosen segment idx                : 2
+segment text                      : " I'm sure you stop."
+segment tokens (content only ids) : [286, 478, 988, 291, 1590, 13]
+segment tokens (decoded pieces)   : [' I', "'m", ' sure', ' you', ' stop', '.']
+segment avg_logprob               : -0.666781
+segment confidence (c_seg)        : 0.350
+ln(c_seg)                         : -1.049822
+ln(c_seg) - avg_logprob           : -0.383041   (c_seg excludes punctuation+timestamps; avg_logprob includes all)
+
+chosen word idx in segment        : 0
+word text                         : "I'm"
+word start, end                   : 6.84, 6.94
+word confidence (c_word)          : 0.350
+ln(c_word) (= mean per-tok logp)  : -1.049822
+sub-token ids (encode(' '+word))  : [286, 478]
+sub-token decoded pieces          : [' I', "'m"]
+n_subtokens                       : 2
+
+=== done ===

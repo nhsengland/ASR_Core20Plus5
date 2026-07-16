@@ -96,33 +96,122 @@ def analyse_arm(labels: np.ndarray, scores: np.ndarray) -> dict:
     return res
 
 
+def _bin_edges(scores: np.ndarray, n_bins: int, strategy: str) -> np.ndarray:
+    """Bin edges over confidence.
+
+    equalwidth — fixed [0, 1] width bins (default, easy to read but noisy when
+    confidence is skewed toward 1.0).
+    quantile   — equal-count bins via score quantiles (each bin holds ~the same
+    number of points; reduces per-bin noise at small N, at the cost of
+    uneven widths — annotate the ranges when reading the curve).
+    """
+    if strategy == "quantile" and len(scores) > 0:
+        qs = np.linspace(0.0, 1.0, n_bins + 1)
+        edges = np.unique(np.quantile(scores, qs))
+        if len(edges) < 2:
+            edges = np.array([0.0, 1.0])
+        return edges
+    return np.linspace(0.0, 1.0, n_bins + 1)
+
+
+def calibration_bins(
+    rows: list[dict],
+    arm: str = "conf_mean",
+    n_bins: int = 10,
+    strategy: str = "equalwidth",
+) -> tuple[list[dict], float | None]:
+    """Per-bin calibration table + Expected Calibration Error (ECE).
+
+    Returns (bin_rows, ece). Each bin row carries bin_lo/bin_hi, mean predicted
+    confidence, empirical accuracy and count — i.e. the raw data behind the
+    calibration curve so it can be re-plotted or tabulated (v2 amendment).
+    ECE = sum_b (n_b / N) * |acc_b - conf_b|.
+    """
+    labels, scores = arm_labels_scores(rows, arm)
+    if len(labels) == 0:
+        return [], None
+    edges = _bin_edges(scores, n_bins, strategy)
+    n_actual = len(edges) - 1
+    idx = np.clip(np.digitize(scores, edges) - 1, 0, n_actual - 1)
+    total = len(labels)
+    bin_rows: list[dict] = []
+    ece = 0.0
+    for b in range(n_actual):
+        mask = idx == b
+        n_b = int(mask.sum())
+        if n_b == 0:
+            continue
+        mean_conf = float(scores[mask].mean())
+        emp_acc = float(labels[mask].mean())
+        ece += (n_b / total) * abs(emp_acc - mean_conf)
+        bin_rows.append(
+            {
+                "bin_index": b,
+                "bin_lo": round(float(edges[b]), 6),
+                "bin_hi": round(float(edges[b + 1]), 6),
+                "mean_confidence": round(mean_conf, 6),
+                "empirical_accuracy": round(emp_acc, 6),
+                "n": n_b,
+            }
+        )
+    return bin_rows, round(ece, 6)
+
+
+def write_calibration_bins_csv(path: Path, bin_rows: list[dict], ece: float | None) -> None:
+    fieldnames = ["bin_index", "bin_lo", "bin_hi", "mean_confidence", "empirical_accuracy", "n"]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", newline="", encoding="utf-8") as f:
+        f.write(f"# ece={ece}\n")
+        w = csv.DictWriter(f, fieldnames=fieldnames)
+        w.writeheader()
+        for r in bin_rows:
+            w.writerow(r)
+
+
 def reliability_curve(
     rows: list[dict],
     out_png: Path,
     arm: str = "conf_mean",
     n_bins: int = 10,
     title: str = "MC concept confidence calibration",
+    n_total: int | None = None,
+    strategy: str = "equalwidth",
+    bin_rows: list[dict] | None = None,
+    ece: float | None = None,
 ) -> None:
+    """Calibration curve; dot area scales with per-bin sample size (v2 U6).
+
+    Label reports N_scored (rows with a confidence value) and, when given,
+    N_total (all join rows incl. deletions without confidence) — v2 U7.
+    Pass precomputed ``bin_rows``/``ece`` (from ``calibration_bins``) to avoid
+    recomputation and keep the plot consistent with the persisted bin table.
+    """
     import matplotlib
 
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
-    labels, scores = arm_labels_scores(rows, arm)
+    labels, _scores = arm_labels_scores(rows, arm)
+    if bin_rows is None:
+        bin_rows, ece = calibration_bins(rows, arm=arm, n_bins=n_bins, strategy=strategy)
     fig, ax = plt.subplots(figsize=(6, 6))
     ax.plot([0, 1], [0, 1], "--", color="gray", label="perfectly calibrated")
-    if len(labels) > 0:
-        bins = np.linspace(0.0, 1.0, n_bins + 1)
-        bin_idx = np.clip(np.digitize(scores, bins) - 1, 0, n_bins - 1)
-        xs: list[float] = []
-        ys: list[float] = []
-        for b in range(n_bins):
-            mask = bin_idx == b
-            if mask.sum() == 0:
-                continue
-            xs.append(float(scores[mask].mean()))
-            ys.append(float(labels[mask].mean()))
-        ax.plot(xs, ys, "o-", label=f"{arm} (N={len(labels)})")
+    if bin_rows:
+        xs = [r["mean_confidence"] for r in bin_rows]
+        ys = [r["empirical_accuracy"] for r in bin_rows]
+        ns = [r["n"] for r in bin_rows]
+        n_label = f"N_scored={len(labels)}"
+        if n_total is not None and n_total != len(labels):
+            n_label += f", N_total={n_total}"
+        if ece is not None:
+            n_label += f", ECE={ece}"
+        ax.plot(xs, ys, "-", color="C0", zorder=2)
+        sizes = [30.0 + 270.0 * (n / max(ns)) for n in ns]
+        ax.scatter(xs, ys, s=sizes, color="C0", alpha=0.75, zorder=3,
+                   label=f"{arm} [{strategy}] ({n_label})")
+        for x, y, n in zip(xs, ys, ns):
+            ax.annotate(str(n), (x, y), textcoords="offset points",
+                        xytext=(6, 6), fontsize=8, color="dimgray")
     ax.set_xlabel("mean predicted confidence")
     ax.set_ylabel("empirical accuracy")
     ax.set_title(title)
@@ -223,18 +312,39 @@ def analyse_join_rows(
     title_prefix: str = "MC confidence",
     high: float = 0.9,
     low: float = 0.5,
+    headline_arm: str = "conf_mean",
+    calibration_strategy: str = "equalwidth",
 ) -> dict:
     arms = CONCEPT_ARMS if level == "concept" else WORD_ARMS
+    # v2 U7: n_total counts every join row; n_scored only rows with a
+    # conf_mean value (deletions have no hyp word, hence no confidence and
+    # cannot enter AUROC/calibration). Report both so plot N and
+    # main_summary N reconcile.
+    n_total = len(rows)
+    n_scored = sum(1 for r in rows if str(r.get("conf_mean", "") or "").strip() != "")
     out: dict = {
         "level": level,
         "suffix": suffix,
-        "n_join_rows": len(rows),
+        "n_total": n_total,
+        "n_scored": n_scored,
+        "n_excluded_no_conf": n_total - n_scored,
         "n_bootstrap": N_BOOTSTRAP,
         "arms": {},
     }
     for arm in arms:
         labels, scores = arm_labels_scores(rows, arm)
         out["arms"][arm] = analyse_arm(labels, scores)
+
+    # Calibration bin table + ECE (persisted so the curve can be re-plotted).
+    bin_rows, ece = calibration_bins(
+        rows, arm=headline_arm, strategy=calibration_strategy
+    )
+    out["headline_arm"] = headline_arm
+    out["calibration_strategy"] = calibration_strategy
+    out["ece"] = ece
+    write_calibration_bins_csv(
+        out_dir / f"calibration_bins_{level}_{suffix}.csv", bin_rows, ece
+    )
 
     results_path = out_dir / f"results_{level}_{suffix}.json"
     results_path.write_text(json.dumps(out, indent=2), encoding="utf-8")
@@ -243,8 +353,12 @@ def analyse_join_rows(
     reliability_curve(
         rows,
         png,
-        arm="conf_mean",
+        arm=headline_arm,
         title=f"{title_prefix} calibration [{level}/{suffix}]",
+        n_total=n_total,
+        strategy=calibration_strategy,
+        bin_rows=bin_rows,
+        ece=ece,
     )
 
     ctx = (
@@ -252,7 +366,7 @@ def analyse_join_rows(
         if level == "concept"
         else ("reference_word", "hypothesis_word", "med_term")
     )
-    quad = quadrant_block(rows, arm="conf_mean", high=high, low=low, context_fields=ctx)
+    quad = quadrant_block(rows, arm=headline_arm, high=high, low=low, context_fields=ctx)
     write_quadrants_md(
         out_dir / f"quadrants_{level}_{suffix}.md",
         quad,
@@ -271,7 +385,16 @@ def collect_rows(run_dir: Path, glob_pat: str) -> list[dict]:
 
 def write_arms_comparison_csv(path: Path, results_by_suffix: dict) -> None:
     """Flatten AUROC per arm × mode for Level 3."""
-    fieldnames = ["suffix", "level", "arm", "auroc", "ci_low", "ci_high", "n"]
+    fieldnames = [
+        "suffix",
+        "level",
+        "arm",
+        "auroc",
+        "ci_low",
+        "ci_high",
+        "n_scored",
+        "n_total",
+    ]
     rows = []
     for suffix, payload in results_by_suffix.items():
         level = payload.get("level", "")
@@ -284,7 +407,8 @@ def write_arms_comparison_csv(path: Path, results_by_suffix: dict) -> None:
                     "auroc": stats.get("auroc"),
                     "ci_low": stats.get("ci_low"),
                     "ci_high": stats.get("ci_high"),
-                    "n": stats.get("n"),
+                    "n_scored": stats.get("n"),
+                    "n_total": payload.get("n_total"),
                 }
             )
     path.parent.mkdir(parents=True, exist_ok=True)

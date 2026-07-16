@@ -1,0 +1,64 @@
+==============================================================================
+Stage 3 (Wing-faithful) vs Stage 1 torch28 — same 60 s PriMock57 slice
+==============================================================================
+Audio    : day1_consultation01 (channel=doctor)
+Slice    : 60 s
+Model    : openai/whisper-medium
+
+Same-input SHA-256 confirmation
+------------------------------------------------------------------------------
+  trimmed audio            (day1_consultation01_doctor_first60s.wav           ) : IDENTICAL
+  raw reference            (day1_consultation01_doctor_first60s_reference.txt ) : IDENTICAL
+  raw prediction           (day1_consultation01_doctor_first60s_prediction.txt) : IDENTICAL
+
+Metric comparison (raw + normalised)
+------------------------------------------------------------------------------
+  metric                                 Stage 1 torch28       Stage 3 wing   delta
+  WER (raw)                           0.45217391304347826 0.45217391304347826   0.0
+  CER (raw)                           0.3212025316455696 0.3212025316455696   0.0
+  Reference word count (raw)                         115                115   0
+  Prediction word count (raw)                         89                 89   0
+
+Normalised metrics — different normalisers, NOT directly comparable
+------------------------------------------------------------------------------
+  Stage 1 torch28 normaliser : whisper_normalizer.EnglishTextNormalizer
+  Stage 3 wing    normaliser : Wing pre_process_transcript
+      = remove_dysfluencies(True) + nemo TN(forward) + basictextnormalizer(True)
+
+  WER (Stage 1, EnglishTextNormalizer) : 0.258929
+  CER (Stage 1, EnglishTextNormalizer) : 0.235401
+  WER (Stage 3, Wing pipeline)         : 0.265487
+  CER (Stage 3, Wing pipeline)         : 0.227106
+
+  Reference word count (Stage 1, EnglishTextNormalizer) : 112
+  Reference word count (Stage 3, Wing pipeline)         : 113
+  Prediction word count (Stage 1, EnglishTextNormalizer): 89
+  Prediction word count (Stage 3, Wing pipeline)        : 90
+
+Reference normalisation diff (Stage 1 EnglishNormalizer -> Stage 3 Wing)
+------------------------------------------------------------------------------
+--- stage1.reference_normalised
++++ stage3.reference_wing
+@@ -1 +1 @@
+-hello hi should we start yeah okay hello how good morning sir how can i help you this morning sorry to hear that and and when you say diarrhea what would you mean by diarrhea do you mean you are going to the toilet more often or are your stools more loose okay and how many times a day are you going let us say in the last couple of days 67 times a day and you mention it is mainly watery have you noticed any other things like blood in your stools okay and you mentioned you have had some pain in your tummy as well whereabouts is the pain exactly
++hello hi should we start yeah okay hello how good morning sir how can i help you this morning sorry to hear that and and when you say diarrhea what d you mean by diarrhea do you mean you re going to the toilet more often or are your stools more loose okay and how many times a day are you going let s say in the last couple of days six seven times a day and you mention it s mainly watery have you noticed any other things like blood in your stools okay and you mentioned you ve had some pain in your tummy as well whereabouts is the pain exactly 
+
+
+Prediction normalisation diff (Stage 1 EnglishNormalizer -> Stage 3 Wing)
+------------------------------------------------------------------------------
+--- stage1.prediction_normalised
++++ stage3.prediction_wing
+@@ -1 +1 @@
+-hello hi can we stop yeah okay hello good morning sir how can i help you this morning sorry to hear that and when you say diarrhea what do you mean by diarrhea do you mean you go into the toilet more often or are your stools more loose okay and how many times a day are you going let us say the last couple of days 67 times a day and you mentioned is mainly watery have you noticed any other things like blood in your stools okay
++hello hi can we stop yeah okay hello good morning sir how can i help you this morning sorry to hear that and when you say diarrhea what do you mean by diarrhea do you mean you go into the toilet more often or are your stools more loose okay and how many times a day are you going let s say the last couple of days six seven times a day and you mentioned is mainly watery have you noticed any other things like blood in your stools okay 
+
+
+Interpretation
+------------------------------------------------------------------------------
+  - Audio + raw reference + raw prediction are byte-identical between
+    Stage 1 torch28 and Stage 3 wing_faithful. The inference path is
+    therefore unchanged and any metric difference comes entirely from
+    the normalisation step (numerator/denominator change in WER/CER),
+    NOT from a change in pipeline or model behaviour.
+  - Stage 1 normaliser  -> ref_words=112, pred_words=89, WER=0.2589, CER=0.2354
+  - Stage 3 Wing path   -> ref_words=113, pred_words=90, WER=0.2655, CER=0.2271

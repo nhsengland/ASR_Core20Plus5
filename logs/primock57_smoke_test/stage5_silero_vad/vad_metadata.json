@@ -1,0 +1,27 @@
+{
+  "config_source": "/Users/ziyuan/Documents/ASR_Core20Plus5/configs.yaml",
+  "vad": {
+    "enabled": true,
+    "method": "Silero",
+    "mode": "filter",
+    "threshold": 0.3,
+    "chunk_length_sec": 20,
+    "min_chunk_sec": 0.3
+  },
+  "baseline": {
+    "path": "/Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/torch28/day1_consultation01_doctor_first60s.wav",
+    "sha256": "9ba8623369aa4a9605a6ee1319f2f420e54c5e18f857773bdd27888e2b7c8df0",
+    "duration_s": 60.0,
+    "librosa_duration_s": 60.0
+  },
+  "vad_filtered": {
+    "path": "/Users/ziyuan/Documents/ASR_Core20Plus5/logs/primock57_smoke_test/stage5_silero_vad/day1_consultation01_doctor_first60s_vad_filtered.wav",
+    "sha256": "c8d212d7243bea887bde2c1783b16eabaa68cd1e63eb15105b76d7631ed0e4a5",
+    "duration_s": 25.038,
+    "n_speech_segments": 13,
+    "used_original_audio_fallback": false,
+    "vad_warning": ""
+  },
+  "duration_delta_s": -34.962,
+  "implementation_note": "Silero load + filter mirrors process_audio.AudioProcessor._init_models and _vad_silero_filter; denoise path not imported (speechbrain not required)."
+}
