@@ -110,6 +110,14 @@ Pass checklist:
 5. Calibration PNGs show size-scaled dots; label N equals `n_scored` and `n_total` matches `main_summary.csv`.
 6. Ref/hyp normalised transcripts show US spellings for known UK words (e.g. paracetamol stays, "diarrhoea"→"diarrhea").
 
+### U10. MC-WER term lists sourced from mode-specific tagged rows (segment-vs-flat now reflected in `mc_wer` + S/D/I)
+- **Bug found on the 4-file AWS run:** `compute_wer_and_mc_wer` ([ASR_metrics.py](ASR_metrics.py)) rebuilt its MC term lists with a fresh `get_medical_term_stats` pass on the already-flat, punctuation-stripped norm strings. Two problems:
+  1. **Hang.** `get_medical_term_stats` defaults to `segment_aware=True`; on a flat string `split_sentences` returns one giant pseudo-segment, routing through `collect_entities_from_segments` + O(n²) `_find_word_span`. The run stalled silently right after `hypothesis_tagged_flat.csv` (before `mc_wer_terms_flat.csv`), reproducibly on every consultation.
+  2. **Fork-blind metric.** Because that extraction was flat and independent of `--mc_mode`, `mc_wer` and its S/D/I decomposition were **identical** for segment vs flat — the fork never reached the headline MC-WER number.
+- **Fix (Option A):** `compute_wer_and_mc_wer` now builds `ref_med_str`/`pred_med_str` from the **mode-specific tagged rows** (`ref_tagged_for_terms`/`hyp_tagged_for_terms`) via `unique_med_terms_from_tagged`. `med_term` already holds the full (possibly multiword) entity surface, so `_transform_units` underscore-joins concepts (`blood pressure` → `blood_pressure`) with no separate reconstruction. The `get_medical_term_stats` call (and the hang) is removed from this path; `nlp`/`linker`/`d_configs`/`umls_extraction` stay in the signature for caller compatibility.
+- **Effect:** flat NER's cross-utterance `alcohol no yeah` vs segment NER's `alcohol` now produce different term lists → different `mc_wer`, `mc_substitutions/deletions/insertions`, visible in `pooled/mc_wer_decomposition.csv` and `pooled/mc_mode_side_by_side.csv`.
+- **Trade-off (accepted):** `mc_wer` is no longer numerically identical to Wing's upstream `calc_mc_wer` flat term lists (unique-concept, mode-aware term set instead of flat repeated-mention extraction). This is the intended change so the segment-vs-flat fork is measurable at the MC-WER level, not only in Metric 2 / entity counts / AUROC.
+
 ### U9. Pipeline flow chart — Whisper case study vs model-agnostic
 
 `word_confidence.csv` (`word, start, end, confidence...`) is the contract between the two halves: any ASR model that emits word-level confidence can replace the Whisper block.

@@ -167,35 +167,27 @@ def compute_wer_and_mc_wer(
     wer_score = jiwer.wer(refs, preds) if ref_str or hyp_str else 0.0
     word_measures = jiwer.process_words(refs, preds)
 
-    if umls_extraction and nlp is not None and linker is not None and d_configs is not None:
-        from dataset_prepare.custom_dataset import get_medical_term_stats
-
-        df = pd.DataFrame([{"label": ref_str, "norm_pred": hyp_str}])
-        _, df = get_medical_term_stats(
-            df,
-            nlp=nlp,
-            linker=linker,
-            source_column="label",
-            column_prefix="",
-            batch_size=4,
-            d_configs=d_configs,
-        )
-        _, df = get_medical_term_stats(
-            df,
-            nlp=nlp,
-            linker=linker,
-            source_column="norm_pred",
-            column_prefix="pred_",
-            batch_size=4,
-            d_configs=d_configs,
-        )
-        ref_med_str = str(df["med_terms"].iloc[0])
-        pred_med_str = str(df["pred_med_terms"].iloc[0])
-    else:
-        ref_src = ref_tagged_for_terms if ref_tagged_for_terms is not None else ref_rows
-        hyp_src = hyp_tagged_for_terms if hyp_tagged_for_terms is not None else []
-        ref_med_str = unique_med_terms_from_tagged(ref_src)
-        pred_med_str = unique_med_terms_from_tagged(hyp_src)
+    # Option A (v2 U10): MC-WER term lists are sourced from the mode-specific
+    # tagged rows (segment vs flat MC extraction) rather than a fresh flat
+    # get_medical_term_stats pass. This makes mc_wer AND its S/D/I decomposition
+    # reflect the mc_mode fork — e.g. flat NER's cross-utterance "alcohol no yeah"
+    # vs segment NER's "alcohol" now produce different term lists and thus
+    # different mc_wer / mc_substitutions/deletions/insertions.
+    #
+    # med_term already holds the full (possibly multiword) entity surface, so
+    # _transform_units underscore-joins concepts correctly (e.g. "blood pressure"
+    # -> "blood_pressure") — no separate concept reconstruction needed.
+    #
+    # Trade-off (accepted): this diverges from Wing's flat term lists, so mc_wer is
+    # no longer numerically identical to upstream calc_mc_wer. It also removes the
+    # previous get_medical_term_stats(segment_aware=...) call, which on already-flat
+    # norm strings degenerated to one giant pseudo-segment and hung. nlp/linker/
+    # d_configs/umls_extraction are retained in the signature for caller compatibility.
+    _ = (nlp, linker, d_configs, umls_extraction)  # no longer used for term-list source
+    ref_src = ref_tagged_for_terms if ref_tagged_for_terms is not None else ref_rows
+    hyp_src = hyp_tagged_for_terms if hyp_tagged_for_terms is not None else []
+    ref_med_str = unique_med_terms_from_tagged(ref_src)
+    pred_med_str = unique_med_terms_from_tagged(hyp_src)
 
     mc_term_alignment: list[dict] = []
     if ref_med_str.strip():
