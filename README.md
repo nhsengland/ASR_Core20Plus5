@@ -1,6 +1,12 @@
 # NHSE ASR Core20PLUS5 
 
-This repository contains the code for an end-to-end automatic speech recognition (ASR) pipeline designed to process healthcare related speech datasets and evaluate ASR model performance.
+## About
+
+This repository contains the code for an end-to-end automatic speech recognition (ASR) pipeline designed to process healthcare related speech datasets and evaluate ASR model performance. The project investigates the feasibility of a framework for [Core20PLUS5](https://www.england.nhs.uk/about/equality/equality-hub/national-healthcare-inequalities-improvement-programme/core20plus5/) bias identification in ASR systems, evaluating performance disparity across diverse speaker groups including regional accents, L2 English speakers, and speakers with speech disorders.
+
+The pipeline covers dataset preparation, audio processing (denoising, VAD, normalisation), inference with state-of-the-art ASR models (Whisper, WavLM, Wav2Vec2, HuBERT, OLMo-ASR), and evaluation using word error rate (WER), medical concept WER (MC-WER), semantic similarity, and BERTScore metrics.
+
+For full details on the methodology and results, see the accompanying report: [ASR bias identification: NHSCore20PLUS5 evaluation](report/ASR_WLeung_Report.pdf).
 
 # Installation
 
